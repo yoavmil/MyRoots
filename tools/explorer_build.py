@@ -241,10 +241,10 @@ places={
  'rehovot':dict(name='רחובות',sub='כאן גרו חיים וחיה טל, הוריה של דורית. בבית העלמין רחובות מזרח קבורים שרה ספטל (הועברה מבואנוס איירס ב־1984), אהרן ומרים מינדל שדמי, וחיה טל',people=['chaim_tal','chaya_tal','dorit','sara_seftel','aharon_shadmi','miriam_shadmi']),
  'ternopil':dict(name='טרנופול',sub='גליציה, היום באוקראינה. לפי Geni, כאן נולד לאון ספטל ב־1901; ב־JRI-Poland יש 234 רשומות ספטל מהמחוז',people=['aron_seftel','leon_seftel']),
  'buenosaires':dict(name="בואנוס איירס (מחוץ למפה) ←",sub='ארגנטינה (מחוץ למפה). כאן גרה משפחת ספטל; שרה הייתה "מפעילי החינוך התורני", ונקברה ב־1963 בלה טבלדה. משם עלו לארץ, כנראה באוניית צים "תיאודור הרצל"',people=['leon_seftel','sara_seftel','chaim_tal']),
- 'minsk':dict(name='מינסק',sub='בלארוס. כאן נולדו אהרן שדמי (1918) ואחיו הרב אברהם (1910), ילדי אריה לייב ובתיה לאה פשדמייסקי',people=['aryeh_shadmi','batya_leah_shadmi','aharon_shadmi']),
- 'filipow':dict(name='פיליפוב',sub='מחוז סובאלק, פולין. לפי Geni, כאן נולד אריה לייב פשדמייסקי ב־1879',people=['aryeh_shadmi']),
- 'kedainiai':dict(name='קדאינייאי (קיידאן)',sub='ליטא. לפי Geni, כאן נולדה בתיה לאה בנימינוביץ ב־1882',people=['batya_leah_shadmi']),
- 'ciechanowiec':dict(name='צ\'כנוביץ (Ciechanowiec)',sub='ליד ביאליסטוק. לפי Geni, מכאן ברוך גוטרמן, אביה של מרים מינדל',people=['miriam_shadmi']),
+ 'minsk':dict(name='מינסק',sub='בלארוס. כאן נולדו אהרן שדמי (1918) ואחיו הרב אברהם (1910), ילדי אריה לייב ובתיה לאה פשדמייסקי',people=['aryeh_shadmi','batya_leah_shadmi','aharon_shadmi','israel_binyaminowitz']),
+ 'filipow':dict(name='פיליפוב',sub='מחוז סובאלק, פולין. לפי Geni, כאן נולד אריה לייב פשדמייסקי ב־1879',people=['aryeh_shadmi','moshe_aharon_psh','avraham_psh']),
+ 'kedainiai':dict(name='קדאינייאי (קיידאן)',sub='ליטא. לפי Geni, כאן נולדה בתיה לאה בנימינוביץ ב־1882',people=['batya_leah_shadmi','sarah_esther_lipman','yehuda_leib_lipman','beyla_salzberg','israel_binyaminowitz']),
+ 'ciechanowiec':dict(name='צ\'כנוביץ (Ciechanowiec)',sub='ליד ביאליסטוק. לפי Geni, מכאן ברוך גוטרמן, אביה של מרים מינדל',people=['miriam_shadmi','baruch_gutterman','batya_gutterman']),
  'auschwitz':dict(name='אושוויץ',sub='כאן נרצחו בני משפחות וייס ושפיגל, 1944',people=['hena_handler','bspiegel','dspiegel']),
 }
 moves=[('iasi','jerusalem','#a24a2a','1866?'),('bykhaw','jerusalem','#a24a2a','1865?'),('vabolnik','jerusalem','#1f6b5e','1874–1881'),('vilna','jerusalem','#1f6b5e',''),('vishnyeva','jerusalem','#1f6b5e',''),('kisujlak','tzafria','#4a4f8c',''),('dobrony','tzafria','#a07a1c',''),('biel','dobrony','#a07a1c',''),('ternopil','buenosaires','#7a3f7a',''),('buenosaires','rehovot','#7a3f7a','1963'),('filipow','minsk','#2f6f93',''),('kedainiai','minsk','#2f6f93',''),('minsk','jerusalem','#2f6f93','')]

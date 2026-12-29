@@ -907,6 +907,12 @@
    "title": "MyHeritage: Nachman Moshe Bordowicz (1946–2013), עץ Bordowicz בניהול Iosi Bordowicz (תקציר בלבד)",
    "kind": "Online trees",
    "basis": "online"
+  },
+  "GENI_SHADMI_TREE": {
+   "url": "https://www.geni.com/people/Aharon-Shadmi/6000000035616835187",
+   "title": "Geni: עץ משפחת שדמי (פשדמייסקי), בנימינוביץ, ליפמן וגוטרמן; פרופילים בניהול מנהלים שונים",
+   "kind": "Online trees",
+   "basis": "online"
   }
  },
  "people": {
@@ -1637,26 +1643,32 @@
    "mother": "batya_leah_shadmi",
    "place": "מינסק → רחובות",
    "when": "נפטר בכ\"ד בתשרי תשס\"ט (23.10.2008); קבור ברחובות מזרח",
-   "text": "[המצבה ברחובות מזרח: אהרן שדמי, אביו אריה לייב, נפטר בכ\"ד בתשרי תשס\"ט (23.10.2008)](BG_AHARON_SHADMI). [ב־Geni: נולד ב־1918 במינסק, בן אריה יהודה לייב ובשה (בתיה) לאה; בעלה של מרים מינדל ואביהם של אהובה, אסתר, אברהם וחיה](GENI_AHARON_SHADMI). השם המקורי פשדמייסקי.",
+   "text": "[המצבה ברחובות מזרח: אהרן שדמי, אביו אריה לייב, נפטר בכ\"ד בתשרי תשס\"ט (23.10.2008)](BG_AHARON_SHADMI). [ב־Geni: נולד ב־1918 במינסק, בן אריה יהודה לייב ובשה (בתיה) לאה; בעלה של מרים מינדל ואביהם של אהובה, אסתר, אברהם וחיה](GENI_AHARON_SHADMI). השם המקורי פשדמייסקי. סדר הלידות של האחים לפי Geni: משה ב־1909 בקדאינייאי, אברהם ב־1910/12 (מינסק או טלז), ביילה ב־1914 במינסק, אהרן ב־1918, חנה וישראל ב־1923 במינסק. כלומר המשפחה עברה מקדאינייאי למינסק בערך ב־1910.",
    "siblings": [
+    {
+     "name": "משה (מישה) שדמי",
+     "years": "1909–",
+     "text": "[ב־Geni: נולד ב־10.8.1909 בקדאינייאי](GENI_SHADMI_TREE)."
+    },
     {
      "name": "הרב אברהם שדמי",
      "years": "1910–1971",
-     "text": "[ראש ישיבת בית זבול בירושלים, נולד במינסק לרב אריה לייב שדמי ולבתיה לאה; חתנו של הרב יעקב משה חרל\"פ](HAMICHLOL_AVRAHAM_SHADMI)."
+     "text": "[ראש ישיבת בית זבול בירושלים, נולד במינסק לרב אריה לייב שדמי ולבתיה לאה; חתנו של הרב יעקב משה חרל\"פ](HAMICHLOL_AVRAHAM_SHADMI). ב־Geni: נולד בסביבות 1912 בטלז, וקבור בחלקה המשפחתית בהר הזיתים <<GENI_SHADMI_TREE>>; המכלול נותן מינסק, 25.12.1910."
+    },
+    {
+     "name": "ביילה ברטה (בלהה) הרטמן",
+     "years": "1914–1981",
+     "text": "[ב־Geni: נולדה ב־1914 במינסק, נפטרה בכ\"ח בתמוז תשמ\"א, קבורה בחלקה המשפחתית בהר הזיתים](GENI_SHADMI_TREE)."
+    },
+    {
+     "name": "חנה דרומי",
+     "years": "1923–2006",
+     "text": "[ב־Geni: נולדה ב־1.1.1923 במינסק, נפטרה ב־17.6.2006](GENI_SHADMI_TREE). ב־BillionGraves יש \"חנה דרומי (שדמי)\" בהר המנוחות. התאריך 1.1 הוא כנראה הערכה, כי אחיה ישראל נולד באותה שנה."
     },
     {
      "name": "ר' ישראל שדמי",
-     "years": "–1994",
-     "text": "[קבור בהר הזיתים, \"ב\"ר אריה לייב שדמי\", \"פעל רבות להצלת ילדי ישראל לתורה\"](MOO_ISRAEL_SHADMI)."
-    },
-    {
-     "name": "משה (מישה) שדמי"
-    },
-    {
-     "name": "ברטה ביילה (בלהה) הרטמן"
-    },
-    {
-     "name": "חנה דרומי"
+     "years": "1923–1994",
+     "text": "[קבור בהר הזיתים, \"ב\"ר אריה לייב שדמי\", \"פעל רבות להצלת ילדי ישראל לתורה\"](MOO_ISRAEL_SHADMI). ב־Geni: נולד ב־6.12.1923 במינסק ונפטר במנצ'סטר <<GENI_SHADMI_TREE>>."
     }
    ],
    "siblings_note": "לפי Geni, ועוד מקורות במקום שצוין.",
@@ -1671,7 +1683,9 @@
    "status": "lead",
    "when": "נפטרה ב־29.12.2001; קבורה ברחובות מזרח",
    "text": "[ב־Geni: נפטרה ב־29.12.2001 ונקברה ברחובות; בת ברוך ובתיה גוטרמן (בתיה לבית מילר, בת משה דוד מילר); אחיה חיים, שלום, צבי ומנחם גוטרמן](GENI_MIRIAM_SHADMI). ברוך גוטרמן רשום שם מ־Chechanovich, ליד ביאליסטוק. משפחת מילר הזו אינה קשורה, כנראה, למילר של יואב.",
-   "line": "shadmi"
+   "line": "shadmi",
+   "father": "baruch_gutterman",
+   "mother": "batya_gutterman"
   },
   "aryeh_shadmi": {
    "name": "אריה יהודה לייב שדמי",
@@ -1682,7 +1696,9 @@
    "status": "strong",
    "place": "פיליפוב → מינסק → ירושלים",
    "text": "[ב־Geni: נולד ב־1879 בפיליפוב (מחוז סובאלק), נפטר בד' בניסן תשל\"ב (19.3.1972), קבור בהר הזיתים בחלקה המשפחתית; בן משה אהרן וליבה אהובה פשדמייסקי](GENI_AHARON_SHADMI). שמו כאב מופיע במצבה של בנו אהרן <<BG_AHARON_SHADMI>>, במצבה של בנו ישראל בהר הזיתים <<MOO_ISRAEL_SHADMI>>, ובערך על בנו הרב אברהם <<HAMICHLOL_AVRAHAM_SHADMI>>. הקבר שלו עצמו לא נמצא במאגר הר הזיתים (חיפשתי שדמי ופשדמייסקי).",
-   "line": "shadmi"
+   "line": "shadmi",
+   "father": "moshe_aharon_psh",
+   "mother": "leiba_psh"
   },
   "batya_leah_shadmi": {
    "name": "בשה (בתיה) לאה שדמי",
@@ -1693,6 +1709,108 @@
    "status": "strong",
    "place": "קדאינייאי → מינסק → ירושלים",
    "text": "[ב־Geni: נולדה ב־30.12.1882 בקדאינייאי, נפטרה בי\"א בשבט תשל\"ד (2.3.1974), קבורה בהר הזיתים; בת ישראל בנימינוביץ הכהן ושרה אסתר](GENI_AHARON_SHADMI). [בערך על בנה הרב אברהם: \"בתיה לאה\"](HAMICHLOL_AVRAHAM_SHADMI).",
+   "line": "shadmi",
+   "father": "israel_binyaminowitz",
+   "mother": "sarah_esther_lipman"
+  },
+  "moshe_aharon_psh": {
+   "name": "משה אהרן פשדמייסקי",
+   "alt": "Moshe Aharon Pshedmeiski",
+   "years": "1852–",
+   "sex": "M",
+   "place": "פיליפוב",
+   "father": "avraham_psh",
+   "text": "[ב־Geni: נולד ב־26.6.1852 בפיליפוב, מחוז סובאלק; בן אברהם וחנה; ילדיו אריה לייב, מרדכי, רחל דובה (ויטנברג) ושרה איטה (גולדשטיין)](GENI_SHADMI_TREE).",
+   "status": "lead",
+   "line": "shadmi"
+  },
+  "leiba_psh": {
+   "name": "ליבה אהובה פשדמייסקי",
+   "alt": "Lieba Ahuva Pshedmeiski",
+   "sex": "F",
+   "text": "[ב־Geni: אשתו של משה אהרן ואמו של אריה לייב](GENI_SHADMI_TREE).",
+   "status": "lead",
+   "line": "shadmi"
+  },
+  "avraham_psh": {
+   "name": "אברהם פשדמייסקי",
+   "alt": "Abraham Pshedmeiski (Przedmiejski)",
+   "years": "1822–",
+   "sex": "M",
+   "text": "[ב־Geni: נולד ב־1822, בן שלמה Przedmiejski; אשתו חנה (Hirschowna, 1823)](GENI_SHADMI_TREE).",
+   "status": "lead",
+   "line": "shadmi"
+  },
+  "israel_binyaminowitz": {
+   "name": "ישראל הכהן בנימינוביץ",
+   "alt": "Israel HaCohen Binyaminowitz",
+   "years": "1851–1923",
+   "sex": "M",
+   "place": "שטה (Šėta) → מינסק",
+   "father": "michel_binyaminowitz",
+   "text": "[ב־Geni: נולד ב־1851 בשטה שליד קדאינייאי, נפטר ב־1923 במינסק; בן מיכל](GENI_SHADMI_TREE).",
+   "status": "lead",
+   "line": "shadmi"
+  },
+  "sarah_esther_lipman": {
+   "name": "שרה אסתר בנימינוביץ",
+   "full": "שרה אסתר בנימינוביץ, לבית ליפמן",
+   "alt": "Sarah Esther Binyaminowitz (Lipman)",
+   "years": "1856–1949",
+   "sex": "F",
+   "place": "קדאינייאי → בוסטון",
+   "father": "yehuda_leib_lipman",
+   "mother": "beyla_salzberg",
+   "text": "[ב־Geni: נולדה ב־1856, נפטרה ב־1949 בבוסטון; בת יהודה לייב ליפמן ובילה לבית זלצברג מקדאינייאי](GENI_SHADMI_TREE).",
+   "status": "lead",
+   "line": "shadmi"
+  },
+  "michel_binyaminowitz": {
+   "name": "מיכל בנימינוביץ",
+   "alt": "Michel Binyaminowitz",
+   "sex": "M",
+   "place": "שטה",
+   "text": "[ב־Geni: משטה, בלי תאריכים](GENI_SHADMI_TREE).",
+   "status": "lead",
+   "line": "shadmi"
+  },
+  "yehuda_leib_lipman": {
+   "name": "יהודה לייב ליפמן",
+   "alt": "Yehuda Leib (Louis) Lipman",
+   "years": "1823–1897",
+   "sex": "M",
+   "place": "קדאינייאי",
+   "text": "[ב־Geni: 1823–1897, קדאינייאי](GENI_SHADMI_TREE).",
+   "status": "lead",
+   "line": "shadmi"
+  },
+  "beyla_salzberg": {
+   "name": "בילה ליפמן",
+   "full": "בילה ליפמן, לבית זלצברג",
+   "alt": "Beyla Bella Lipman (Salzberg)",
+   "years": "1831–1899",
+   "sex": "F",
+   "place": "קדאינייאי",
+   "text": "[ב־Geni: 1831–1899, קדאינייאי](GENI_SHADMI_TREE).",
+   "status": "lead",
+   "line": "shadmi"
+  },
+  "baruch_gutterman": {
+   "name": "ברוך גוטרמן",
+   "alt": "Baruch Gutterman",
+   "sex": "M",
+   "place": "צ'כנוביץ",
+   "text": "[ב־Geni: מ־Chechanovich ליד ביאליסטוק, בן הרשל; ילדיו חיים, שלום, צבי, מנחם ומרים מינדל](GENI_MIRIAM_SHADMI).",
+   "status": "lead",
+   "line": "shadmi"
+  },
+  "batya_gutterman": {
+   "name": "בתיה גוטרמן",
+   "full": "בתיה גוטרמן, לבית מילר",
+   "alt": "Batya Gutterman (Miller)",
+   "sex": "F",
+   "text": "[ב־Geni: בת משה דוד מילר (נפטר 1944)](GENI_MIRIAM_SHADMI). משפחת מילר הזו כנראה אינה קשורה למילר של יואב.",
+   "status": "lead",
    "line": "shadmi"
   }
  },
@@ -2252,6 +2370,20 @@
    "control_status": "yes",
    "control": "החיפוש מצא את שרה ספטל (בורדוביץ), הידועה.",
    "key": "BG_BARUCH_BORD"
+  },
+  {
+   "what": "Geni: אבות משפחות שדמי, בנימינוביץ, ליפמן וגוטרמן; אחים של אהרן שדמי",
+   "result": "שלושה דורות נוספים: פשדמייסקי מפיליפוב (שלמה ← אברהם 1822 ← משה אהרן 1852 ← אריה לייב 1879); בנימינוביץ משטה (מיכל ← ישראל הכהן 1851–1923); ליפמן מקדאינייאי (יהודה לייב 1823–1897 ← שרה אסתר 1856–1949 בוסטון); גוטרמן (הרשל ← ברוך). תאריכי האחים של אהרן.",
+   "control_status": "na",
+   "control": "",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "what": "Azriel Wolfstein (מונטריאול): Geni; יד ושם לפי שם הממלא Wolfstein",
+   "result": "Geni: Azriel Gershon (HaLevi) \"Issie\" Wolfstein, Beaconsfield QC, 1920–2008, בן Ziave וחנה; הפרופיל נעול (Pro). יד ושם: אין דפי עד שמילא Wolfstein. הקשר למשפחה לא נמצא.",
+   "control_status": "weak",
+   "control": "החיפוש ביד ושם לפי שם ממלא לא נבדק על שם ממלא ידוע.",
+   "key": "GENI_SHADMI_TREE"
   }
  ],
  "versions": [
@@ -2873,6 +3005,76 @@
    "grade": "probable",
    "why": "[Geni](GENI_AHARON_SHADMI), ו[הערך על אחיו אברהם נותן את אותה אם, בתיה לאה](HAMICHLOL_AVRAHAM_SHADMI).",
    "key": "GENI_AHARON_SHADMI"
+  },
+  {
+   "child": "aryeh_shadmi",
+   "parent": "moshe_aharon_psh",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "child": "aryeh_shadmi",
+   "parent": "leiba_psh",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "child": "moshe_aharon_psh",
+   "parent": "avraham_psh",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "child": "batya_leah_shadmi",
+   "parent": "israel_binyaminowitz",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "child": "batya_leah_shadmi",
+   "parent": "sarah_esther_lipman",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "child": "israel_binyaminowitz",
+   "parent": "michel_binyaminowitz",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "child": "sarah_esther_lipman",
+   "parent": "yehuda_leib_lipman",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "child": "sarah_esther_lipman",
+   "parent": "beyla_salzberg",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "child": "miriam_shadmi",
+   "parent": "baruch_gutterman",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "child": "miriam_shadmi",
+   "parent": "batya_gutterman",
+   "grade": "lead",
+   "why": "עץ ב־Geni בלבד.",
+   "key": "GENI_SHADMI_TREE"
   }
  ],
  "link_grade_labels": {
