@@ -281,8 +281,8 @@ function route(){const h=(location.hash||'#tree').slice(1);const v=VIEWS.include
 addEventListener('hashchange',route);
 
 /* ---------- who am I ---------- */
-let ME='yoav';
-try{const u=new URLSearchParams(location.search).get('me');ME=u||localStorage.getItem('me')||'yoav'}catch(e){}
+const DEF='yoav';let ME=DEF;
+try{const u=new URLSearchParams(location.search).get('me');ME=u||localStorage.getItem('me')||DEF}catch(e){}
 const nm1=k=>{const p=D.people[k];if(!p)return'';const w=p.name.split(' ');return w.length>1?w.slice(0,-1).join(' '):w[0]};
 const G=(k,m,f,n)=>{const x=D.people[k]&&D.people[k].sex;return x==='M'?m:x==='F'?f:n};
 function ancMap(k){const out=new Map([[k,{d:0,via:[k]}]]);const q=[k];while(q.length){const c=q.shift(),o=out.get(c),p=D.people[c];if(!p||o.d>12)continue;for(const r of['father','mother']){const a=p[r];if(a&&D.people[a]&&!out.has(a)){out.set(a,{d:o.d+1,via:[...o.via,a]});q.push(a)}}}return out}
@@ -313,9 +313,9 @@ function kin(e,k){
  const ks=spouseOf(k);if(ks){const r3=blood(e,ks);if(r3&&r3.pu)return{label:G(k,'בעלה','אשתו','בן/בת הזוג')+' של '+nm1(ks)+` (${kin(e,ks).label})`,path:''}}
  return{label:'לא נמצא קשר בעץ',path:''}}
 function ahn(e){const m={};const go=(k,n)=>{if(!k||!D.people[k]||n>=128)return;m[n]=k;const p=D.people[k];go(p.father,2*n);go(p.mother,2*n+1)};go(e,1);return m}
-function setMe(k,push=true){if(!D.people[k])k='yoav';ME=k;try{localStorage.setItem('me',k)}catch(e){}
- if(push){try{const u=new URL(location.href);if(k==='yoav')u.searchParams.delete('me');else u.searchParams.set('me',k);history.replaceState(null,'',u)}catch(e){}}
- const sel=$('#mesel');if(sel)sel.value=k;$('#meback').hidden=k==='yoav';
+function setMe(k,push=true){if(!D.people[k])k=D.people[DEF]?DEF:'yoav';ME=k;try{localStorage.setItem('me',k)}catch(e){}
+ if(push){try{const u=new URL(location.href);if(k===DEF)u.searchParams.delete('me');else u.searchParams.set('me',k);history.replaceState(null,'',u)}catch(e){}}
+ const sel=$('#mesel');if(sel)sel.value=k;$('#meback').hidden=k===DEF;
  const anc=Object.keys(ahn(k)).length-1;$('#mecap').textContent=anc?`${anc} אבות ואמהות בעץ`:'אין בעץ הורים של '+nm1(k)+' עדיין';
  drawFan()}
 function fillMe(){const P=D.people,sel=$('#mesel');
@@ -325,7 +325,7 @@ function fillMe(){const P=D.people,sel=$('#mesel');
  const rest=Object.keys(P).filter(k=>!fam.includes(k));
  const byLine=l=>rest.filter(k=>(P[k].line||null)===l).sort((a,b)=>(parseInt(P[a].years)||0)-(parseInt(P[b].years)||0));
  sel.innerHTML=grp('יואב ומשפחתו',fam)+Object.entries(BRN).map(([l,n])=>grp('קו '+n,byLine(l))).join('')+grp('אחרים',byLine(null));
- sel.addEventListener('change',()=>setMe(sel.value));$('#meback').addEventListener('click',()=>setMe('yoav'));setMe(ME,false)}
+ sel.addEventListener('change',()=>setMe(sel.value));$('#meback').textContent='חזרה ל'+nm1(DEF);$('#meback').addEventListener('click',()=>setMe(DEF));setMe(ME,false)}
 
 /* ---------- fan chart ---------- */
 function drawFan(){
