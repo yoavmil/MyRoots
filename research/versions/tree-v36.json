@@ -2384,6 +2384,13 @@
    "control_status": "weak",
    "control": "החיפוש ביד ושם לפי שם ממלא לא נבדק על שם ממלא ידוע.",
    "key": "GENI_SHADMI_TREE"
+  },
+  {
+   "what": "JewishGen: PRZEDMIEJSKI (פונטי); JRI-Poland",
+   "result": "150 רשומות; 87 מהן ב־JRI-Poland ממחוז סובאלק (שם נמצא פיליפוב). JRI-Poland דורש חשבון חוקר כדי לראות את הרשומות.",
+   "control_status": "na",
+   "control": "",
+   "key": "JRI_SEFTEL"
   }
  ],
  "versions": [
