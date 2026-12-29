@@ -1,0 +1,19 @@
+{
+  "id": "e27",
+  "kind": "birth",
+  "year": 1926,
+  "people": [
+    "binyamin"
+  ],
+  "text": "בנימין יצחק מילר נולד. \"בן ירושלים\", כך כתוב על מצבתו.",
+  "sources": [
+    "BG_BINYAMIN"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

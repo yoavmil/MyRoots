@@ -1,0 +1,21 @@
+{
+  "id": "binyamin",
+  "caption": "המצבה של סבא בנימין יצחק",
+  "filename": "binyamin.jpg",
+  "people": [
+    "binyamin",
+    "naftali",
+    "nechama"
+  ],
+  "events": [
+    "e27",
+    "e41"
+  ],
+  "sources": [
+    "BG_BINYAMIN"
+  ],
+  "kind": "document",
+  "transcription": "הר המנוחות, ירושלים.\n\nנוסח: פ\"נ אבינו ומורנו ר' בנימין יצחק מילר / בן ר' נפתלי הרץ ודובה נחמה ז\"ל / בן ירושלים / שליח ציבור וקורא בתורה / נפטר ז' כסלו תש\"ע",
+  "status": "documented",
+  "sha256": "b12efe97c999c0edb26cce275a73295b6cc2d5ed4becef4d28e641775c79f7d0"
+}

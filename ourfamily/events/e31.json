@@ -1,0 +1,19 @@
+{
+  "id": "e31",
+  "kind": "death",
+  "year": 1939,
+  "people": [
+    "mordechai"
+  ],
+  "text": "מרדכי ראובן רוקח נפטר. נקבר בהר הזיתים. כרטיס הקבר נותן את שם אביו, גרשון.",
+  "sources": [
+    "MOO_MORDECHAI"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "chana-dvora",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-28T00:00:00Z",
+  "subjects": [
+    "people:rachel"
+  ],
+  "question": "מה קרה לחנה דבורה, אחותה של רחל שמתה כתינוקת?",
+  "state": "open",
+  "priority": "low",
+  "next": "לשאול את רחל על תעודות הלידה והפטירה."
+}

@@ -1,0 +1,16 @@
+{
+  "id": "ruled2",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-24T00:00:00Z",
+  "question": "gershon-identity",
+  "subject": "people:gershon_sofer",
+  "predicate": "זיהוי שנבדק",
+  "value": "גרשון נפתלי הרץ מקלווריה (כנראה גרשון פרנקל), מייסד \"דרך החיים\"",
+  "state": "rejected",
+  "rationale": "המצבה בהר הזיתים מראה שמייסד דרך החיים היה גרשון אחר, מספר 8406 במפקד 1875.",
+  "supporting": [],
+  "opposing": [
+    "read-src-moo-gnhertz",
+    "read-src-mc1875-frenkel"
+  ]
+}

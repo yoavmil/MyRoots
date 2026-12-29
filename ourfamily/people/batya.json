@@ -1,0 +1,23 @@
+{
+  "id": "batya",
+  "name": "בתיה",
+  "aliases": [
+    "Batya Zussman"
+  ],
+  "names": [
+    {
+      "value": "בתיה",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Batya Zussman",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "possible"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "lea_handler",
+  "name": "לאה",
+  "aliases": [
+    "Lea (Handler)"
+  ],
+  "names": [
+    {
+      "value": "לאה",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Lea (Handler)",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "documented",
+  "summary": "לפי דף העד שמילא נכדה אלכסנדר וייס, לאה היא אמה של הנה (חנה) וייס. שם הנעורים שלה לא ידוע.",
+  "sources": [
+    "YV_HENA"
+  ]
+}

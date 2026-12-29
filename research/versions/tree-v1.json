@@ -1,0 +1,57 @@
+{
+  "title": "The Miller Family",
+  "title_alt": "משפחת מילר",
+  "subtitle": "Family tree of Yoav Miller · version 1, December 2026",
+  "intro": "גרסה ראשונה: מה שהמשפחה יודעת, לפני חיפוש ברשומות. בגרסאות הבאות כל אדם יקושר לרשומה שמוכיחה את מקומו בעץ.",
+  "root": "yoav",
+  "root_label": "Yoav",
+  "highlight": "paternal",
+  "highlight_label": "Miller surname line",
+  "facts": [],
+  "access_notes": [],
+  "sources": {},
+  "people": {
+    "yoav": {
+      "name": "יואב מילר",
+      "alt": "Yoav Miller",
+      "living": true,
+      "father": "gershon",
+      "mother": "rachel",
+      "text": "נקודת ההתחלה של העץ."
+    },
+    "gershon": {
+      "name": "גרשון מילר",
+      "alt": "Gershon Miller",
+      "years": "1952",
+      "living": true,
+      "text": "נולד בארץ, למשפחה שחיה בארץ כמה דורות {family}."
+    },
+    "rachel": {
+      "name": "רחל וייס",
+      "full": "רחל מילר, לבית וייס",
+      "alt": "Rachel Weiss",
+      "years": "1952",
+      "living": true,
+      "father": "alexander",
+      "text": "נולדה בארץ; הוריה עלו מהונגריה {family}."
+    },
+    "alexander": {
+      "name": "אלכסנדר יהושע וייס",
+      "alt": "Alexander Yehoshua Weiss",
+      "living": true,
+      "text": "עלה מהונגריה {family}."
+    }
+  },
+  "questions": [
+    {"q": "מי הם הורי גרשון מילר, ומתי וכיצד הגיעה משפחת מילר לארץ?", "detail": "תעודת הלידה של גרשון (1952), או רישום הקבורה של הוריו, אמורים לנקוב בשמותיהם."},
+    {"q": "מה שם אמה של רחל (אשתו של אלכסנדר יהושע וייס), כולל שם נעוריה?", "detail": "תעודת הלידה של רחל (1952), או קבר האם."},
+    {"q": "מאיזו עיר בהונגריה בא אלכסנדר יהושע וייס, מתי נולד, מתי עלה, והאם נפטר?", "detail": "תיק העלייה שלו בגנזך המדינה, ואם נפטר: רישום חברה קדישא והמצבה, שעליה בדרך כלל כתוב שם האב."}
+  ],
+  "searched": [
+    {"what": "חיפוש כללי ברשת: \"אלכסנדר יהושע וייס\", Alexander Weiss + Rachel Miller, Gershon Miller (Geni/MyHeritage)", "result": "לא נמצא עץ קיים ציבורי; השמות נפוצים מדי בלי תאריכים ומקומות. כנראה העץ הקיים נמצא מאחורי התחברות."}
+  ],
+  "versions": [
+    {"v": 1, "date": "1 Dec 2026", "notes": "גרסה ראשונה: מה שהמשפחה יודעת. עוד אין רשומות."}
+  ],
+  "footer": "Built with the family-tree-research skill."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "avraham_weiss",
+  "name": "אברהם וייס",
+  "aliases": [
+    "Avraham Weiss"
+  ],
+  "names": [
+    {
+      "value": "אברהם וייס",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Avraham Weiss",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "reported",
+  "summary": "המצבה של בנו: \"ר' יהושע השל וייס / ב\"ר אברהם ז\"ל\" (קראתי בעצמי בתמונה ברזולוציה גבוהה, שנפתחה דרך MyHeritage). המצבה מזכירה \"בני משפחתו שנספו בשואה\". ייתכן שאברהם היה ביניהם. לפי דף העד, הנה (חנה) הייתה נשואה לאברהם וגרה ב־Kisujlak. לפי המשפחה אברהם היה מקישאוילוק (לפי המשפחה).",
+  "sources": [
+    "BG_HESHEL",
+    "YV_HENA"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "r21",
+  "from": "alter_mm",
+  "to": "dvora",
+  "kind": "parent",
+  "status": "reported",
+  "note": "ציון במחקר: קשר סביר. אינדקס IGRA ו־Geni. את הדף לא קראתי.",
+  "sources": [
+    "IGRA_DVORA_ROKACH"
+  ]
+}

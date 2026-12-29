@@ -1,0 +1,23 @@
+{
+  "id": "miryam_heyman",
+  "name": "מרים מריאשה",
+  "aliases": [
+    "Miryam Maryasha Heyman"
+  ],
+  "names": [
+    {
+      "value": "מרים מריאשה",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Miryam Maryasha Heyman",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "possible"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "chana",
+  "name": "חנה היימן",
+  "aliases": [
+    "Chana Zussman (Heyman)"
+  ],
+  "names": [
+    {
+      "value": "חנה היימן",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Chana Zussman (Heyman)",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    },
+    {
+      "value": "חנה זוסמן, לבית היימן",
+      "kind": "full",
+      "language": "he",
+      "script": "Hebr"
+    }
+  ],
+  "born": "1865",
+  "died": "1918",
+  "life": "deceased",
+  "status": "possible",
+  "summary": "ב־Geni: נולדה בווישנייבה ב־1865, נפטרה בכפר סבא ב־5.1.1918 ונקברה שם; בתם של יוסף אריה ליב הכהן היימן ומרים מריאשה. זו הייתה תקופת הגירוש מתל אביב ויפו לכפר סבא, אבל לא נמצא מקור שקושר אותה לגירוש.",
+  "sources": [
+    "GENI_CHANA"
+  ]
+}

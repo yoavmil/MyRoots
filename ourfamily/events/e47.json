@@ -1,0 +1,21 @@
+{
+  "id": "e47",
+  "kind": "migration",
+  "people": [
+    "bspiegel",
+    "dspiegel",
+    "tova"
+  ],
+  "text": "מעבר מBiel לVelky Dobroň",
+  "locations": [
+    {
+      "place": "biel",
+      "role": "origin"
+    },
+    {
+      "place": "dobrony",
+      "role": "destination"
+    }
+  ],
+  "status": "reported"
+}

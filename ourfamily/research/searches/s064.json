@@ -1,0 +1,16 @@
+{
+  "id": "s064",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "spiegel",
+  "repository": "DEGOB",
+  "scope": "DEGOB: חיפוש לפי מקום (Nagydobrony, Bély, Nagylucska, Szomotor, Kisújlak, Királyhelmec) ולפי שם (Spiegel, Handler)",
+  "query": "חיפוש לפי מקום (Nagydobrony, Bély, Nagylucska, Szomotor, Kisújlak, Királyhelmec) ולפי שם (Spiegel, Handler)",
+  "method": "index",
+  "outcome": "found",
+  "result": "השמות בעדויות הם בראשי תיבות, ולכן אין חיפוש לפי שם. לפי מקום: עדות 736 מנאג'דוברון: גטו אונגוואר 5 שבועות ואז אושוויץ; עדויות 124 ו־393: יהודי מחוז קיראיהלמץ (קישאוילוק וסומוטור) הובאו לגטו שטוראליאוהיי באפריל 1944. אין עדות מקישאוילוק עצמה.",
+  "control": "עם ביקורת: Munkács החזיר 234 עדויות.",
+  "sources": [
+    "DEGOB"
+  ]
+}

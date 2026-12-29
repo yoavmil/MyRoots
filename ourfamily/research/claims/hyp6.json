@@ -1,0 +1,18 @@
+{
+  "id": "hyp6",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-24T00:00:00Z",
+  "question": "mordechai-birthplace",
+  "subject": "people:mordechai",
+  "predicate": "השערה",
+  "value": "מרדכי ראובן רוקח נולד ביאשי ב־1865, לפני העלייה",
+  "state": "disputed",
+  "rationale": "בעד: בפנקס המוכתר: 1281 עות'מאנית, כלומר 1865/66.\nנגד: במפקד 1875 הוא בן 6, כלומר נולד בערך ב־1869, וגם Geni נותן 1869.",
+  "supporting": [
+    "read-warshavsky"
+  ],
+  "opposing": [
+    "read-src-mc1875-gershon"
+  ],
+  "next": "עמודת מקום הלידה בפנקס השני של ורשבסקי (מאה שערים, מתמונה 385). זה לא משנה את ספירת הדורות."
+}

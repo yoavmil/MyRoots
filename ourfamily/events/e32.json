@@ -1,0 +1,19 @@
+{
+  "id": "e32",
+  "kind": "death",
+  "year": 1940,
+  "people": [
+    "alter_mm"
+  ],
+  "text": "אלתר שטיינברג נפטר בירושלים. לפי מאגר הפטירות של ירושלים, 1939–1941. כנראה זה אלתר מנחם מנדל, אביה של דבורה רוקח.",
+  "sources": [
+    "IGRA_DEATH_ALTER"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

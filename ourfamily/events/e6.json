@@ -1,0 +1,23 @@
+{
+  "id": "e6",
+  "kind": "immigration",
+  "year": 1871,
+  "people": [
+    "israel_zalman"
+  ],
+  "text": "ישראל זלמן עולה מוונגרוב. אביה של חיה רחל, שנולדה בירושלים ב־1874 והייתה לאמו של נפתלי הרץ.",
+  "sources": [
+    "MC1875_ISRAELZALMAN"
+  ],
+  "locations": [
+    {
+      "place": "wegrow",
+      "role": "origin"
+    },
+    {
+      "place": "jerusalem",
+      "role": "destination"
+    }
+  ],
+  "status": "documented"
+}

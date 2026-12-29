@@ -1,0 +1,27 @@
+{
+  "id": "yehuda_weisz",
+  "name": "יהודה וייס",
+  "aliases": [
+    "Yehuda Weisz"
+  ],
+  "names": [
+    {
+      "value": "יהודה וייס",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Yehuda Weisz",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "documented",
+  "summary": "אביה של רחל שפיגל לבית וייס, לפי דף העד שמילא נינו מרדכי שפיגל. זו משפחת וייס אחרת, שאין לה קשר ידוע למשפחת וייס של סבא השל.",
+  "sources": [
+    "YV_RACHEL_SP"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "e34",
+  "kind": "death",
+  "year": 1948,
+  "people": [
+    "gershon_r",
+    "liba"
+  ],
+  "text": "גרשון רוקח נהרג. ב־9 ביולי, מאש ירדנית, בדרכו לקבור הרוג. חצי שנה קודם, בינואר, נפטרה אמו ליבע.",
+  "sources": [
+    "LAAD_GERSHON"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "yosef_heyman",
+  "name": "יוסף אריה לייב הכהן היימן",
+  "aliases": [
+    "Yosef Aryeh Leyb HaCohen Heyman"
+  ],
+  "names": [
+    {
+      "value": "יוסף אריה לייב הכהן היימן",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Yosef Aryeh Leyb HaCohen Heyman",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "possible"
+}

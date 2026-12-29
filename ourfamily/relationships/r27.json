@@ -1,0 +1,11 @@
+{
+  "id": "r27",
+  "from": "moshe_handler",
+  "to": "hena_handler",
+  "kind": "parent",
+  "status": "reported",
+  "note": "ציון במחקר: קשר סביר. דף העד של אלכסנדר על אמו: הוריה משה ולאה. שדה אחד בדף עד אחד.",
+  "sources": [
+    "YV_HENA"
+  ]
+}

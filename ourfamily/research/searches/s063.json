@@ -1,0 +1,16 @@
+{
+  "id": "s063",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "spiegel",
+  "repository": "Arolsen Archives",
+  "scope": "Arolsen Archives: שפיגל ווייס בכפרים של המשפחה",
+  "query": "שפיגל ווייס בכפרים של המשפחה",
+  "method": "index",
+  "outcome": "miss",
+  "result": "לא רץ: לפני כל חיפוש האתר מבקש הצהרת הסכמה משפטית בשם המשתמש. מחכה ליואב.",
+  "control": "החיפוש לא רץ.",
+  "sources": [
+    "AROLSEN"
+  ]
+}

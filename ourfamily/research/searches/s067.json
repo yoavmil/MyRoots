@@ -1,0 +1,16 @@
+{
+  "id": "s067",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "spiegel",
+  "repository": "Hungaricana, חיפוש טקסט מלא",
+  "scope": "Hungaricana, חיפוש טקסט מלא: Spiegel עם Dávidháza, Nagylucska; \"Spiegel Áron\"; Weisz עם Kisújlak; Handler עם Homonna",
+  "query": "Spiegel עם Dávidháza, Nagylucska; \"Spiegel Áron\"; Weisz עם Kisújlak; Handler עם Homonna",
+  "method": "index",
+  "outcome": "found",
+  "result": "רמזים, שנקראו בעמוד עצמו: Spiegel Léb, בעל פונדק ב־Uj-Dávidháza (1892); Spiegel Abrahám, תושב Új-Dávidháza (1890); Spiegel Ábrahám, בעל טחנה ב־Nagylucska, יליד 1868 (1940); Spiegel Áron מ־N.-lucskó (1887). עוד קטעים מ־1892 לנאג'לוצ'קה, \"Spiegel Izrael\" ו\"Händler Mór\" ליד Nagymihály עוד לא נפתחו. וייס בקישאוילוק והנדלר בהומונה: שום דבר שלנו.",
+  "control": "חלקי: בספר הכתובות של 1892 יש רשומה לקישאוילוק (Kepecs Mózes), כלומר הכפר מכוסה. חלק מהקטעים לא נפתחו, כי הדפדפן התנתק.",
+  "sources": [
+    "HUNG_1892_DIR"
+  ]
+}

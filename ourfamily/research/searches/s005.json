@@ -1,0 +1,13 @@
+{
+  "id": "s005",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-01T00:00:00Z",
+  "question": "general",
+  "repository": "מאגר איתור הקברים של הר הזיתים (cityofdavid.org.il)",
+  "scope": "מאגר איתור הקברים של הר הזיתים (cityofdavid.org.il)",
+  "query": "מאגר איתור הקברים של הר הזיתים (cityofdavid.org.il)",
+  "method": "index",
+  "outcome": "miss",
+  "result": "לא נבדק: באנר עוגיות שמציע רק \"קבל הכל\" חוסם את הטופס. הבאנר לא אושר בשמך.",
+  "control": "החיפוש לא בוצע."
+}

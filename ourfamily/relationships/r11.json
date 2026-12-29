@@ -1,0 +1,12 @@
+{
+  "id": "r11",
+  "from": "avraham_weiss",
+  "to": "alexander",
+  "kind": "parent",
+  "status": "documented",
+  "note": "ציון במחקר: קשר מוכח. המצבה: \"ר' יהושע השל וייס ב\"ר אברהם\", ודף העד שמילא אלכסנדר עצמו על אמו. שני מקורות, ואחד מהם ממקור ראשון.",
+  "sources": [
+    "BG_HESHEL",
+    "YV_HENA"
+  ]
+}

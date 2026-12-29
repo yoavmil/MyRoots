@@ -1,0 +1,22 @@
+{
+  "id": "e18",
+  "kind": "record",
+  "year": 1909,
+  "people": [
+    "mordechai",
+    "liba",
+    "gershon_r",
+    "batsheva_sofer"
+  ],
+  "text": "משפחת רוקח בפנקס המוכתר. מאה שערים, בית 143: מרדכי בן גרשון רוקח, הבנים אהרן נחום וגרשון, אמו בת שבע בת הרש, ואשתו ליבא בת משה.",
+  "sources": [
+    "FS_WARSHAVSKY_143"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

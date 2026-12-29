@@ -1,0 +1,16 @@
+{
+  "id": "s056",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "nachum-origin",
+  "repository": "OpenTree archive discovery",
+  "scope": "OpenTree archive discovery: \"Nachum Miller\" (1860±30), \"Gershon Rokach\" (1866±40)",
+  "query": "\"Nachum Miller\" (1860±30), \"Gershon Rokach\" (1866±40)",
+  "method": "index",
+  "outcome": "miss",
+  "result": "אפס תוצאות. האינדקס לא מכסה את האזורים שלנו, ולכן האפס לא מלמד כלום. לבדוק שוב כשהמאגר יגדל.",
+  "control": "בלי ביקורת: האינדקס לא מכסה את ירושלים, ליטא או הונגריה.",
+  "sources": [
+    "OPENTREE_INDEX"
+  ]
+}

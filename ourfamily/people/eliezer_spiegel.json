@@ -1,0 +1,27 @@
+{
+  "id": "eliezer_spiegel",
+  "name": "אליעזר שפיגל",
+  "aliases": [
+    "Eliezer Spiegel"
+  ],
+  "names": [
+    {
+      "value": "אליעזר שפיגל",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Eliezer Spiegel",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "documented",
+  "summary": "לפי דף העד שמילא נכדו מרדכי שפיגל ב־1955, אליעזר הוא אביו של ברוך שפיגל. קודם קראתי את השם בטעות \"אלימלך\". בהגדלה של כתב היד כתוב \"אליעזר\". נכדו הבכור, אליעזר בן ה־18, נקרא כנראה על שמו.",
+  "sources": [
+    "YV_BARUCH"
+  ]
+}

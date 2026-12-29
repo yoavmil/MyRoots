@@ -1,0 +1,23 @@
+{
+  "id": "moshe_zussman",
+  "name": "ר' משה זוסמן",
+  "aliases": [
+    "Moshe Zussman"
+  ],
+  "names": [
+    {
+      "value": "ר' משה זוסמן",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Moshe Zussman",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "possible"
+}

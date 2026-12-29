@@ -1,0 +1,27 @@
+{
+  "id": "ita_spiegel",
+  "name": "איטה",
+  "aliases": [
+    "Ita (Spiegel)"
+  ],
+  "names": [
+    {
+      "value": "איטה",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Ita (Spiegel)",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "documented",
+  "summary": "לפי דף העד שמילא נכדה מרדכי שפיגל, איטה היא אמו של ברוך שפיגל. כך קראתי את כתב היד. נכדתה איטה (\"ייטו\"), בת השמונה, נקראה כנראה על שמה.",
+  "sources": [
+    "YV_BARUCH"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "israel_mordechai_spiegel",
+  "name": "ישראל מרדכי שפיגל",
+  "aliases": [
+    "Israel Mordechai Spiegel"
+  ],
+  "names": [
+    {
+      "value": "ישראל מרדכי שפיגל",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Israel Mordechai Spiegel",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "documented",
+  "summary": "בעלה של רחל שפיגל, לבית וייס, ואביו של זכריה שפיגל, לפי דפי העד שמילא נכדו מרדכי שפיגל ב־1993. לפי רשימה מספר תורני, דבורה, אשת ברוך שפיגל, היא \"בת ישראל\". נכדו מרדכי נקרא כנראה על שמו. בדפי העד אין עליו תאריכים, וייתכן שהוא נפטר לפני המלחמה.\nבמאגר USHMM: Arnold Spiegel מ־Nagylucska, ושם אמו Róza Weisz. רוזה היה שם אזרחי נפוץ לרחל, ורחל לבית וייס, אשתו של ישראל מרדכי, הייתה מהכפר הזה. אולי ארנולד הוא בנם, אח של דבורה וזכריה. זה רמז: שם וכפר בלבד, ורק שורת האינדקס גלויה. באותו כפר יש גם Aranka Spiegel, אם הוגו לבוביץ' (נולד 1919). בכפר חי גם Spiegel Ábrahám, בעל טחנה, יליד 1868, ובשנת 1887 למד Spiegel Áron מ־N.-lucskó בבית המדרש בקישווארדה. אין שום רשומה שקושרת אותם לישראל מרדכי.\n**רישום לידה של בנו (דצמבר 2026):** Zsigmond נולד ב־30.4.1896 במונקאץ'; האב SPIEGL Marton מ־Nagy Lucska, האם WEISZ Roza ממונקאץ'. זה זכריה: במפקד 1930 Zigmund שפיגל נולד ב־1.4.1896 במחוז מונקאץ', וכפר המוצא שלו Veľká Lučka <<SLK1930_SOMOTOR_SP>>. Márton הוא השם האזרחי הרגיל למרדכי, ו־Róza לרחל. כך יש מקור אזרחי מ־1896, שאינו תלוי בדפי העד, לזוג מרדכי שפיגל ורחל וייס ולבנם זכריה. נכדו הבכור מצד דבורה נרשם ב־1921 כ־Izrael Márton, ככל הנראה על שמו ואחרי מותו. ארנולד שפיגל מנאג'לוצ'קה, שאמו Róza Weisz <<USHMM_HSV>>, הוא כנראה עוד בן. ב־Nagylucska היה גם Israel Spiegel אחר, פועל יום, עם אשתו Leie Szabo וילדים מ־1887 עד 1894; הוא לא שלנו.",
+  "sources": [
+    "YV_RACHEL_SP",
+    "YV_ZECHARJA",
+    "YV_DVORA",
+    "USHMM_HSV",
+    "FELVIDEK_1940",
+    "KISVARDA_1887",
+    "JG_SUBCARP_ZSIGMOND"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "e13",
+  "kind": "birth",
+  "year": 1896,
+  "people": [
+    "israel_mordechai_spiegel",
+    "rachel_weisz"
+  ],
+  "text": "זכריה שפיגל נולד. בנם של ישראל מרדכי ורחל שפיגל, ואחיה של דבורה. ברישום הלידה האזרחי: Zsigmond, נולד ב־30.4.1896 במונקאץ', בן Márton Spiegl מ־Nagy Lucska ו־Róza Weisz. לימים סוחר בסומוטור; במפקד 1930 הוא רשום שם כ־Zigmund, עם אשתו Helena ושישה ילדים.",
+  "sources": [
+    "JG_SUBCARP_ZSIGMOND"
+  ],
+  "locations": [
+    {
+      "place": "lucky",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

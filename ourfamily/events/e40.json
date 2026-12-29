@@ -1,0 +1,20 @@
+{
+  "id": "e40",
+  "kind": "death",
+  "year": 1996,
+  "people": [
+    "tova",
+    "alexander"
+  ],
+  "text": "טובה ויהושע השל וייס נפטרים. בהפרש של שלושה חודשים. שניהם קבורים באחיעזר.",
+  "sources": [
+    "BG_TOVA"
+  ],
+  "locations": [
+    {
+      "place": "tzafria",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

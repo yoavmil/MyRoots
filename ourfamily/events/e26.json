@@ -1,0 +1,20 @@
+{
+  "id": "e26",
+  "kind": "move",
+  "year": 1926,
+  "people": [
+    "bspiegel",
+    "dspiegel"
+  ],
+  "text": "המשפחה עוברת ל־Bieľ. ברוך רשום כמי שהגיע ל־Bieľ ב־10.2.1926.",
+  "sources": [
+    "SLK1930_BIEL"
+  ],
+  "locations": [
+    {
+      "place": "biel",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

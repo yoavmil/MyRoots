@@ -1,0 +1,18 @@
+{
+  "id": "ruled9",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "tova-sari",
+  "subject": "people:tova",
+  "predicate": "זיהוי שנבדק",
+  "value": "טובה היא Sári, שנולדה ב־16.10.1927",
+  "state": "rejected",
+  "rationale": "Sári גרה ב־1930 עם ההורים, ולפי דף העד של מרדכי נספתה. Blanka, שנולדה לברוך ולדבורה ב־1920 וגרה ב־1930 מחוץ לבית, ליד קישאוילוק, מתאימה לכינוי \"בלונקו\".",
+  "supporting": [],
+  "opposing": [
+    "read-src-slk1930-biel",
+    "read-src-yv-sara",
+    "read-jg_blanka",
+    "read-cz1930_imbreg"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "e4",
+  "kind": "birth",
+  "year": 1866,
+  "people": [
+    "raphael"
+  ],
+  "text": "רפאל חיים מילר נולד. לפי Geni. לפי אלבום המשפחה נולד בעיר העתיקה, אבל במפקדים של 1866 ו־1875 המשפחה לא בירושלים, כך שכנראה נולד בליטא.",
+  "sources": [
+    "GENI_RAPHAEL"
+  ],
+  "locations": [
+    {
+      "place": "vabolnik",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

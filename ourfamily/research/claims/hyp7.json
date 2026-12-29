@@ -1,0 +1,17 @@
+{
+  "id": "hyp7",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-24T00:00:00Z",
+  "question": "spiegel",
+  "subject": "people:dspiegel",
+  "predicate": "השערה",
+  "value": "זכריה (Zigmund) מסומוטור הוא אחיה של דבורה, ו\"משפחת שפיגל האחרת\" ביד ושם היא אותה משפחה",
+  "state": "supported",
+  "rationale": "בעד: הוא נולד ב־1896, כפר המוצא שלו הוא Veľká Lučka, והוא היה בעל בית בסומוטור. ביד ושם: זכריה, יליד 1896, סוחר בסומוטור.\nנגד: בדפי העד של \"המשפחה האחרת\" הוא יליד 1894, ושם האם שונה.",
+  "supporting": [
+    "read-src-slk1930-somotor-sp",
+    "read-yv_zecharja"
+  ],
+  "opposing": [],
+  "next": "להשוות את שמות הילדים בדפי העד של המשפחה האחרת לרשימה מהמפקד: Ernest, Edit, Piroska, Sára, Alexander, Ľudovít."
+}

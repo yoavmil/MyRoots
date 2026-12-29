@@ -1,0 +1,24 @@
+{
+  "base":0,"by":"Example researcher","summary":"Fictional register exercise. Preserve the conflicting dates and resume on the next scan.",
+  "changes":{
+    "version":2,"title":"Soler family exercise","root":"ana",
+    "people":[{"id":"ana","name":"Ana Soler","life":"deceased","names":[{"kind":"as recorded","value":"Ána Soler","language":"es","sources":["register"]}]}],
+    "events":[{"id":"arrival","people":["ana"],"roles":[{"person":"ana","role":"passenger"}],"kind":"arrival","when":{"original":"1948 or 1950","normalized":{"kind":"alternatives","dates":["1948","1950"]}},"locations":[{"role":"destination","place":"val"}],"text":"Arrival year disputed","status":"disputed","sources":["register","letter"]}],
+    "places":[{"id":"val","name":"Valparaíso"}],
+    "sources":[{"id":"register","title":"Fictional arrivals book","repository":"Example city archive","collection":"Arrivals","reference":"B-1"},{"id":"letter","title":"Family letter"}],
+    "media":[{"id":"scan","people":["ana"],"events":["arrival"],"sources":["register"],"caption":"Unverified scan","kind":"document","private":true}],
+    "study":{
+      "questions":[{"id":"when","question":"When did Ana arrive?","subjects":["people:ana","events:arrival"],"state":"open","next":"Open scan 18 and check its continuation header","by":"Reader","at":"2026-01-02T10:00:00Z"}],
+      "searches":[
+        {"id":"index","question":"when","repository":"Example archive","scope":"1948–1950 index","query":"Soler","variants":["Soler","Soller"],"method":"index","outcome":"miss","result":"Index returned nothing. Coverage is unknown.","by":"Reader","at":"2026-01-02T10:01:00Z"},
+        {"id":"browse","question":"when","repository":"Example archive","scope":"Book B-1","query":"Read arrival list","pages":[{"first":12,"last":17}],"method":"browse","outcome":"partial","resume":"Scan 18","result":"Possible passenger on scan 17","sources":["register"],"by":"Reader","at":"2026-01-02T10:04:00Z"}
+      ],
+      "readings":[
+        {"id":"line","source":"register","search":"browse","media":"scan","scan":17,"printedPage":"12 verso","entry":"4","region":[10,50,300,34],"locator":"B-1, row 4","method":"visual","transcript":"A. Soler, 1948","observation":"Initial only. Last digit partly obscured.","by":"Reader","at":"2026-01-02T10:07:00Z"},
+        {"id":"note","source":"letter","locator":"Paragraph 2","method":"visual","observation":"The letter instead gives 1950","by":"Reader","at":"2026-01-02T10:09:00Z"}
+      ],
+      "claims":[{"id":"date","question":"when","subject":"events:arrival","predicate":"year","value":"1948","state":"disputed","rationale":"The passenger initial alone does not resolve identity.","supporting":["line"],"opposing":["note"],"by":"Reader","at":"2026-01-02T10:10:00Z"}],
+      "tasks":[{"id":"next","question":"when","action":"Compare the continuation page with the original letter","state":"open","searches":["browse"],"by":"Reader","at":"2026-01-02T10:11:00Z"}]
+    }
+  }
+}

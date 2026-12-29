@@ -1,0 +1,13 @@
+{
+  "id": "spiegel",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-28T00:00:00Z",
+  "subjects": [
+    "people:dspiegel",
+    "people:bspiegel"
+  ],
+  "question": "זכריה (Zigmund) מסומוטור הוא אחיה של דבורה, ו\"משפחת שפיגל האחרת\" ביד ושם היא אותה משפחה?",
+  "state": "open",
+  "priority": "low",
+  "next": "להשוות את שמות הילדים בדפי העד של המשפחה האחרת לרשימה מהמפקד: Ernest, Edit, Piroska, Sára, Alexander, Ľudovít."
+}

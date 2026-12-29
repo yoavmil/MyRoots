@@ -1,0 +1,24 @@
+{
+  "id": "e8",
+  "kind": "immigration",
+  "year": 1878,
+  "people": [
+    "nochem",
+    "raphael"
+  ],
+  "text": "משפחת נחום מילר מגיעה מליטא. לפי המשפחה, מוואבאלניק (Vabalninkas) שבמחוז וילנה. השנה משוערת, בין 1874 ל־1881: פיליפ נולד ב\"קובנה\" ב־1874, וקלרה בירושלים ב־1881.",
+  "sources": [
+    "MC_VABALNINKAS"
+  ],
+  "locations": [
+    {
+      "place": "vabolnik",
+      "role": "origin"
+    },
+    {
+      "place": "jerusalem",
+      "role": "destination"
+    }
+  ],
+  "status": "documented"
+}

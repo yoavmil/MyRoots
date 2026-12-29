@@ -1,0 +1,19 @@
+{
+  "id": "e1",
+  "kind": "birth",
+  "year": 1830,
+  "people": [
+    "gershon_sofer"
+  ],
+  "text": "גרשון נולד. בערך, לפי גילו במפקד 1875. לא הוכרע אם זה גרשון מיאשי או גרשון ב\"ר מרדכי מביחוב (נולד בערך ב־1825).",
+  "sources": [
+    "MC1875_GERSHON_SCAN"
+  ],
+  "locations": [
+    {
+      "place": "iasi",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

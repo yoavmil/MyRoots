@@ -1,0 +1,35 @@
+{
+  "id": "hena_handler",
+  "name": "חנה (הנה) הנדלר",
+  "aliases": [
+    "Hena (Chana) Weiss née Handler"
+  ],
+  "names": [
+    {
+      "value": "חנה (הנה) הנדלר",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Hena (Chana) Weiss née Handler",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    },
+    {
+      "value": "חנה (הנה) וייס, לבית הנדלר",
+      "kind": "full",
+      "language": "he",
+      "script": "Hebr"
+    }
+  ],
+  "born": "בערך 1884",
+  "died": "1944",
+  "life": "deceased",
+  "status": "documented",
+  "summary": "נרצחה באושוויץ ב־1944, בגיל 60 בערך\n\nדף עד שמילא בנה אלכסנדר וייס: הנה/חנה וייס לבית הנדלר, בת 60, נולדה ב־Homonna (היום Humenné) לאביה משה ולאמה לאה, אשתו של אברהם, עקרת בית, גרה ב־Kisujlak ונרצחה באושוויץ. לפי המשפחה היא מהעיירה סומוטור (לפי המשפחה). דף העד מציין את Homonna כמקום הלידה. ייתכן ששתי הגרסאות נכונות: נולדה בהומונה וגרה בסומוטור לפני הנישואין.",
+  "sources": [
+    "YV_HENA"
+  ]
+}

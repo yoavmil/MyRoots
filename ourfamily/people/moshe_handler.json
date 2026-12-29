@@ -1,0 +1,27 @@
+{
+  "id": "moshe_handler",
+  "name": "משה הנדלר",
+  "aliases": [
+    "Moshe Handler"
+  ],
+  "names": [
+    {
+      "value": "משה הנדלר",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Moshe Handler",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "documented",
+  "summary": "לפי דף העד שמילא נכדו אלכסנדר וייס, משה הוא אביה של הנה (חנה) וייס לבית הנדלר. בדף לא מופיעים תאריכים ומקומות שלו. שם המשפחה הנדלר מוסק משם הנעורים של בתו.",
+  "sources": [
+    "YV_HENA"
+  ]
+}

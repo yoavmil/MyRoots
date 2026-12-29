@@ -1,0 +1,13 @@
+{
+  "id": "s001",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-01T00:00:00Z",
+  "question": "weiss-hungary",
+  "repository": "Geni (search pages)",
+  "scope": "Geni (search pages): אלכסנדר וייס, טובה וייס, ברוך וייס",
+  "query": "אלכסנדר וייס, טובה וייס, ברוך וייס",
+  "method": "index",
+  "outcome": "miss",
+  "result": "לא נמצא פרופיל שמתאים למשפחת וייס מצפריה.",
+  "control": "ביקורת חלשה: באותו חיפוש ב־Geni נמצאו פרופילים של משפחות מילר ורוקח."
+}

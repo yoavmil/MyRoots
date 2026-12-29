@@ -1,0 +1,21 @@
+{
+  "id": "e24",
+  "kind": "birth",
+  "year": 1921,
+  "people": [
+    "bspiegel",
+    "dspiegel",
+    "tova"
+  ],
+  "text": "ילדי ברוך ודבורה נולדים. מרדכי (Izrael Márton) נולד ב־11.11.1921 ב־Beregújfalu, הוא Nové Selo שליד ברגסס; ברוך היה אז מנהל יערות. אחריו Piroska (1923) ו־Malvin (1924, נפטרה ב־1925). האחרים נולדו ב־Biel בין 1926 ל־1936. בהמשך עברה המשפחה ל־Velky Dobroň.",
+  "sources": [
+    "YV_ELIEZER_B"
+  ],
+  "locations": [
+    {
+      "place": "biel",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "e44",
+  "kind": "migration",
+  "people": [
+    "chana",
+    "nechama"
+  ],
+  "text": "מעבר מוישנייבה לירושלים",
+  "locations": [
+    {
+      "place": "vishnyeva",
+      "role": "origin"
+    },
+    {
+      "place": "jerusalem",
+      "role": "destination"
+    }
+  ],
+  "status": "reported"
+}

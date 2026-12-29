@@ -1,0 +1,14 @@
+{
+  "id": "s003",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-01T00:00:00Z",
+  "question": "general",
+  "repository": "Geni profile pages",
+  "scope": "Geni profile pages",
+  "query": "Geni profile pages",
+  "method": "index",
+  "outcome": "blocked",
+  "result": "לא נבדק: האתר חסם עם בדיקת רובוטים; נעשה שימוש רק בדפי החיפוש.",
+  "control": "החיפוש לא בוצע.",
+  "resume": "נעצר בהתחברות, בחסימה או בבדיקת \"אני לא רובוט\". לחזור אחרי שיואב מתחבר, ולא לעקוף את החסימה."
+}

@@ -1,0 +1,28 @@
+{
+  "id": "bracha",
+  "name": "ברכה",
+  "aliases": [
+    "Bracha Steinberg"
+  ],
+  "names": [
+    {
+      "value": "ברכה",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Bracha Steinberg",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "documented",
+  "summary": "ב־Geni: אשתו של אלתר מנחם מנדל שטיינברג; אחותה רשומה בשם איטה לאה. שם הנעורים שלה לא ידוע. ברשומות הנישואין של שניים מילדיה, חיים (1932) ושיינדיל (1940), הם רשומים \"בן/בת אלתר וברכה\".",
+  "sources": [
+    "GENI_BRACHA",
+    "IGRA_STEINBERG_MAR"
+  ]
+}

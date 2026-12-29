@@ -1,0 +1,20 @@
+{
+  "id": "e42",
+  "kind": "migration",
+  "people": [
+    "gershon_sofer"
+  ],
+  "text": "מעבר מביחוב (Bykhaw) לירושלים (1865?)",
+  "locations": [
+    {
+      "place": "bykhaw",
+      "role": "origin"
+    },
+    {
+      "place": "jerusalem",
+      "role": "destination"
+    }
+  ],
+  "status": "reported",
+  "year": 1865
+}

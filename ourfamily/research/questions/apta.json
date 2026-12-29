@@ -1,0 +1,12 @@
+{
+  "id": "apta",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-28T00:00:00Z",
+  "subjects": [
+    "people:alexander"
+  ],
+  "question": "האם יש קרבה לרבי אברהם יהושע העשיל מאפטא?",
+  "state": "open",
+  "priority": "low",
+  "next": "לשאול ממי שמעו את המסורת."
+}

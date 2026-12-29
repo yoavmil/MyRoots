@@ -1,0 +1,11 @@
+{
+  "id": "r12",
+  "from": "hena_handler",
+  "to": "alexander",
+  "kind": "parent",
+  "status": "documented",
+  "note": "ציון במחקר: קשר מוכח. דף העד שמילא אלכסנדר עצמו על אמו הנה: עדות ממקור ראשון.",
+  "sources": [
+    "YV_HENA"
+  ]
+}

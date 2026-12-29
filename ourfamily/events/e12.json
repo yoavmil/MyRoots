@@ -1,0 +1,19 @@
+{
+  "id": "e12",
+  "kind": "record",
+  "year": 1895,
+  "people": [
+    "mordechai"
+  ],
+  "text": "ברית המילה של אהרן נחום. מרדכי ראובן רוקח מודיע בעיתון חבצלת על נדבה לכבוד ברית בנו, בח' באב תרנ\"ה.",
+  "sources": [
+    "HZT1895_BRIT"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ruled4",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-24T00:00:00Z",
+  "question": "steinberg",
+  "subject": "people:dvora",
+  "predicate": "זיהוי שנבדק",
+  "value": "\"דבורה שטיינברג, בת אלתר, אשת ישראל\" (נפוס 1909)",
+  "state": "rejected",
+  "rationale": "ב־1909 היא כבר הייתה נשואה, ולכן אינה דבורה שלנו. דבורה שלנו נישאה לגרשון רוקח, שנולד ב־1901.",
+  "supporting": [],
+  "opposing": [
+    "read-src-igra-dvora-rokach"
+  ]
+}

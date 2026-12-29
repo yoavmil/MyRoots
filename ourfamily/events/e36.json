@@ -1,0 +1,20 @@
+{
+  "id": "e36",
+  "kind": "testimony",
+  "year": 1955,
+  "people": [
+    "bspiegel",
+    "tova"
+  ],
+  "text": "מרדכי שפיגל ממלא דף עד. ביפו, על אביו ברוך. משם עולים שמות ההורים, אליעזר ואיטה.",
+  "sources": [
+    "YV_BARUCH"
+  ],
+  "locations": [
+    {
+      "place": "telaviv",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

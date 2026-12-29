@@ -1,0 +1,20 @@
+{
+  "id": "e16",
+  "kind": "birth",
+  "year": 1901,
+  "people": [
+    "gershon_r",
+    "nechama"
+  ],
+  "text": "גרשון רוקח נולד בירושלים. ובאותה שנה נולדה בווישנייבה נחמה דובה זוסמן.",
+  "sources": [
+    "LAAD_GERSHON"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "e39",
+  "kind": "testimony",
+  "year": 1993,
+  "people": [
+    "dspiegel",
+    "rachel_weisz",
+    "israel_mordechai_spiegel"
+  ],
+  "text": "מרדכי שפיגל ממלא שוב דפי עד. בתל אביב, על אחיו ואחיותיו, על סבתו רחל ועל דודו זכריה. כך נודעו ההורים של דבורה.",
+  "sources": [
+    "YV_RACHEL_SP"
+  ],
+  "locations": [
+    {
+      "place": "telaviv",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "s007",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-01T00:00:00Z",
+  "question": "weiss-hungary",
+  "repository": "יד ושם",
+  "scope": "יד ושם: Weiss + Velky Dobrany",
+  "query": "Weiss + Velky Dobrany",
+  "method": "index",
+  "coverage": "כיסוי לפי מה שנרשם בחיפוש: יד ושם: Weiss + Velky Dobrany",
+  "outcome": "negative",
+  "result": "0 תוצאות. עם Dobrony וחיפוש לפי צליל: 73 תוצאות לוייס מנאג'דוברון, קישדוברון ועוד. אי אפשר לקשר אף אחת מהן בלי שמות הורי יהושע העשל.",
+  "control": "עם ביקורת: אותו טופס עם Spiegel ואותה עיירה מצא 16 רשומות."
+}

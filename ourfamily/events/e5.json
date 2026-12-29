@@ -1,0 +1,19 @@
+{
+  "id": "e5",
+  "kind": "birth",
+  "year": 1869,
+  "people": [
+    "mordechai"
+  ],
+  "text": "מרדכי ראובן רוקח נולד בירושלים. הדור הראשון בקו רוקח שנולד בירושלים.",
+  "sources": [
+    "GENI_MORDECHAI"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

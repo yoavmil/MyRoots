@@ -1,0 +1,16 @@
+{
+  "id": "s044",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "clara-family",
+  "repository": "Manitoba Vital Statistics, לידות",
+  "scope": "Manitoba Vital Statistics, לידות: FREEDMAN (התאמה מדויקת), 76 תוצאות; פתחתי שבע מהן ב־Detail View",
+  "query": "FREEDMAN (התאמה מדויקת), 76 תוצאות; פתחתי שבע מהן ב־Detail View",
+  "method": "index",
+  "outcome": "found",
+  "result": "נמצא Hymae Freedman, 5.8.1907, וויניפג, שם האם Clara Miller. שש לידות אחרות (שני Harry, Herry, Harvey Hymie ועוד שתיים) הן של אמהות אחרות. כ־60 לידות Freedman/Friedman בין 1902 ל־1926 עוד לא נפתחו.",
+  "control": "עם ביקורת: החיפוש מוצא רשומות ידועות; את Hymae מצאתי באותה שיטה.",
+  "sources": [
+    "MB_BIRTH_HYMAE"
+  ]
+}

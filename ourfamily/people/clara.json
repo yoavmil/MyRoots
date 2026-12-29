@@ -1,0 +1,25 @@
+{
+  "id": "clara",
+  "name": "קלרה פרידמן",
+  "born": "1881",
+  "died": "1936",
+  "life": "deceased",
+  "status": "documented",
+  "summary": "חנה חייקע. נולדה בירושלים ב־13.8.1881, נפטרה בוויניפג ב־17.4.1936 (המצבה: \"בת ר' נחום\"). בעלה Morris (Maurice) Freedman, יליד רוסיה, נגר מחרטה. שבעה ילדים: חיים (Hymie, 1907), שרה, הארי, ויליאם, רוז, אן, אדית. במפקד 1931: נולדה ב־Palestine, ושני הוריה נולדו ברוסיה",
+  "sources": [
+    "FAG_CLARA",
+    "MB_DEATH_CLARA",
+    "MB_BIRTH_HYMAE",
+    "CA1931_FREEDMAN",
+    "CA1916_FREEDMAN",
+    "CA1921_FREEDMAN",
+    "CA1926_FREEDMAN",
+    "LA1939_ANNE",
+    "FS_TREE_CLARA"
+  ],
+  "aliases": [
+    "Clara Freedman",
+    "Clara Miller",
+    "חנה חייקע"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "alexander_wegrow",
+  "name": "אלכסנדר",
+  "aliases": [
+    "Alexander (of Węgrów)"
+  ],
+  "names": [
+    {
+      "value": "אלכסנדר",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Alexander (of Węgrów)",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "documented",
+  "summary": "המצבה של בנו: \"ר' ישראל זלמן ב\"ר אלכסנדר חייט מווינגראווע\". לא ידוע אם הגיע לארץ. \"חייט\" יכול להיות מקצוע או שם משפחה.",
+  "sources": [
+    "MOO_ISRAELZALMAN"
+  ]
+}

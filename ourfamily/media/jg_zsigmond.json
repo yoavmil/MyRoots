@@ -1,0 +1,20 @@
+{
+  "id": "jg_zsigmond",
+  "caption": "זכריה נולד: האב Márton, האם Róza Weisz",
+  "filename": "jg_zsigmond.png",
+  "people": [
+    "israel_mordechai_spiegel",
+    "rachel_weisz",
+    "dspiegel"
+  ],
+  "events": [
+    "e13"
+  ],
+  "sources": [
+    "JG_SUBCARP_ZSIGMOND"
+  ],
+  "kind": "document",
+  "transcription": "מפתח JewishGen לרישום הלידות האזרחי של אזור מונקאץ' (ארכיון זקרפטיה). Márton הוא השם האזרחי של מרדכי, ו־Róza של רחל. זה מקור אזרחי מ־1896, שאינו תלוי בדפי העד.\n\nילד: Zsigmond (זכריה), 30.4.1896, מונקאץ'\nאב: SPIEGL Marton, מ־Nagy Lucska\nאם: WEISZ Roza, ממונקאץ'\nמקור: Fund 1606, Opus 15, Delo 59, שורה 337",
+  "status": "documented",
+  "sha256": "a96fe352a06f018ecedd1b84a2bd0dcc6dd95f8ffa81bacf568f41609ddc166d"
+}

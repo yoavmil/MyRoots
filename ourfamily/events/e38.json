@@ -1,0 +1,19 @@
+{
+  "id": "e38",
+  "kind": "death",
+  "year": 1993,
+  "people": [
+    "batsheva"
+  ],
+  "text": "בת שבע נפטרה. בהושענא רבה.",
+  "sources": [
+    "BG_BATSHEVA"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

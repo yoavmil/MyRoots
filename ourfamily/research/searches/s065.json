@@ -1,0 +1,16 @@
+{
+  "id": "s065",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "spiegel",
+  "repository": "USHMM Survivors and Victims",
+  "scope": "USHMM Survivors and Victims: Spiegel + Baruch; Spiegel + Nagydobrony; Spiegel 1921±2; Spiegel + Újdávidháza; Spiegel + Nagylucska; Spiegel + Szomotor; כל השמות מ־Kisújlak",
+  "query": "Spiegel + Baruch; Spiegel + Nagydobrony; Spiegel 1921±2; Spiegel + Újdávidháza; Spiegel + Nagylucska; Spiegel + Szomotor; כל השמות מ־Kisújlak",
+  "method": "index",
+  "outcome": "found",
+  "result": "ברוך, ושפיגל בנאג'דוברון: אין. רמזים: Arnold Spiegel, אמו Róza Weisz, מ־Nagylucska; Lena ו־Zali Spiegel מ־Újdávidháza; Weisz Etel (1908), Terez (1910) ו־Géza (1916) מ־Kisújlak. אנדריי ומיקולאש שפיגל מסומוטור הם ממשק בית אחר. רק שורת האינדקס גלויה מחוץ למוזיאון.",
+  "control": "עם ביקורת: Nagydobrony כמקום החזיר 87 שמות.",
+  "sources": [
+    "USHMM_HSV"
+  ]
+}

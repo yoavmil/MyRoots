@@ -1,0 +1,21 @@
+{
+  "id": "e29",
+  "kind": "census",
+  "year": 1930,
+  "people": [
+    "bspiegel",
+    "dspiegel",
+    "tova"
+  ],
+  "text": "מפקד צ'כוסלובקיה ב־Bieľ. ב־1.12.1930 גרים בבית 159 ברוך, דבורה וחמישה ילדים: מרדכי, אליעזר, שרה, מינדל ויהודה לייב. טובה לא רשומה בבית.",
+  "sources": [
+    "SLK1930_BIEL"
+  ],
+  "locations": [
+    {
+      "place": "biel",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

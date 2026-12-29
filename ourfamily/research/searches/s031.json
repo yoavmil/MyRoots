@@ -1,0 +1,13 @@
+{
+  "id": "s031",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-23T00:00:00Z",
+  "question": "spiegel",
+  "repository": "Arolsen Archives (Spiegel Sara)",
+  "scope": "Arolsen Archives (Spiegel Sara)",
+  "query": "Arolsen Archives (Spiegel Sara)",
+  "method": "index",
+  "outcome": "miss",
+  "result": "לא נבדק: בדפדפן של יואב החיפוש לא החזיר תוצאות. ניסיתי שלוש פעמים ועצרתי.",
+  "control": "החיפוש לא בוצע."
+}

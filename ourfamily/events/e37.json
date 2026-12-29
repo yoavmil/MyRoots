@@ -1,0 +1,19 @@
+{
+  "id": "e37",
+  "kind": "death",
+  "year": 1968,
+  "people": [
+    "naftali"
+  ],
+  "text": "נפתלי הרץ נפטר. בשבת, י\"ב בטבת תשכ\"ח.",
+  "sources": [
+    "BG_NAFTALI"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

@@ -1,0 +1,15 @@
+{
+  "id": "ruled6",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-24T00:00:00Z",
+  "question": "chana-dvora",
+  "subject": "people:rachel",
+  "predicate": "זיהוי שנבדק",
+  "value": "צבי יהודה וייס, בן דב ומלכה (תיק בוועדת כהן־קדמי)",
+  "state": "rejected",
+  "rationale": "ילד אחר: ההורים שלו אינם יהושע וטובה.",
+  "supporting": [],
+  "opposing": [
+    "read-src-isa-kedmi"
+  ]
+}

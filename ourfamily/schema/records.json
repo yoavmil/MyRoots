@@ -1,0 +1,1780 @@
+{
+  "family": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "version": {
+        "type": "number",
+        "const": 2
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "root": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "site": {
+        "default": {
+          "start": "Tree",
+          "language": "auto",
+          "accent": "pine",
+          "contributions": true
+        },
+        "type": "object",
+        "properties": {
+          "start": {
+            "default": "Tree",
+            "type": "string",
+            "enum": [
+              "Tree",
+              "Timeline",
+              "Globe",
+              "Sources"
+            ]
+          },
+          "language": {
+            "default": "auto",
+            "type": "string",
+            "enum": [
+              "auto",
+              "he",
+              "en"
+            ]
+          },
+          "accent": {
+            "default": "pine",
+            "type": "string",
+            "enum": [
+              "pine",
+              "ocean",
+              "clay"
+            ]
+          },
+          "contributions": {
+            "default": true,
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "start",
+          "language",
+          "accent",
+          "contributions"
+        ],
+        "additionalProperties": false
+      },
+      "shareMedia": {
+        "maxItems": 10000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      }
+    },
+    "required": [
+      "version",
+      "title",
+      "site"
+    ],
+    "additionalProperties": false
+  },
+  "people": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "published": {
+        "type": "boolean"
+      },
+      "private": {
+        "type": "boolean"
+      },
+      "sources": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "documented",
+          "reported",
+          "possible",
+          "disputed"
+        ]
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 450
+        }
+      },
+      "names": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "kind": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "language": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "script": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "when": {
+              "type": "object",
+              "properties": {
+                "original": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 450
+                },
+                "calendar": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 64
+                },
+                "normalized": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "on",
+                            "about",
+                            "before",
+                            "after",
+                            "since",
+                            "until"
+                          ]
+                        },
+                        "date": {
+                          "type": "string",
+                          "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "date"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "between",
+                            "period"
+                          ]
+                        },
+                        "start": {
+                          "type": "string",
+                          "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                        },
+                        "end": {
+                          "type": "string",
+                          "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "start",
+                        "end"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "alternatives",
+                            "multiple"
+                          ]
+                        },
+                        "dates": {
+                          "minItems": 2,
+                          "maxItems": 100,
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "dates"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "original"
+              ],
+              "additionalProperties": false
+            },
+            "sources": {
+              "maxItems": 1000,
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+              }
+            }
+          },
+          "required": [
+            "value",
+            "kind"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "born": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "died": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "life": {
+        "type": "string",
+        "enum": [
+          "living",
+          "deceased",
+          "unknown"
+        ]
+      },
+      "summary": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      }
+    },
+    "required": [
+      "id",
+      "name"
+    ],
+    "additionalProperties": false
+  },
+  "relationships": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "published": {
+        "type": "boolean"
+      },
+      "private": {
+        "type": "boolean"
+      },
+      "sources": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "documented",
+          "reported",
+          "possible",
+          "disputed"
+        ]
+      },
+      "from": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "to": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "parent",
+          "partner",
+          "sibling",
+          "cousin",
+          "guardian",
+          "uncle_aunt"
+        ]
+      },
+      "lineage": {
+        "type": "string",
+        "enum": [
+          "biological",
+          "adoptive",
+          "foster",
+          "step",
+          "unknown"
+        ]
+      },
+      "note": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      }
+    },
+    "required": [
+      "id",
+      "from",
+      "to",
+      "kind"
+    ],
+    "additionalProperties": false
+  },
+  "places": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "published": {
+        "type": "boolean"
+      },
+      "private": {
+        "type": "boolean"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 450
+        }
+      },
+      "names": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "kind": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "language": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "script": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "when": {
+              "type": "object",
+              "properties": {
+                "original": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 450
+                },
+                "calendar": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 64
+                },
+                "normalized": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "on",
+                            "about",
+                            "before",
+                            "after",
+                            "since",
+                            "until"
+                          ]
+                        },
+                        "date": {
+                          "type": "string",
+                          "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "date"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "between",
+                            "period"
+                          ]
+                        },
+                        "start": {
+                          "type": "string",
+                          "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                        },
+                        "end": {
+                          "type": "string",
+                          "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "start",
+                        "end"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "kind": {
+                          "type": "string",
+                          "enum": [
+                            "alternatives",
+                            "multiple"
+                          ]
+                        },
+                        "dates": {
+                          "minItems": 2,
+                          "maxItems": 100,
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                          }
+                        }
+                      },
+                      "required": [
+                        "kind",
+                        "dates"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "original"
+              ],
+              "additionalProperties": false
+            },
+            "sources": {
+              "maxItems": 1000,
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+              }
+            }
+          },
+          "required": [
+            "value",
+            "kind"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "country": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "lat": {
+        "type": "number",
+        "minimum": -90,
+        "maximum": 90
+      },
+      "lng": {
+        "type": "number",
+        "minimum": -180,
+        "maximum": 180
+      },
+      "precision": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      }
+    },
+    "required": [
+      "id",
+      "name"
+    ],
+    "additionalProperties": false
+  },
+  "events": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "published": {
+        "type": "boolean"
+      },
+      "private": {
+        "type": "boolean"
+      },
+      "sources": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "documented",
+          "reported",
+          "possible",
+          "disputed"
+        ]
+      },
+      "people": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "kind": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "date": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "year": {
+        "type": "integer",
+        "minimum": -5000,
+        "maximum": 2200
+      },
+      "endYear": {
+        "type": "integer",
+        "minimum": -5000,
+        "maximum": 2200
+      },
+      "when": {
+        "type": "object",
+        "properties": {
+          "original": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 450
+          },
+          "calendar": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "normalized": {
+            "oneOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "on",
+                      "about",
+                      "before",
+                      "after",
+                      "since",
+                      "until"
+                    ]
+                  },
+                  "date": {
+                    "type": "string",
+                    "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "date"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "between",
+                      "period"
+                    ]
+                  },
+                  "start": {
+                    "type": "string",
+                    "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                  },
+                  "end": {
+                    "type": "string",
+                    "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                  }
+                },
+                "required": [
+                  "kind",
+                  "start",
+                  "end"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "kind": {
+                    "type": "string",
+                    "enum": [
+                      "alternatives",
+                      "multiple"
+                    ]
+                  },
+                  "dates": {
+                    "minItems": 2,
+                    "maxItems": 100,
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^\\d{4}(-\\d\\d(-\\d\\d)?)?$"
+                    }
+                  }
+                },
+                "required": [
+                  "kind",
+                  "dates"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "required": [
+          "original"
+        ],
+        "additionalProperties": false
+      },
+      "roles": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "person": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            }
+          },
+          "required": [
+            "person",
+            "role"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "text": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "locations": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "place": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+            },
+            "role": {
+              "type": "string",
+              "enum": [
+                "site",
+                "origin",
+                "destination",
+                "record",
+                "context",
+                "possible",
+                "burial"
+              ]
+            }
+          },
+          "required": [
+            "place",
+            "role"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "accounts": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "person": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 20000
+            },
+            "sources": {
+              "maxItems": 1000,
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+              }
+            },
+            "status": {
+              "type": "string",
+              "enum": [
+                "documented",
+                "reported",
+                "possible",
+                "disputed"
+              ]
+            }
+          },
+          "required": [
+            "person",
+            "text"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "id",
+      "people",
+      "kind",
+      "text"
+    ],
+    "additionalProperties": false
+  },
+  "sources": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "published": {
+        "type": "boolean"
+      },
+      "private": {
+        "type": "boolean"
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "citation": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "repository": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "collection": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "reference": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "accessed": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+      },
+      "kind": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "url": {
+        "type": "string",
+        "maxLength": 2048,
+        "format": "uri"
+      }
+    },
+    "required": [
+      "id",
+      "title"
+    ],
+    "additionalProperties": false
+  },
+  "media": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "published": {
+        "type": "boolean"
+      },
+      "private": {
+        "type": "boolean"
+      },
+      "sources": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "documented",
+          "reported",
+          "possible",
+          "disputed"
+        ]
+      },
+      "sha256": {
+        "type": "string",
+        "pattern": "^[a-f0-9]{64}$"
+      },
+      "derivedFrom": {
+        "type": "object",
+        "properties": {
+          "media": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+          },
+          "page": {
+            "type": "integer",
+            "exclusiveMinimum": 0,
+            "maximum": 9007199254740991
+          },
+          "region": {
+            "type": "array",
+            "items": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              },
+              {
+                "type": "integer",
+                "exclusiveMinimum": 0,
+                "maximum": 9007199254740991
+              }
+            ],
+            "additionalItems": false,
+            "minItems": 4,
+            "maxItems": 4
+          }
+        },
+        "required": [
+          "media"
+        ],
+        "additionalProperties": false
+      },
+      "filename": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 255,
+        "pattern": "^[^/\\\\\\x00]+$"
+      },
+      "caption": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "transcription": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "translation": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "people": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "events": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "portrait",
+          "document",
+          "photo",
+          "audio",
+          "pdf"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "caption",
+      "people"
+    ],
+    "additionalProperties": false
+  },
+  "notes": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "published": {
+        "type": "boolean"
+      },
+      "private": {
+        "type": "boolean"
+      },
+      "sources": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "documented",
+          "reported",
+          "possible",
+          "disputed"
+        ]
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "research",
+          "memory",
+          "anecdote"
+        ]
+      },
+      "people": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "text": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "by": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "date": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      }
+    },
+    "required": [
+      "id",
+      "people",
+      "text"
+    ],
+    "additionalProperties": false
+  },
+  "organizations": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "published": {
+        "type": "boolean"
+      },
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "kind": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "aliases": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 450
+        }
+      },
+      "sources": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "events": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "places": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "connections": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "person": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+            },
+            "role": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "status": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 450
+            },
+            "sources": {
+              "maxItems": 1000,
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+              }
+            }
+          },
+          "required": [
+            "person",
+            "role"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "note": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      }
+    },
+    "required": [
+      "id",
+      "name",
+      "kind"
+    ],
+    "additionalProperties": false
+  },
+  "questions": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "by": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "at": {
+        "type": "string",
+        "format": "date-time",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+      },
+      "subjects": {
+        "minItems": 1,
+        "maxItems": 500,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^(people|relationships|events|places|media|sources|notes|organizations):[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "state": {
+        "type": "string",
+        "enum": [
+          "open",
+          "in_progress",
+          "waiting",
+          "resolved",
+          "abandoned"
+        ]
+      },
+      "next": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "resolution": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "priority": {
+        "type": "string",
+        "enum": [
+          "high",
+          "normal",
+          "low"
+        ]
+      }
+    },
+    "required": [
+      "id",
+      "by",
+      "at",
+      "subjects",
+      "question",
+      "state"
+    ],
+    "additionalProperties": false
+  },
+  "searches": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "by": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "at": {
+        "type": "string",
+        "format": "date-time",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+      },
+      "question": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "repository": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "scope": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "query": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "url": {
+        "type": "string",
+        "maxLength": 2048,
+        "format": "uri"
+      },
+      "variants": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 450
+        }
+      },
+      "filters": {
+        "type": "object",
+        "propertyNames": {
+          "type": "string",
+          "maxLength": 100
+        },
+        "additionalProperties": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 450
+        }
+      },
+      "method": {
+        "type": "string",
+        "enum": [
+          "index",
+          "browse",
+          "ocr",
+          "request",
+          "interview",
+          "other"
+        ]
+      },
+      "outcome": {
+        "type": "string",
+        "enum": [
+          "found",
+          "miss",
+          "negative",
+          "blocked",
+          "quota",
+          "partial",
+          "pending"
+        ]
+      },
+      "coverage": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "control": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "pages": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "first": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991
+            },
+            "last": {
+              "type": "integer",
+              "exclusiveMinimum": 0,
+              "maximum": 9007199254740991
+            }
+          },
+          "required": [
+            "first",
+            "last"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "result": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "sources": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "resume": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "costUSD": {
+        "type": "number",
+        "minimum": 0
+      }
+    },
+    "required": [
+      "id",
+      "by",
+      "at",
+      "question",
+      "repository",
+      "scope",
+      "query",
+      "method",
+      "outcome",
+      "result"
+    ],
+    "additionalProperties": false
+  },
+  "readings": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "by": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "at": {
+        "type": "string",
+        "format": "date-time",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+      },
+      "source": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "search": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "media": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "locator": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "scan": {
+        "type": "integer",
+        "exclusiveMinimum": 0,
+        "maximum": 9007199254740991
+      },
+      "printedPage": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "entry": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "region": {
+        "type": "array",
+        "items": [
+          {
+            "type": "number",
+            "minimum": 0
+          },
+          {
+            "type": "number",
+            "minimum": 0
+          },
+          {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        ],
+        "additionalItems": false,
+        "minItems": 4,
+        "maxItems": 4
+      },
+      "language": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "transcript": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "translation": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "observation": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "method": {
+        "type": "string",
+        "enum": [
+          "index",
+          "machine",
+          "visual",
+          "testimony",
+          "other"
+        ]
+      },
+      "supersedes": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      }
+    },
+    "required": [
+      "id",
+      "by",
+      "at",
+      "source",
+      "locator",
+      "observation",
+      "method"
+    ],
+    "additionalProperties": false
+  },
+  "claims": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "by": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "at": {
+        "type": "string",
+        "format": "date-time",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+      },
+      "question": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "subject": {
+        "type": "string",
+        "pattern": "^(people|relationships|events|places|media|sources|notes|organizations):[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "predicate": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "value": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "object": {
+        "type": "string",
+        "pattern": "^(people|relationships|events|places|media|sources|notes|organizations):[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "state": {
+        "type": "string",
+        "enum": [
+          "hypothesis",
+          "reported",
+          "supported",
+          "disputed",
+          "rejected"
+        ]
+      },
+      "rationale": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "supporting": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "opposing": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "supersedes": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "next": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      }
+    },
+    "required": [
+      "id",
+      "by",
+      "at",
+      "question",
+      "subject",
+      "predicate",
+      "value",
+      "state",
+      "rationale",
+      "supporting",
+      "opposing"
+    ],
+    "additionalProperties": false
+  },
+  "tasks": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "by": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "at": {
+        "type": "string",
+        "format": "date-time",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))T(?:(?:[01]\\d|2[0-3]):[0-5]\\d:[0-5]\\d(?:\\.\\d+)?(?:Z|([+-](?:[01]\\d|2[0-3]):[0-5]\\d)))$"
+      },
+      "question": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "action": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "state": {
+        "type": "string",
+        "enum": [
+          "open",
+          "in_progress",
+          "waiting",
+          "resolved",
+          "abandoned"
+        ]
+      },
+      "repository": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "instructions": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "links": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "maxLength": 2048,
+          "format": "uri"
+        }
+      },
+      "dependsOn": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      },
+      "assignee": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "due": {
+        "type": "string",
+        "format": "date",
+        "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+      },
+      "result": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 20000
+      },
+      "searches": {
+        "maxItems": 1000,
+        "type": "array",
+        "items": {
+          "type": "string",
+          "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+        }
+      }
+    },
+    "required": [
+      "id",
+      "by",
+      "at",
+      "question",
+      "action",
+      "state"
+    ],
+    "additionalProperties": false
+  },
+  "identifiers": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "subject": {
+        "type": "string",
+        "pattern": "^(people|relationships|events|places|media|sources|notes|organizations):[a-zA-Z0-9][a-zA-Z0-9._-]{0,95}$"
+      },
+      "system": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "value": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 450
+      },
+      "url": {
+        "type": "string",
+        "maxLength": 2048,
+        "format": "uri"
+      }
+    },
+    "required": [
+      "id",
+      "subject",
+      "system",
+      "value"
+    ],
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "yoav",
+  "name": "יואב מילר",
+  "aliases": [
+    "Yoav Miller"
+  ],
+  "names": [
+    {
+      "value": "יואב מילר",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Yoav Miller",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "living",
+  "status": "reported",
+  "summary": "נקודת ההתחלה של העץ."
+}

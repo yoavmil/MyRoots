@@ -1,0 +1,22 @@
+{
+  "id": "mc1875_gershon",
+  "caption": "מפקד מונטיפיורי: משפחת גרשון סופר",
+  "filename": "mc1875_gershon.jpg",
+  "people": [
+    "gershon_sofer",
+    "batsheva_sofer",
+    "mordechai"
+  ],
+  "events": [
+    "e1",
+    "e3",
+    "e7"
+  ],
+  "sources": [
+    "MC1875_GERSHON_SCAN"
+  ],
+  "kind": "document",
+  "transcription": "מפקד יהודי ירושלים שערך משה מונטיפיורי, 1875. כולל ווהלין, מס' 4701. הבן ראובן הוא מרדכי ראובן.\n\nשם: Gershon Sofer\nגיל: 45\nמקום לידה: Iași, רומניה\nשנת עלייה: 1866\nמקצוע: סופר; ראש הישיבה בבית המדרש פועלי צדק\nאשתו: Batsheva Sofer\nילדים: Miriam 15, Tzivia 9, Reuven 6\nהערה: באותה שנה היו בירושלים עוד שני סופרים בשם גרשון: מביחוב (חב\"ד) ומקלווריה (פרושים)",
+  "status": "documented",
+  "sha256": "011767d47130c99dc1b64e990e8e92b267236e058638c32fb9798c385eedd6a1"
+}

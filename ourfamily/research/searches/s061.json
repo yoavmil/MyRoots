@@ -1,0 +1,17 @@
+{
+  "id": "s061",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "gershon-identity",
+  "repository": "Open Jerusalem",
+  "scope": "Open Jerusalem: חיפוש Miller; Rokach",
+  "query": "חיפוש Miller; Rokach",
+  "method": "browse",
+  "outcome": "blocked",
+  "result": "החיפוש החזיר 403 ואחר כך 429, ועצרתי. בדפדוף: אין רישום של פנקס נתינים של קונסוליה רוסית, אוסטרית או רומנית. יש תיק של מפקד ירושלים 1939 (CZA J4), \"סרוק\".",
+  "control": "החיפוש לא רץ.",
+  "sources": [
+    "OPENJERUSALEM"
+  ],
+  "resume": "נעצר בהתחברות, בחסימה או בבדיקת \"אני לא רובוט\". לחזור אחרי שיואב מתחבר, ולא לעקוף את החסימה."
+}

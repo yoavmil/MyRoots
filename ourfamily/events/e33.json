@@ -1,0 +1,23 @@
+{
+  "id": "e33",
+  "kind": "deportation",
+  "year": 1944,
+  "people": [
+    "hena_handler",
+    "bspiegel",
+    "dspiegel",
+    "alexander",
+    "tova"
+  ],
+  "text": "השואה. אמו של סבא השל, חנה, ואחותו טובה נרצחו באושוויץ, ואחיו אביגדור נספה באוקראינה. הוריה של סבתא טובה, ברוך ודבורה שפיגל, נרצחו באושוויץ עם רוב ילדיהם.",
+  "sources": [
+    "YV_HENA"
+  ],
+  "locations": [
+    {
+      "place": "auschwitz",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

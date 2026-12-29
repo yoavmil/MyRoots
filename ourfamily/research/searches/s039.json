@@ -1,0 +1,14 @@
+{
+  "id": "s039",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-26T00:00:00Z",
+  "question": "clara-family",
+  "repository": "Manitoba Vital Statistics, אינדקס חינמי",
+  "scope": "Manitoba Vital Statistics, אינדקס חינמי: פטירות, Clara 1936; נישואים Freedman (81 רשומות)",
+  "query": "פטירות, Clara 1936; נישואים Freedman (81 רשומות)",
+  "method": "index",
+  "outcome": "partial",
+  "result": "נמצאה Clara Freedman, נפטרה בוויניפג ב־17.4.1936 בגיל 54, רישום 1936-016178. נישואים: אין Clara Miller או Freedman מתאימה. כנראה נישאה לפני ההגירה.",
+  "control": "עם ביקורת: החיפוש מצא עוד 9 נשים בשם Clara שנפטרו ב־1936.",
+  "resume": "בעץ הישן לא נרשם מקור לממצא או שהחיפוש לא הושלם. לחזור לאותו מאגר ולקשר את הרשומה שנמצאה."
+}

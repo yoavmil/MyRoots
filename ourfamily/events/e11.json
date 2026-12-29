@@ -1,0 +1,21 @@
+{
+  "id": "e11",
+  "kind": "birth",
+  "year": 1895,
+  "people": [
+    "naftali",
+    "haya",
+    "raphael"
+  ],
+  "text": "נפתלי הרץ נולד בירושלים. בב' בטבת תרנ\"ו (19.12.1895), לפי אלבום המשפחה. \"יליד ירושלים\", כך כתוב על מצבתו.",
+  "sources": [
+    "BG_NAFTALI"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

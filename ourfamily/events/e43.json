@@ -1,0 +1,19 @@
+{
+  "id": "e43",
+  "kind": "migration",
+  "people": [
+    "zussman"
+  ],
+  "text": "מעבר מוילנה לירושלים",
+  "locations": [
+    {
+      "place": "vilna",
+      "role": "origin"
+    },
+    {
+      "place": "jerusalem",
+      "role": "destination"
+    }
+  ],
+  "status": "reported"
+}

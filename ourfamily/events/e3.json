@@ -1,0 +1,24 @@
+{
+  "id": "e3",
+  "kind": "immigration",
+  "year": 1866,
+  "people": [
+    "gershon_sofer",
+    "batsheva_sofer"
+  ],
+  "text": "גרשון עולה לירושלים. לפי מפקד 1875: גרשון מיאשי עלה ב־1866 לכולל ווהלין. המועמד השני, גרשון ב\"ר מרדכי מביחוב, עלה ב־1865 לכולל חב\"ד.",
+  "sources": [
+    "MC1875_GERSHON_SCAN"
+  ],
+  "locations": [
+    {
+      "place": "iasi",
+      "role": "origin"
+    },
+    {
+      "place": "jerusalem",
+      "role": "destination"
+    }
+  ],
+  "status": "documented"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "s072",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "spiegel",
+  "repository": "JewishGen Hungary Database (אחרי אישור החברות)",
+  "scope": "JewishGen Hungary Database (אחרי אישור החברות): שפיגל + Nagylucska; שפיגל + Teréz; שפיגל + Bernát; שפיגל + Blanka; שפיגל + Margit",
+  "query": "שפיגל + Nagylucska; שפיגל + Teréz; שפיגל + Bernát; שפיגל + Blanka; שפיגל + Margit",
+  "method": "index",
+  "outcome": "found",
+  "result": "Subcarpathia Births: Zsigmond (30.4.1896), בן Marton Spiegl ו־Roza Weisz; ילדי Bernat ו־Terez Spiegel: Blanka (1920), Izrael Marton (1921), Piroska (1923), Malvin ו־Elvira (1924). מפקד 1930: Blanka Spiegel אורחת באימרג. לא נמצאו: הלידה של ברוך מ־1888, נישואי ברוך ודבורה מ־1919, לידת דבורה מ־1898, ומרגיטה שפיגל ילידת 1904. ב־Nagylucska יש גם Israel Spiegel אחר (אשתו Leie Szabo), ובאוידאווידהאזה Bernát Spiegel אחר (אשתו Mili Svimmer).",
+  "control": "עם ביקורת: החיפושים החזירו עשרות רשומות שפיגל מאותם כפרים, כך שהמאגר מכסה אותם. הרישום האזרחי התחיל באוקטובר 1895, ולכן לידה מ־1888 לא צפויה בו.",
+  "sources": [
+    "JG_SUBCARP_BERNAT_TEREZ"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "e2",
+  "kind": "birth",
+  "year": 1862,
+  "people": [
+    "zussman"
+  ],
+  "text": "בנימין יצחק זוסמן נולד בווילנה. לפי Geni.",
+  "sources": [
+    "GENI_ZUSSMAN"
+  ],
+  "locations": [
+    {
+      "place": "vilna",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

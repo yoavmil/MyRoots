@@ -1,0 +1,16 @@
+{
+  "id": "s054",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "nachum-origin",
+  "repository": "JewishGen, מאגר ליטא (LitvakSIG)",
+  "scope": "JewishGen, מאגר ליטא (LitvakSIG): MILER, ונחום/נעמי/רפאל",
+  "query": "MILER, ונחום/נעמי/רפאל",
+  "method": "index",
+  "outcome": "miss",
+  "result": "לא נמצא נחום שלנו או ילדיו. נמצא Nokhum Miler בקובנה ב־1898, בן 48 (לא שלנו), ומשפחות Miler/Muler בוואבאלניק ב־1912–1915. MILLER בדיוק והרשימה המלאה של מחוז פוניבז' עוד לא נקראו.",
+  "control": "חלקי: נקרא רק חלק מהחומר.",
+  "sources": [
+    "JG_LITHUANIA_MILER"
+  ]
+}

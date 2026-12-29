@@ -1,0 +1,21 @@
+{
+  "id": "e45",
+  "kind": "migration",
+  "people": [
+    "avraham_weiss",
+    "hena_handler",
+    "alexander"
+  ],
+  "text": "מעבר מKisújlak לצפריה ואחיעזר",
+  "locations": [
+    {
+      "place": "kisujlak",
+      "role": "origin"
+    },
+    {
+      "place": "tzafria",
+      "role": "destination"
+    }
+  ],
+  "status": "reported"
+}

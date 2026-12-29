@@ -1,0 +1,14 @@
+{
+  "id": "album_haya",
+  "caption": "חיה רחל מילר",
+  "filename": "album_haya.jpg",
+  "people": [
+    "haya",
+    "israel_zalman",
+    "naftali"
+  ],
+  "kind": "document",
+  "transcription": "דיוקן מאלבום המשפחה.\n\nכיתוב: חיה רחל רעייתו, אמא של נפתלי, נולדה אף היא בעיר העתיקה בירושלים",
+  "status": "reported",
+  "sha256": "59497ce23209afeaf66a2a2fa02a1370b493fa45c04e8bd9b24feab8afe1804d"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "e25",
+  "kind": "marriage",
+  "year": 1921,
+  "people": [
+    "naftali",
+    "nechama",
+    "haya",
+    "raphael"
+  ],
+  "text": "נפתלי הרץ נושא את דובה נחמה. ברשומת הנישואין בירושלים: \"בן רפאל חיים וחיה רחל\".",
+  "sources": [
+    "IGRA_MAR1921_NAFTALI"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

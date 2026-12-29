@@ -1,0 +1,15 @@
+{
+  "id": "ruled7",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-24T00:00:00Z",
+  "question": "weiss-hungary",
+  "subject": "people:avraham_weiss",
+  "predicate": "זיהוי שנבדק",
+  "value": "Ferdinand Weisz בסומוטור (מפקד 1930)",
+  "state": "rejected",
+  "rationale": "יליד הונגריה, שהגיע לסומוטור ב־1920; אשתו Eta ובתו Judita. לא מתאים לאברהם וייס ולחנה.",
+  "supporting": [],
+  "opposing": [
+    "read-src-slk1930-somotor-all"
+  ]
+}

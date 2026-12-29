@@ -1,0 +1,144 @@
+{
+ "note": "סימני דרך בסרטים ובאוספים בלי אינדקס, כדי לא לכייל מחדש בכל פעם. מספרי התמונות לפי מציג FamilySearch (מתחילים ב־1).",
+ "films": [
+  {
+   "id": "FS DGS 8189383 (film 1365280)",
+   "title": "Notebooks of Todros Warshavsky + Memorial books (Jerusalem City Archives, RG 66A)",
+   "catalog": "https://www.familysearch.org/en/search/catalog/koha:156700",
+   "viewer": "https://www.familysearch.org/search/film/008189383",
+   "access": "חינם, עם התחברות ל־FamilySearch",
+   "landmarks": [
+    {
+     "images": "7–96",
+     "what": "פריט 1: הפנקס של המוכתר אלתר ברנבלום, 1869–1915 (בכותרת של FamilySearch: Memorial books 1865–1912). ראו את הפריט koha:279291 למטה"
+    },
+    {
+     "images": "97",
+     "what": "כרטיס כותרת: Item 1, Lists of Ottoman citizens 1824–1909"
+    },
+    {
+     "images": "98–328",
+     "what": "פנקס 1: נתינים עות'מאנים לפי שכונה. עמודות: מספר משק בית, שם, שם האב, משפחה, שנת לידה רומית (מוסיפים 584), לפעמים מקום לידה. אחריו הבנים, האישה, הבנות ובני משפחה נוספים"
+    },
+    {
+     "images": "249",
+     "what": "מאה שערים, בית 143: מרדכי בן גרשון רוקח (IGRA Warshavsky 3387–3391)"
+    },
+    {
+     "images": "250",
+     "what": "מאה שערים, בית 146: יהודה בן יצחק לוריא (IGRA 3403). נקודת כיול"
+    },
+    {
+     "images": "329",
+     "what": "כרטיס כותרת: Item 2, List of Ashkenazi males of Ottoman citizenship 1824–1905"
+    },
+    {
+     "images": "330",
+     "what": "דף שער: \"פנקס הגברים האשכנזים נתינים עותמאנים בירושלים, מסודר לפי מקום המגורים, הוכן לצורך גיוס במלחמת העולם I\""
+    },
+    {
+     "images": "331",
+     "what": "מפתח שכונות, עם מספרי עמודים. מאה שערים בעמוד 118"
+    },
+    {
+     "images": "385–394+",
+     "what": "מאה שערים (עמ' 118 והלאה). עמודות: מספר, שם ובנים, שנה רומית מקוצרת (305 = 1305), מקום לידה, \"נפטר\". עברתי על תמונות 386–393 ולא מצאתי רוקח. הבדיקה חלקית"
+    },
+    {
+     "images": "396",
+     "what": "כרטיס כותרת: Item 3 (פנקס 3, 1871–1888, לפי שנה עברית)"
+    }
+   ],
+   "index_calibration": "IGRA \"1824-1909-Warshavsky-Mukhtar-N\" ממספר את האנשים ברצף לאורך פנקס 1, בערך 22 לתמונה. N=3403 נמצא בתמונה 250."
+  },
+  {
+   "id": "FS catalog koha:279291",
+   "title": "Notebook of Alter Berenblum, 1869–1915",
+   "catalog": "https://www.familysearch.org/en/search/catalog/koha:279291",
+   "landmarks": [
+    {
+     "images": "7–61 בערך",
+     "what": "רשימת יהודים נתינים עות'מאנים (עמ' 2–61 לפי הקטלוג)"
+    },
+    {
+     "images": "17",
+     "what": "עמ' 12, שנה 301 (פרק הגברים לפי שנת לידה, 1883–1896). כ־5 תמונות לשנה"
+    },
+    {
+     "images": "27",
+     "what": "עמ' 21, שנה 303"
+    },
+    {
+     "images": "88–95",
+     "what": "פרקים לפי שכונה (\"X – N נפשות\"). עמודות, מימין לשמאל: כולל (הוד, ווארשא, ווילנא, ווהלין, רומניה...), מספר, שם (לפעמים \"בן X\"), שנת לידה רומית מקוצרת (284–298 = 1868–1882). כנראה פנקס 1905, שלפי הקטלוג כולל תאריכי לידה"
+    },
+    {
+     "images": "92–93",
+     "what": "\"מוסלמה – 76 נפשות\" (כנראה הרובע המוסלמי). בתמונה 93: שורה 134 נחמיה רוקח (IGRA 1333), שורה 158 יוסף אליעזר רוקח (IGRA 1347)"
+    },
+    {
+     "images": "96",
+     "what": "סוף הפריט. מתמונה 97 מתחילים פנקסי ורשבסקי"
+    }
+   ],
+   "note": "המקור של IGRA \"Alter Berenblum and Todros Warshavsky Mukhtar Books\" (מאגר Census Nufus 1886-1918, מאגר מסמכים FamilySearch Library). מספרי IGRA של ברנבלום מגיעים עד כ־1449 ומסודרים לפי סדר הפנקס.",
+   "viewer": "https://www.familysearch.org/search/film/008189383",
+   "film": "אותו סרט: DGS 8189383, תמונות 7–96",
+   "index_calibration": "IGRA ברנבלום 1333 ו־1347 נמצאים בתמונה 93. מספר 596 (אהרן בן מרדכי, יליד 1895) נמצא כנראה בפרק לפי שנות לידה, סביב תמונה 60–70 (לא נבדק)."
+  },
+  {
+   "id": "Slovakiana SL1930, okres Kráľovský Chlmec",
+   "title": "מפקד צ'כוסלובקיה 1930",
+   "catalog": "https://slovakiana.sk/scitacie-harky",
+   "landmarks": [
+    {
+     "images": "Bieľ 271/397, בית 159 (cair-ko14m79)",
+     "what": "משפחת Bernát Spiegel"
+    },
+    {
+     "images": "Somotor 269/240, בית 76 (cair-kozz12)",
+     "what": "משפחת Zigmund Spiegel"
+    },
+    {
+     "images": "Somotor 269/251, בית 86 (cair-ko14ab8)",
+     "what": "Ferdinand Weisz (לא שלנו)"
+    }
+   ],
+   "tech": "API: wcm.slovakiana.sk/censussheet/search ו־/censussheet/KEY. תמונות IIIF ב־content.slovakiana.sk, עם אזורים בפיקסלים (אזורים באחוזים לא עובדים). רק דרך הדפדפן של יואב"
+  },
+  {
+   "id": "Montefiore censuses, scans",
+   "title": "סריקות הדפים המקוריים של מפקדי מונטיפיורי",
+   "catalog": "https://www.montefioreendowment.org.uk/census-search/",
+   "access": "חינם, בלי התחברות. בתוצאות החיפוש, עמודת Scan היא קישור ל־PDF של הדף",
+   "landmarks": [
+    {
+     "images": "12000012",
+     "what": "1875, כולל ווארשא, ירושלים. שורה 8: ר' ישראל זלמן (ID 4520)"
+    },
+    {
+     "images": "12000023",
+     "what": "1875, כולל ווהלין, ירושלים. שורה 1: ר' גרשון מיאסי (ID 4701)"
+    },
+    {
+     "images": "12000045",
+     "what": "1875, רשימת החכמים והמנהיגים של כולל חסידים ווהלין. שורה 15: הר\"ר גרשון סופר"
+    }
+   ],
+   "note": "כשיש שתי סריקות לאותה רשומה, הקישור באתר שבור (\"12000023, 12000045.pdf\"). צריך לפתוח כל אחת בנפרד."
+  },
+  {
+   "id": "Manitoba Vital Statistics",
+   "title": "אינדקס הלידות, הנישואים והפטירות של מניטובה",
+   "catalog": "https://vitalstats.gov.mb.ca/Query.php",
+   "access": "חיפוש חינם; העתק של רישום מקורי: 12 דולר קנדי, בדואר או בפקס, 4–6 שבועות",
+   "landmarks": [
+    {
+     "images": "1936-016178",
+     "what": "פטירה: Clara Freedman, 17.4.1936, Winnipeg, בת 54"
+    }
+   ],
+   "note": "\"Match Any\" בשם הפרטי מתעלם ממנו בפועל. עדיף Match Exactly עם שנה."
+  }
+ ]
+}

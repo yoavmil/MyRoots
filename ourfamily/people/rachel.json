@@ -1,0 +1,31 @@
+{
+  "id": "rachel",
+  "name": "רחל וייס",
+  "aliases": [
+    "Rachel Weiss"
+  ],
+  "names": [
+    {
+      "value": "רחל וייס",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Rachel Weiss",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    },
+    {
+      "value": "רחל מילר, לבית וייס",
+      "kind": "full",
+      "language": "he",
+      "script": "Hebr"
+    }
+  ],
+  "born": "1952",
+  "life": "living",
+  "status": "reported",
+  "summary": "נולדה בארץ; הוריה עלו מהונגריה (לפי המשפחה)."
+}

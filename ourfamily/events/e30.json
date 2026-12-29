@@ -1,0 +1,19 @@
+{
+  "id": "e30",
+  "kind": "birth",
+  "year": 1930,
+  "people": [
+    "batsheva"
+  ],
+  "text": "בת שבע רוקח נולדה. לפי Geni.",
+  "sources": [
+    "GENI_BATSHEVA"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

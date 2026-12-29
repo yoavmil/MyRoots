@@ -1,0 +1,20 @@
+{
+  "id": "e20",
+  "kind": "death",
+  "year": 1916,
+  "people": [
+    "zussman",
+    "alexander"
+  ],
+  "text": "בנימין יצחק זוסמן נפטר. בימי הרעב של מלחמת העולם הראשונה. קבור בהר הזיתים. באותה שנה נולד בזמפלין אביגדור וייס.",
+  "sources": [
+    "MOO_ZUSSMAN"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

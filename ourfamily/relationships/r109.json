@@ -1,0 +1,19 @@
+{
+  "id": "r109",
+  "from": "naomi",
+  "to": "clara",
+  "kind": "parent",
+  "status": "reported",
+  "note": "אח/ות של רפאל חיים מילר, לפי רשימת האחים בעץ.",
+  "sources": [
+    "FAG_CLARA",
+    "MB_DEATH_CLARA",
+    "MB_BIRTH_HYMAE",
+    "CA1931_FREEDMAN",
+    "CA1916_FREEDMAN",
+    "CA1921_FREEDMAN",
+    "CA1926_FREEDMAN",
+    "LA1939_ANNE",
+    "FS_TREE_CLARA"
+  ]
+}

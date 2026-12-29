@@ -1,0 +1,19 @@
+{
+  "id": "e14",
+  "kind": "death",
+  "year": 1897,
+  "people": [
+    "israel_zalman"
+  ],
+  "text": "ישראל זלמן נפטר. קבור בהר הזיתים, בחלקת הפרושים. המצבה נותנת את שם אביו, אלכסנדר.",
+  "sources": [
+    "MOO_ISRAELZALMAN"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "yv_baruch",
+  "caption": "מרדכי שפיגל כותב על אביו",
+  "filename": "yv_baruch.jpg",
+  "people": [
+    "bspiegel",
+    "dspiegel",
+    "tova",
+    "eliezer_spiegel",
+    "ita_spiegel"
+  ],
+  "events": [
+    "e36"
+  ],
+  "sources": [
+    "YV_BARUCH"
+  ],
+  "kind": "document",
+  "transcription": "דף עד על ברוך שפיגל, אביה של סבתא טובה, שמילא אחיה מרדכי (\"מורצי\") ביפו. השדות כאן הם מה שקראתי בכתב היד.\n\nשם: ברוך שפיגל\nנולד: 1888\nהורים: אליעזר ואיטה\nמקום מגורים: Velky Dobroň\nמקצוע: סוחר\nאשתו: דבורה, 44\nילדים עד גיל 18: אליעזר 18, שרה 16, מינדל 14, יהודה 13\nנרצח: אושוויץ\nהמוסר: מרדכי שפיגל, בנו, יפו",
+  "status": "documented",
+  "sha256": "ef1095714d62168961f9e77f95cd411b4c18d7d6659f716bf8626606621d3f3c"
+}

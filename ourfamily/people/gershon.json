@@ -1,0 +1,25 @@
+{
+  "id": "gershon",
+  "name": "גרשון מילר",
+  "aliases": [
+    "Gershon Miller"
+  ],
+  "names": [
+    {
+      "value": "גרשון מילר",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Gershon Miller",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "born": "1952",
+  "life": "living",
+  "status": "reported",
+  "summary": "נולד בארץ, למשפחה שחיה בארץ כמה דורות (לפי המשפחה)."
+}

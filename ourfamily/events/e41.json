@@ -1,0 +1,19 @@
+{
+  "id": "e41",
+  "kind": "death",
+  "year": 2009,
+  "people": [
+    "binyamin"
+  ],
+  "text": "בנימין יצחק מילר נפטר. שליח ציבור וקורא בתורה.",
+  "sources": [
+    "BG_BINYAMIN"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

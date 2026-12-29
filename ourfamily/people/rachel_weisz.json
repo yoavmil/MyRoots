@@ -1,0 +1,35 @@
+{
+  "id": "rachel_weisz",
+  "name": "רחל וייס",
+  "aliases": [
+    "Rachel Spiegel (Weisz)"
+  ],
+  "names": [
+    {
+      "value": "רחל וייס",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Rachel Spiegel (Weisz)",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    },
+    {
+      "value": "רחל שפיגל, לבית וייס",
+      "kind": "full",
+      "language": "he",
+      "script": "Hebr"
+    }
+  ],
+  "died": "1944",
+  "life": "deceased",
+  "status": "documented",
+  "summary": "דף עד שמילא נכדה מרדכי שפיגל בתל אביב ב־1993: רחל שפיגל, לבית וייס, בת יהודה, אשת ישראל מרדכי שפיגל, עקרת בית. גרה ב־Velike Lučky (צ'כוסלובקיה), ובזמן המלחמה בסומוטור. נרצחה באושוויץ ב־1944. בזמן המלחמה גרה כנראה אצל בנה זכריה בסומוטור.\nברישום הלידה של בנה זכריה (Zsigmond, 1896) היא WEISZ Roza, \"ממונקאץ'\". כלומר שמה האזרחי Róza, ומשפחתה (אביה יהודה וייס) הייתה ממונקאץ'.",
+  "sources": [
+    "YV_RACHEL_SP",
+    "JG_SUBCARP_ZSIGMOND"
+  ]
+}

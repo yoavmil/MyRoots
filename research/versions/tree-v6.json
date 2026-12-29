@@ -1,0 +1,472 @@
+{
+  "title": "The Miller Family",
+  "title_alt": "משפחת מילר",
+  "subtitle": "Family tree of Yoav Miller · version 6, December 2026",
+  "intro": "מה שהמשפחה יודעת, עץ קיים ב־Geni ורשומה ממשלתית ראשונה. כל אדם מסומן לפי מה שמוכיח את מקומו בעץ.",
+  "root": "yoav",
+  "root_label": "Yoav",
+  "highlight": "paternal",
+  "highlight_label": "Miller surname line",
+  "facts": [
+    {
+      "big": "6 דורות",
+      "text": "מיואב עד גרשון סופר (1825–1900), לפי Geni (רמז)"
+    },
+    {
+      "big": "9.7.1948",
+      "text": "[גרשון רוקח נהרג בירושלים, בדרכו לקבור חלל](LAAD_GERSHON)"
+    },
+    {
+      "big": "19.5.1944",
+      "text": "[דבורה שפיגל, אמה של סבתא טובה, נרצחה באושוויץ](YV_DVORA)"
+    }
+  ],
+  "access_notes": [
+    "דפי Geni המלאים דורשים חשבון חינמי. התאריכים והמקומות מ־Geni הם רמזים, ועדיין לא נבדקו מול רשומות."
+  ],
+  "sources": {
+    "GENI_GERSHON_R": {
+      "url": "https://www.geni.com/people/Gershon-Rokach/6000000022672326634",
+      "title": "Geni: Gershon Rokach (1901–1948)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_SOFER": {
+      "url": "https://www.geni.com/people/Gershon-Sofer/6000000010770464490",
+      "title": "Geni: Gershon Sofer (1825–1900)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "LAAD_GERSHON": {
+      "url": "https://laad.btl.gov.il/Web/He/TerrorVictims/Page/Default.aspx?ID=36902",
+      "title": "לעד – אתר הביטוח הלאומי לזכר אזרחים חללי פעולות איבה: גרשון רוקח",
+      "kind": "Government files"
+    },
+    "GENI_BINYAMIN": {
+      "url": "https://www.geni.com/people/%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%9F-%D7%99%D7%A6%D7%97%D7%A7-%D7%9E%D7%99%D7%9C%D7%A8/4398123",
+      "title": "Geni: Binyamin Itzak Miller (1926–2009)",
+      "kind": "Compiled trees (leads only)"
+    },
+    "GENI_BATSHEVA": {
+      "url": "https://www.geni.com/people/Bat-Sheva-Miller/4398333",
+      "title": "Geni: Bat Sheva Miller (Rokah) (1930–1993)",
+      "kind": "Compiled trees (leads only)"
+    },
+    "GENI_MORDECHAI": {
+      "url": "https://www.geni.com/people/Mordehai-Rokah/6000000026845737132",
+      "title": "Geni: Mordehai Reuven Rokah (1869–1939)",
+      "kind": "Compiled trees (leads only)"
+    },
+    "GENI_NAFTALI": {
+      "url": "https://www.geni.com/people/Naftali-Miller/4841285767090017694",
+      "title": "Geni: Naftali Hertz Miller (1885–1968)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_NECHAMA": {
+      "url": "https://www.geni.com/people/Nechama-Miller/6000000023563840674",
+      "title": "Geni: Nechama Dobe Miller (Zussman) (1901–1978)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_RAPHAEL": {
+      "url": "https://www.geni.com/people/Raphael-Haim-Miller/6000000023710228406",
+      "title": "Geni: Raphael Haim Miller (1866–c.1914)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_HAYA": {
+      "url": "https://www.geni.com/people/Haya-Rachel-Miller/6000000023710706867",
+      "title": "Geni: Haya Rachel Miller (1874–1947)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_ZUSSMAN": {
+      "url": "https://www.geni.com/people/Binyamin-Zussman/6000000023851338880",
+      "title": "Geni: Binyamin Yitzhak Zussman (1862–1916)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_CHANA": {
+      "url": "https://www.geni.com/people/Chana-Zussman/6000000023851322964",
+      "title": "Geni: Chana Zussman (Heyman) (1865–1918)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_DVORA": {
+      "url": "https://www.geni.com/people/Dvora-Rokah/6000000008915853233",
+      "title": "Geni: Dvora Rokah (Steinberg) (d. 1960)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_LIBA": {
+      "url": "https://www.geni.com/people/Liba-Rokah/6000000221106406905",
+      "title": "Geni: Liba Rokah",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_SARATOVA": {
+      "url": "https://www.geni.com/people/Sara-Weiss/336743240890004875",
+      "title": "Geni: Sara Tova Weiss (Spiegel)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_BSPIEGEL": {
+      "url": "https://www.geni.com/people/Baruch-Spiegel/339510914650011065",
+      "title": "Geni: Baruch Spiegel (1888–1944)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_DSPIEGEL": {
+      "url": "https://www.geni.com/people/Dvora-Spiegel/339510995860011069",
+      "title": "Geni: Dvora Spiegel (1898–1944)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "YV_BARUCH": {
+      "url": "https://collections.yadvashem.org/he/names/527612",
+      "title": "Yad Vashem: Page of Testimony, Baruch Spiegel (b. 1888), by his son Mordechai",
+      "kind": "Testimony"
+    },
+    "YV_DVORA": {
+      "url": "https://collections.yadvashem.org/he/names/13733657",
+      "title": "Yad Vashem: Dvora Spiegel (b. 1900), Page of Testimony and rabbinic-book list",
+      "kind": "Testimony"
+    },
+    "YV_SARA": {
+      "url": "https://collections.yadvashem.org/he/names/8755204",
+      "title": "Yad Vashem: Page of Testimony, Sara Spiegel (16), daughter of Baruch and Dvora",
+      "kind": "Testimony"
+    },
+    "YV_ELIEZER": {
+      "url": "https://collections.yadvashem.org/he/names/8755203",
+      "title": "Yad Vashem: Page of Testimony, Eliezer Spiegel (18), son of Baruch and Dvora",
+      "kind": "Testimony"
+    },
+    "YV_ITA": {
+      "url": "https://collections.yadvashem.org/he/names/8756090",
+      "title": "Yad Vashem: Page of Testimony, Ita Spiegel (8), daughter of Baruch and Dvora",
+      "kind": "Testimony"
+    },
+    "YV_SEARCH_DOBRANY": {
+      "url": "https://collections.yadvashem.org/he/names/search-results-names?page=1&gn_last_name=Spiegel&gnt_last_name=yvSynonym&gn_place=Velky%20Dobrany&gnt_place=yvSynonym",
+      "title": "Yad Vashem: Spiegel family, Velky Dobrany (16 records)",
+      "kind": "Testimony"
+    },
+    "MOO_MORDECHAI": {
+      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=40853",
+      "title": "Mount of Olives grave card 40853: ר' מרדכי ראובן רוקח (1939)",
+      "kind": "Burial registers and graves"
+    },
+    "MOO_ZUSSMAN": {
+      "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=71868",
+      "title": "Mount of Olives grave card 71868: הרב בנימין יצחק זוסמן (1916)",
+      "kind": "Burial registers and graves"
+    }
+  },
+  "people": {
+    "yoav": {
+      "name": "יואב מילר",
+      "alt": "Yoav Miller",
+      "living": true,
+      "father": "gershon",
+      "mother": "rachel",
+      "text": "נקודת ההתחלה של העץ."
+    },
+    "gershon": {
+      "name": "גרשון מילר",
+      "alt": "Gershon Miller",
+      "years": "1952",
+      "living": true,
+      "text": "נולד בארץ, למשפחה שחיה בארץ כמה דורות {family}.",
+      "father": "binyamin",
+      "mother": "batsheva"
+    },
+    "rachel": {
+      "name": "רחל וייס",
+      "full": "רחל מילר, לבית וייס",
+      "alt": "Rachel Weiss",
+      "years": "1952",
+      "living": true,
+      "father": "alexander",
+      "text": "נולדה בארץ; הוריה עלו מהונגריה {family}.",
+      "mother": "tova"
+    },
+    "alexander": {
+      "name": "אלכסנדר יהושע וייס",
+      "alt": "Yehoshua Heshel (Hershu) Weiss",
+      "living": true,
+      "text": "עלה מהונגריה {family}."
+    },
+    "tova": {
+      "name": "שרה טובה שפיגל",
+      "alt": "Sara Tova Weiss (Spiegel)",
+      "living": true,
+      "text": "נקראה בלונקו {family}.",
+      "full": "שרה טובה וייס, לבית שפיגל",
+      "father": "bspiegel",
+      "mother": "dspiegel",
+      "link": "uncertain"
+    },
+    "binyamin": {
+      "name": "בנימין יצחק מילר",
+      "alt": "Binyamin Itzak Miller",
+      "years": "1926–2009",
+      "place": "ירושלים",
+      "status": "lead",
+      "when": "נולד ב־1.11.1926; נפטר ב־23.11.2009 בירושלים (לפי Geni)",
+      "text": "אביו של גרשון; נפטר בירושלים {family}. [ב־Geni: נולד ב־1.11.1926, נפטר ב־23.11.2009 בירושלים, בנם של Naftali Hertz Miller ו־Nechama Dobe Miller, בעלה של Bat Sheva ואב לגרשון, מנחם, רפאל ודבורה](GENI_BINYAMIN). שמות הילדים תואמים את מה שסיפרה המשפחה. לפי המנהג האשכנזי, ייתכן שנקרא על שם סבו מצד אמו, בנימין יצחק זוסמן, שנפטר ב־1916. עדיין לא נמצאה רשומה מקורית.",
+      "father": "naftali",
+      "mother": "nechama",
+      "siblings": [
+        {
+          "name": "Raphael Chaim Miller"
+        },
+        {
+          "name": "Channa Weinstein"
+        },
+        {
+          "name": "Nachum Miller"
+        },
+        {
+          "name": "Israel Meir Miller"
+        },
+        {
+          "name": "Sara Berkovitch"
+        },
+        {
+          "name": "Yosef Arye Miller"
+        },
+        {
+          "name": "Avraham Miller"
+        }
+      ],
+      "siblings_note": "לפי Geni; לא נבדק מול רשומות."
+    },
+    "batsheva": {
+      "name": "בת שבע רוקח",
+      "full": "בת שבע מילר, לבית רוקח",
+      "alt": "Bat Sheva Miller",
+      "years": "1930–1993",
+      "place": "ירושלים",
+      "status": "strong",
+      "father": "gershon_r",
+      "mother": "dvora",
+      "text": "אמו של גרשון ובתו של גרשון רוקח; נפטרה בירושלים {family}. [ב־Geni: \"Bat Sheva Miller (Rokah)\", ‏1930–1993, בתה של Dvora Rokah ואשתו של Binyamin Itzak Miller](GENI_BATSHEVA). [דף ההנצחה של גרשון רוקח מוסר שהותיר אישה בשם דבורה, בן ושלוש בנות, ושגר בירושלים](LAAD_GERSHON). זה מתאים לזיכרון המשפחתי ולעץ ב־Geni, וזה הגרשון רוקח היחיד שנמצא בירושלים באותה תקופה. עדיין אין רשומה שנוקבת בשמה כבתו, ולכן הדרגה היא חזק ולא מאומת. המצבה שלה (1993) או תעודת הנישואין שלה צפויות לסגור את הפער."
+    },
+    "gershon_r": {
+      "name": "גרשון רוקח",
+      "alt": "Gershon Rokach",
+      "years": "1901–1948",
+      "status": "strong",
+      "father": "mordechai",
+      "text": "[דף ההנצחה של הביטוח הלאומי: \"גרשון רוקח, בן מרדכי ראובן\", נולד בירושלים בט\"ז בניסן תרס\"א (5.4.1901)](LAAD_GERSHON). [לפי הדף, גר עם אשתו דבורה וארבעת ילדיהם במאה שערים ועבד בחברה קדישא \"קהילת ירושלים\"](LAAD_GERSHON). [ב־9.7.1948, בקרבות \"עשרת הימים\", נסע עם עובדי החברה קדישא לקבור הרוג בסנהדריה, ובאזור גאולה נפצע קשה מאש ירדנית ומת בבית החולים](LAAD_GERSHON). [נקבר זמנית בשייח באדר, והועבר להר המנוחות: חלקת קהילת ירושלים, גוש יא, חלקה ה, שורה ד. שמו מונצח בלוח 28 באנדרטה בהר הרצל](LAAD_GERSHON). <<GENI_GERSHON_R>>\nאביו של גרשון מילר נולד ב־1952, ארבע שנים אחרי מותו. לפי המנהג האשכנזי, שנותן לילדים שמות של קרובים שנפטרו, זה מתאים לכך שגרשון נקרא על שמו, אבל זה רמז ולא הוכחה. הדף הוא אתר זיכרון ממשלתי שנכתב על סמך תיקי הביטוח הלאומי, ולא רשומה בת התקופה, ולכן הדרגה היא חזק.",
+      "place": "ירושלים, מאה שערים",
+      "when": "נולד בט\"ז בניסן תרס\"א (5.4.1901) בירושלים; נהרג בב' בתמוז תש\"ח (9.7.1948); קבור בהר המנוחות",
+      "mother": "liba"
+    },
+    "dvora": {
+      "name": "דבורה שטיינברג",
+      "alt": "Dvora Rokah (Steinberg)",
+      "years": "–1960",
+      "status": "strong",
+      "text": "[דף ההנצחה של גרשון רוקח מציין את אשתו, דבורה](LAAD_GERSHON). [ב־Geni: Dvora Rokah לבית Steinberg, נפטרה ב־9.1.1960 ונקברה בהר המנוחות; בתם של אלתר מנחם מנדל שטיינברג וברכה](GENI_DVORA).",
+      "full": "דבורה רוקח, לבית שטיינברג"
+    },
+    "mordechai": {
+      "name": "מרדכי ראובן רוקח",
+      "alt": "Mordehai Reuven Rokah",
+      "years": "1869–1939",
+      "status": "strong",
+      "father": "gershon_sofer",
+      "text": "[דף ההנצחה של בנו נותן את שמו: \"גרשון רוקח, בן מרדכי ראובן\"](LAAD_GERSHON). [כרטיס הקבר בהר הזיתים: \"ר' מרדכי ראובן רוקח נולד להורים גרשון\", נקבר בכ\"ז באדר תרצ\"ט (18.3.1939), חברה קדישא חסידים, שורה 7, קבר 11](MOO_MORDECHAI). [ב־Geni: נולד ב־1869 בירושלים, בנם של Gershon Sofer ו־Bat Sheva Sofer, ואחד מאחיו רשום בשם \"אהרן עוזיאל סופר־רוקח\"](GENI_MORDECHAI). רישום הקבורה מאשר שאביו נקרא גרשון.",
+      "place": "ירושלים",
+      "mother": "batsheva_sofer",
+      "when": "נפטר בכ\"ז באדר תרצ\"ט (18.3.1939); קבור בהר הזיתים"
+    },
+    "gershon_sofer": {
+      "name": "גרשון סופר",
+      "full": "גרשון סופר סת\"ם ב\"ר מרדכי",
+      "years": "1825–1900",
+      "status": "lead",
+      "text": "[כרטיס הקבר של בנו מרדכי ראובן בהר הזיתים נותן את שם האב: \"גרשון\"](MOO_MORDECHAI). [ב־Geni: \"גרשון סופר סת\"ם ב\"ר מרדכי מביחאוו\", ‏1825–1900](GENI_SOFER) <<GENI_MORDECHAI>>. שם המשפחה כנראה היה סופר־רוקח (אחד מבניו רשום כך ב־Geni), ו\"סופר\" הוא גם המקצוע. השם הפרטי מאושר ברשומה, אבל השנים, המקצוע והמוצא הם רק מ־Geni. הקבר שלו לא נמצא במאגר הר הזיתים. המנהג האשכנזי מתאים כאן: הנין גרשון רוקח נולד ב־1901, אחרי מותו של גרשון סופר ב־1900."
+    },
+    "naftali": {
+      "name": "נפתלי הרץ מילר",
+      "alt": "Naftali Hertz Miller",
+      "years": "1885–1968",
+      "place": "ירושלים",
+      "status": "lead",
+      "father": "raphael",
+      "mother": "haya",
+      "text": "[ב־Geni: נולד בירושלים ב־27.12.1885, נפטר בירושלים ב־13.1.1968; המקצוע הרשום הוא \"צבעי\"; בנם של Raphael Haim Miller ו־Haya Rachel](GENI_NAFTALI). עדיין לא נמצאה רשומה מקורית."
+    },
+    "nechama": {
+      "name": "נחמה דובה זוסמן",
+      "full": "דובה נחמה מילר, לבית זוסמן",
+      "alt": "Nechama Dobe Miller (Zussman)",
+      "years": "1901–1978",
+      "place": "וישנייבה → ירושלים",
+      "status": "lead",
+      "father": "zussman",
+      "mother": "chana",
+      "text": "[ב־Geni: נולדה ב־11.2.1901 בווישנייבה (היום מחוז וולוז'ין, בלארוס), נפטרה בירושלים ב־9.11.1978 ונקברה בגבעת שאול](GENI_NECHAMA). עדיין לא נמצאה רשומה מקורית."
+    },
+    "raphael": {
+      "name": "רפאל חיים מילר",
+      "alt": "Raphael Haim Miller",
+      "years": "1866–c.1914",
+      "status": "lead",
+      "text": "[ב־Geni: ‏1866 – בערך 1914, בנם של Nochem Nachum ו־Naomi Miller](GENI_RAPHAEL). לפי Geni היו לו אחים בשם Philip, Clara ו־Edit. עדיין לא נמצאה רשומה מקורית."
+    },
+    "haya": {
+      "name": "חיה רחל",
+      "alt": "Haya Rachel Miller",
+      "years": "1874–1947",
+      "place": "ירושלים",
+      "status": "lead",
+      "text": "[ב־Geni: נולדה בירושלים ב־1874, נפטרה בירושלים ב־26.3.1947, בתם של ישראל זלמן ואסתר חנה](GENI_HAYA). אם זה נכון, משפחת מילר נמצאת בירושלים לפחות מאמצע המאה ה־19, וזה מתאים ל\"כמה דורות בארץ\" שסיפרה המשפחה."
+    },
+    "zussman": {
+      "name": "בנימין יצחק זוסמן",
+      "alt": "Binyamin Yitzhak Zussman",
+      "years": "1862–1916",
+      "place": "וילנה → ירושלים",
+      "status": "strong",
+      "text": "[המצבה בהר הזיתים: \"הרב בנימין יצחק בהר משה זצ\"ל זוסמן נפ' י\"ג כסלו תרע\"ז\"](MOO_ZUSSMAN). [ב־Geni: נולד בווילנה ב־1862, נפטר בירושלים ב־8.12.1916, \"ברעב בשנות מלחמת העולם הראשונה\", בנם של הרב משה ובתיה](GENI_ZUSSMAN). המצבה מאשרת את שם האב ואת תאריך הפטירה. הקשר לבתו נחמה מבוסס כרגע רק על Geni. לפי המנהג האשכנזי, ייתכן שנכדו בנימין יצחק מילר (נולד ב־1926) נקרא על שמו.",
+      "when": "נפטר בי\"ג בכסלו תרע\"ז (8.12.1916); קבור בהר הזיתים"
+    },
+    "chana": {
+      "name": "חנה היימן",
+      "full": "חנה זוסמן, לבית היימן",
+      "alt": "Chana Zussman (Heyman)",
+      "years": "1865–1918",
+      "place": "וישנייבה → כפר סבא",
+      "status": "lead",
+      "text": "[ב־Geni: נולדה בווישנייבה ב־1865, נפטרה בכפר סבא ב־5.1.1918 ונקברה שם; בתם של יוסף אריה ליב הכהן היימן ומרים מריאשה](GENI_CHANA). זו הייתה תקופת הגירוש מתל אביב ויפו לכפר סבא, אבל לא נמצא מקור שקושר אותה לגירוש."
+    },
+    "liba": {
+      "name": "ליבה",
+      "alt": "Liba Rokah",
+      "status": "lead",
+      "text": "[ב־Geni: Liba Rokah, אשתו של מרדכי ראובן ואמו של גרשון](GENI_LIBA). אין עליה פרטים נוספים."
+    },
+    "batsheva_sofer": {
+      "name": "בת שבע",
+      "alt": "Bat Sheva Sofer",
+      "status": "lead",
+      "text": "[ב־Geni: אשתו של גרשון סופר ואמו של מרדכי ראובן](GENI_MORDECHAI). לפי המנהג האשכנזי, ייתכן שסבתא בת שבע מילר (נולדה ב־1930) נקראה על שמה, אבל זה רמז ולא הוכחה."
+    },
+    "bspiegel": {
+      "name": "ברוך שפיגל",
+      "alt": "Baruch Spiegel",
+      "years": "1888–1944",
+      "status": "strong",
+      "text": "[דף עד ביד ושם, שמילא בנו מרדכי שפיגל: \"ברוך Spiegel נולד בצ'כוסלובקיה בשנת 1888 לאליעזר ואיטה\", סוחר, נשוי לדבורה, התגורר ב־Velky Dobrany, בזמן המלחמה היה בהונגריה ונרצח באושוויץ](YV_BARUCH). [ב־Geni: אותם הורים (אליעזר ויטה), אותה אישה ואותו בן מרדכי, ושרה טובה רשומה כבתו](GENI_BSPIEGEL) <<GENI_SARATOVA>>. [מרדכי מילא דפי עד גם לאחיו: שרה (16), אליעזר (18), איטה (8), ועוד](YV_SEARCH_DOBRANY) <<YV_SARA,YV_ELIEZER,YV_ITA>>. השמות אליעזר, שרה ויהודה תואמים את רשימת האחים של שרה טובה ב־Geni. ברוך נקרא על שמו של נכדו, דוד ברוך וייס.\nהכפר נרשם כ־Velky Dobrany. המפה של יד ושם ממקמת אותו בבוהמיה, אבל כמעט בוודאות מדובר בנאג'דוברון (Nagydobrony; בצ'כית Velké Dobroně; היום Velyki Dobroni באוקראינה), ליד אונגוואר/אוז'הורוד. האזור היה חלק מצ'כוסלובקיה וסופח להונגריה ב־1938. זו הסקה שלי: הרשומות אומרות שבזמן המלחמה היו \"בהונגריה\", תאריך הרצח 19.5.1944 תואם את הגירושים מאזור אוז'הורוד במאי 1944, ויש ביד ושם עוד משפחות יהודיות רבות מנאג'דוברון. צריך לאשר את זה ברשומה.\nאף רשומה עדיין לא נוקבת בשרה טובה כבתו. דפי העד הם של הנספים, והיא שרדה. לכן הקשר מסומן בקו מקווקו.",
+      "place": "Velky Dobrany",
+      "when": "נולד ב־1888; נרצח באושוויץ ב־1944"
+    },
+    "dspiegel": {
+      "name": "דבורה",
+      "alt": "Dvora Spiegel",
+      "years": "c.1898–1944",
+      "status": "strong",
+      "text": "[יד ושם: דבורה Spiegel, נולדה בערך ב־1900, עקרת בית ב־Velky Dobrany, נרצחה באושוויץ ב־19.5.1944; בת ישראל מרדכי ואשת ברוך; מקורות: דף עד של מרדכי שפיגל והספר \"נחלי האשכולות\"](YV_DVORA). [ב־Geni: נולדה ב־1898, בתם של ישראל מרדכי ורחל](GENI_DSPIEGEL). ההבדל בשנת הלידה, שנתיים, רגיל בין מסמכים. המנהג האשכנזי מתאים לכך שנכדתה רחל (נולדה ב־1952) נקראה על שם אמה, רחל, אבל זה רמז ולא הוכחה.",
+      "place": "Velky Dobrany",
+      "when": "נולדה בערך ב־1898–1900; נרצחה באושוויץ ב־19.5.1944"
+    }
+  },
+  "questions": [
+    {
+      "q": "האם סבא יהושע העשל (אלכסנדר) וסבתא שרה טובה נפטרו? מתי, ואיפה הם קבורים?",
+      "detail": "כל עוד זה לא ידוע הם מוצגים כאנשים חיים. ב־Geni אין להם תאריכים."
+    },
+    {
+      "q": "האם שרה טובה ויהושע העשל באו מנאג'דוברון (Velky Dobrany)?",
+      "detail": "משפחת שפיגל מתועדת שם ביד ושם. יש שם גם משפחות וייס רבות, אבל כדי לקשר אחת מהן צריך את שמות הורי יהושע העשל. אפשר לחפש אותם בתעודת הנישואין, במצבה או בתיק העלייה שלו."
+    },
+    {
+      "q": "האם שם המשפחה של גרשון סופר היה סופר־רוקח?",
+      "detail": "מצבות גרשון סופר (1900) ומרדכי ראובן (1939) בהר הזיתים, ומפקדי מונטיפיורי בירושלים."
+    },
+    {
+      "q": "ממתי משפחת מילר בירושלים?",
+      "detail": "מפקדי מונטיפיורי (1839–1875) ורישומי קבורה של חיה רחל (1947) ורפאל חיים (בערך 1914)."
+    }
+  ],
+  "searched": [
+    {
+      "what": "Geni (search pages): אלכסנדר וייס, טובה וייס, ברוך וייס",
+      "result": "לא נמצא פרופיל שמתאים למשפחת וייס מצפריה."
+    },
+    {
+      "what": "National Library of Israel, Historical Jewish Press",
+      "result": "לא נבדק: האתר חסם עם בדיקת \"אני לא רובוט\"."
+    },
+    {
+      "what": "Geni profile pages",
+      "result": "לא נבדק: האתר חסם עם בדיקת רובוטים; נעשה שימוש רק בדפי החיפוש."
+    },
+    {
+      "what": "לעד – אתר הביטוח הלאומי לחללי פעולות איבה, שם משפחה \"רוקח\"",
+      "result": "נמצא: גרשון רוקח, בן מרדכי ראובן (1901–1948)."
+    },
+    {
+      "what": "מאגר איתור הקברים של הר הזיתים (cityofdavid.org.il)",
+      "result": "לא נבדק: באנר עוגיות שמציע רק \"קבל הכל\" חוסם את הטופס. הבאנר לא אושר בשמך."
+    },
+    {
+      "what": "Geni, דפי פרופיל מלאים (חשבון של יואב)",
+      "result": "נקראו פרופילים של 4 דורות בכל הענפים. אין בהם תאריכים לסבא יהושע העשל ולסבתא שרה טובה."
+    },
+    {
+      "what": "יד ושם: Weiss + Velky Dobrany",
+      "result": "0 תוצאות. עם Dobrony וחיפוש לפי צליל: 73 תוצאות לוייס מנאג'דוברון, קישדוברון ועוד. אי אפשר לקשר אף אחת מהן בלי שמות הורי יהושע העשל."
+    },
+    {
+      "what": "יד ושם: Spiegel + Velky Dobrany",
+      "result": "16 רשומות, ביניהן ברוך, דבורה וילדיהם; רובן דפי עד של מרדכי שפיגל."
+    },
+    {
+      "what": "מאגר קברי הר הזיתים (עיר דוד): גרשון סופר; גרשון רוקח; גרשון בן מרדכי",
+      "result": "גרשון סופר לא נמצא. במאגר כ־40,000 קברים ממופים, לא כל ההר."
+    },
+    {
+      "what": "מאגר קברי הר הזיתים: רפאל מילר; חיה מילר",
+      "result": "רפאל: אין תוצאות. חיה: נמצאה \"חיה רחל ליכטמן־מילר\", קבורה בב' בסיון בשנה לא ידועה. לפי Geni חיה רחל שלנו נפטרה בניסן 1947, כך שלא קושר."
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "date": "1 Dec 2026",
+      "notes": "גרסה ראשונה: מה שהמשפחה יודעת. עוד אין רשומות."
+    },
+    {
+      "v": 2,
+      "date": "1 Dec 2026",
+      "notes": "נוספו בנימין יצחק מילר ובת שבע רוקח, וענף רוקח (גרשון, דבורה, מרדכי ראובן, גרשון סופר) מעץ קיים ב־Geni, כולם כרמזים. נוספה סבתא טובה."
+    },
+    {
+      "v": 3,
+      "date": "1 Dec 2026",
+      "notes": "נמצא דף ההנצחה הממשלתי של גרשון רוקח. גרשון רוקח, דבורה ומרדכי ראובן עלו ל\"חזק\", ובת שבע ל\"חזק\"."
+    },
+    {
+      "v": 4,
+      "date": "1 Dec 2026",
+      "notes": "נוספו מהעץ הקיים ב־Geni: הורי בנימין יצחק (נפתלי הרץ מילר ונחמה זוסמן) וסביו, הורי סבתא טובה (ברוך ודבורה שפיגל), ושמות הנעורים שטיינברג ושפיגל. כולם רמזים."
+    },
+    {
+      "v": 5,
+      "date": "1 Dec 2026",
+      "notes": "יד ושם: דפי עד לברוך ודבורה שפיגל ולילדיהם מ־Velky Dobrany (כנראה נאג'דוברון), שנרצחו באושוויץ ב־1944. שניהם עלו ל\"חזק\". הקשר לסבתא שרה טובה מסומן כלא מוכח."
+    },
+    {
+      "v": 6,
+      "date": "1 Dec 2026",
+      "notes": "הר הזיתים: כרטיס הקבר של מרדכי ראובן רוקח (שם האב: גרשון) ומצבת בנימין יצחק זוסמן (בן משה, 1916). זוסמן עלה ל\"חזק\"."
+    }
+  ],
+  "footer": "Built with the family-tree-research skill."
+}

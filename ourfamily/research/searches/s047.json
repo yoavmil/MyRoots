@@ -1,0 +1,16 @@
+{
+  "id": "s047",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "clara-family",
+  "repository": "Find a Grave, B'nay Abraham Cemetery (2199953)",
+  "scope": "Find a Grave, B'nay Abraham Cemetery (2199953): Freedman (17) ו־Miller (6)",
+  "query": "Freedman (17) ו־Miller (6)",
+  "method": "index",
+  "outcome": "found",
+  "result": "קלרה היא ה־Freedman היחידה שנקברה שם לפני 1967, ואין לה חלקה או קישורים. ה־Millers: מנחם מנדל \"בן אברהם פישל\" (1937), חיים משה \"בר אברהם\" (1946). אף אחד מהם אינו בן של נחום.",
+  "control": "עם ביקורת: קלרה עצמה נמצאה בחיפוש.",
+  "sources": [
+    "FAG_CLARA"
+  ]
+}

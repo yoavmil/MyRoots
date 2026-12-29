@@ -1,0 +1,15 @@
+{
+  "id": "ruled1",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-24T00:00:00Z",
+  "question": "gershon-identity",
+  "subject": "people:gershon_sofer",
+  "predicate": "השערה",
+  "value": "גרשון סופר מבחוב (Bykhaw), חסיד חב\"ד",
+  "state": "rejected",
+  "rationale": "במפקד 1875 יש שלושה סופרים בשם גרשון בירושלים. שלנו הוא זה מיאשי, מכולל ווהלין, מספר 4701. זה שמבחוב הוא מספר 3193.",
+  "supporting": [],
+  "opposing": [
+    "read-src-mc1875-gershons"
+  ]
+}

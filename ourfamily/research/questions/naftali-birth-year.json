@@ -1,0 +1,12 @@
+{
+  "id": "naftali-birth-year",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-28T00:00:00Z",
+  "subjects": [
+    "people:naftali"
+  ],
+  "question": "נפתלי הרץ נולד ב־1885 או ב־1895?",
+  "state": "open",
+  "priority": "low",
+  "next": "רשומת הנישואין מ־1921 (הגיל), ותעודת הזהות או רשומת הפטירה שלו."
+}

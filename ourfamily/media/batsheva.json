@@ -1,0 +1,19 @@
+{
+  "id": "batsheva",
+  "caption": "המצבה של סבתא בת שבע",
+  "filename": "batsheva.jpg",
+  "people": [
+    "batsheva",
+    "gershon_r"
+  ],
+  "events": [
+    "e38"
+  ],
+  "sources": [
+    "BG_BATSHEVA"
+  ],
+  "kind": "document",
+  "transcription": "הר המנוחות, ירושלים.\n\nנוסח: בת שבע מילר / בת הקדוש / ר' גרשון רוקח / נפטרה ביום הושענא רבא תשנ\"ד",
+  "status": "documented",
+  "sha256": "d550722382d6ca137ac454bfe29af027e451a003f233b4c96b0697adaf1cfe5f"
+}

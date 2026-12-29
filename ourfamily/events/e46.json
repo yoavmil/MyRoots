@@ -1,0 +1,23 @@
+{
+  "id": "e46",
+  "kind": "migration",
+  "people": [
+    "bspiegel",
+    "dspiegel",
+    "tova",
+    "eliezer_spiegel",
+    "ita_spiegel"
+  ],
+  "text": "מעבר מVelky Dobroň לצפריה ואחיעזר",
+  "locations": [
+    {
+      "place": "dobrony",
+      "role": "origin"
+    },
+    {
+      "place": "tzafria",
+      "role": "destination"
+    }
+  ],
+  "status": "reported"
+}

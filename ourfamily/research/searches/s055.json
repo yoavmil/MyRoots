@@ -1,0 +1,16 @@
+{
+  "id": "s055",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "clara-family",
+  "repository": "JOWBR",
+  "scope": "JOWBR: Freedman בוויניפג; Miller עם נחום בישראל",
+  "query": "Freedman בוויניפג; Miller עם נחום בישראל",
+  "method": "index",
+  "outcome": "found",
+  "result": "B'nay Abraham, בית העלמין של קלרה, לא מכוסה. נמצאה לאה מילר, אשת ר' נחום, סגולה, פתח תקווה, 1917. בתי העלמין הישנים של ירושלים לא מכוסים.",
+  "control": "עם ביקורת: מרדכי ראובן רוקח (הר הזיתים, 1939) לא נמצא, כלומר אין כיסוי לירושלים; אפס בירושלים לא מלמד כלום.",
+  "sources": [
+    "JOWBR_LEAH_MILLER"
+  ]
+}

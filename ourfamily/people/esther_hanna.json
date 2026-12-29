@@ -1,0 +1,27 @@
+{
+  "id": "esther_hanna",
+  "name": "אסתר חנה",
+  "aliases": [
+    "Esther Hanna"
+  ],
+  "names": [
+    {
+      "value": "אסתר חנה",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Esther Hanna",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "possible",
+  "summary": "מפקד מונטיפיורי 1875: אשתו של ישראל זלמן. אותו סייג כמו אצל ישראל זלמן.",
+  "sources": [
+    "MC1875_ISRAELZALMAN"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "s058",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "clara-family",
+  "repository": "JDC Names Database",
+  "scope": "JDC Names Database: Rokach; Miller Jerusalem; Freedman Winnipeg; Friedman Winnipeg; Miller Palestine; Rafael Miller",
+  "query": "Rokach; Miller Jerusalem; Freedman Winnipeg; Friedman Winnipeg; Miller Palestine; Rafael Miller",
+  "method": "index",
+  "outcome": "found",
+  "result": "Rokach: 136, מהם 22 ב־Ezras Torah Fund 1948, רובם בראשי תיבות (David, Abraham, Mordecai, Moshe, Uri, Joshua ועוד), בלי גרשון או דבורה. Miller Jerusalem: 28, כולם בחבילות מירושלים לאירופה 1945–49 (אברהם, שרה, אסתר, אדלה ועוד), אף אחד לא שלנו. Freedman/Friedman Winnipeg: 0. Rafael Miller: שתיים, Rafael-Meir Muller, לא שלנו.",
+  "control": "עם ביקורת: החיפושים החזירו תוצאות למשפחות אחרות, כלומר האינדקס עובד.",
+  "sources": [
+    "JDC_NAMES"
+  ]
+}

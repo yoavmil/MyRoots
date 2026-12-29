@@ -1,0 +1,11 @@
+.env*
+.DS_Store
+.inbox/
+*.key
+*.pem
+*.log
+node_modules/
+*.ged
+*.gedcom
+import-report.json
+scratch/

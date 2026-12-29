@@ -1,0 +1,23 @@
+{
+  "id": "naomi",
+  "name": "נעמי",
+  "aliases": [
+    "Naomi Miller"
+  ],
+  "names": [
+    {
+      "value": "נעמי",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Naomi Miller",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "possible"
+}

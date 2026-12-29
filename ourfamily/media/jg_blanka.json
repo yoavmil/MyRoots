@@ -1,0 +1,20 @@
+{
+  "id": "jg_blanka",
+  "caption": "ילדי Bernát ו־Teréz Spiegel: ביניהם Blanka",
+  "filename": "jg_blanka.png",
+  "people": [
+    "tova",
+    "bspiegel",
+    "dspiegel"
+  ],
+  "events": [
+    "e23"
+  ],
+  "sources": [
+    "JG_SUBCARP_BERNAT_TEREZ"
+  ],
+  "kind": "document",
+  "transcription": "מפתח JewishGen לרישומי הלידה של קרפטורוסיה. Bernát ו־Teréz הם ברוך ודבורה. Blanka היא כנראה סבתא טובה, \"בלונקו\". השורה של Terez מ־1901 (בת Elias) שייכת למשפחה אחרת.\n\nBlanka: 30.8.1920, Borhalom (Bobovyshche)\nIzrael Márton: 11.11.1921, Beregújfalu; \"מורצי\"\nPiroska: 23.2.1923, Beregújfalu\nMalvin / Elvira: 29.9.1924; Malvin נפטרה ב־1925",
+  "status": "documented",
+  "sha256": "bb0b847dcb5fe270ba9e8c0a8ec5286af3f407c75045149aab73eda7a1e6da0e"
+}

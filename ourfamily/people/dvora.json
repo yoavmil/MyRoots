@@ -1,0 +1,36 @@
+{
+  "id": "dvora",
+  "name": "דבורה שטיינברג",
+  "aliases": [
+    "Dvora Rokah (Steinberg)"
+  ],
+  "names": [
+    {
+      "value": "דבורה שטיינברג",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Dvora Rokah (Steinberg)",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    },
+    {
+      "value": "דבורה רוקח, לבית שטיינברג",
+      "kind": "full",
+      "language": "he",
+      "script": "Hebr"
+    }
+  ],
+  "died": "1960",
+  "life": "deceased",
+  "status": "documented",
+  "summary": "דף ההנצחה של גרשון רוקח מציין את אשתו, דבורה. ב־Geni: Dvora Rokah לבית Steinberg, נפטרה ב־9.1.1960 ונקברה בהר המנוחות; בתם של אלתר מנחם מנדל שטיינברג וברכה.\nברשימת הבוחרים בירושלים 1948–1953: \"דבורה רוקח, בת מנחם\". זה מאשר ברשומה את שם אביה. וב־1946 נישאה בתם \"יפה (שיינדל) רוקח, בת גרשון ודבורה\".",
+  "sources": [
+    "LAAD_GERSHON",
+    "GENI_DVORA",
+    "IGRA_DVORA_ROKACH"
+  ]
+}

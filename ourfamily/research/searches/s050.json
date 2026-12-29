@@ -1,0 +1,16 @@
+{
+  "id": "s050",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "clara-family",
+  "repository": "FamilySearch",
+  "scope": "FamilySearch: רשומות שבהן שם האם Clara Miller ושם המשפחה Freedman",
+  "query": "רשומות שבהן שם האם Clara Miller ושם המשפחה Freedman",
+  "method": "index",
+  "outcome": "found",
+  "result": "תשע רשומות של ילדיה בלוס אנג'לס (נישואין 1938–1952, פטירות 1952 ו־1959) וברשומות ביטוח לאומי בארה\"ב: ההורים Morris Freedman ו־Clara Miller. בתעודת הנישואין של אן (1939) האם ילידת Palestine.",
+  "control": "עם ביקורת: נמצאו רשומות ידועות של הילדים מהמפקדים.",
+  "sources": [
+    "LA1939_ANNE"
+  ]
+}

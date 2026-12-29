@@ -1,0 +1,19 @@
+{
+  "id": "e15",
+  "kind": "birth",
+  "year": 1898,
+  "people": [
+    "dspiegel"
+  ],
+  "text": "דבורה נולדה ב־Veľké Lučky. ב־28.2.1898, לפי מפקד 1930.",
+  "sources": [
+    "SLK1930_BIEL"
+  ],
+  "locations": [
+    {
+      "place": "lucky",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

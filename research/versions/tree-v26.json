@@ -1,0 +1,1449 @@
+{
+ "title": "The Miller Family",
+ "title_alt": "משפחת מילר",
+ "subtitle": "Family tree of Yoav Miller · version 19, December 2026",
+ "intro": "מה שהמשפחה יודעת, מצבות, דפי עד ביד ושם, מפקדי מונטיפיורי, דף הנצחה ממשלתי ועץ קיים ב־Geni. כל אדם מסומן לפי מה שמוכיח את מקומו בעץ.",
+ "root": "yoav",
+ "root_label": "Yoav",
+ "highlight": "paternal",
+ "highlight_label": "Miller surname line",
+ "facts": [
+  {
+   "big": "1866",
+   "text": "[גרשון סופר עולה מיאשי שברומניה לירושלים](MC1875_GERSHON): הדור הראשון בארץ שנמצא עד עכשיו"
+  },
+  {
+   "big": "9.7.1948",
+   "text": "[גרשון רוקח נהרג בירושלים, בדרכו לקבור חלל](LAAD_GERSHON)"
+  },
+  {
+   "big": "\"לזכר הקדושים\"",
+   "text": "[על מצבת סבתא טובה שרה מונצחים הוריה ואחיה, שנרצחו בשואה](BG_TOVA)"
+  }
+ ],
+ "access_notes": [
+  "דפי Geni המלאים דורשים חשבון חינמי. התאריכים והמקומות מ־Geni הם רמזים, ועדיין לא נבדקו מול רשומות."
+ ],
+ "sources": {
+  "GENI_GERSHON_R": {
+   "url": "https://www.geni.com/people/Gershon-Rokach/6000000022672326634",
+   "title": "Geni: Gershon Rokach (1901–1948)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "LAAD_GERSHON": {
+   "url": "https://laad.btl.gov.il/Web/He/TerrorVictims/Page/Default.aspx?ID=36902",
+   "title": "לעד – אתר הביטוח הלאומי לזכר אזרחים חללי פעולות איבה: גרשון רוקח",
+   "kind": "Government files",
+   "basis": "original"
+  },
+  "GENI_BINYAMIN": {
+   "url": "https://www.geni.com/people/%D7%91%D7%A0%D7%99%D7%9E%D7%99%D7%9F-%D7%99%D7%A6%D7%97%D7%A7-%D7%9E%D7%99%D7%9C%D7%A8/4398123",
+   "title": "Geni: Binyamin Itzak Miller (1926–2009)",
+   "kind": "Compiled trees (leads only)",
+   "basis": "tree"
+  },
+  "GENI_BATSHEVA": {
+   "url": "https://www.geni.com/people/Bat-Sheva-Miller/4398333",
+   "title": "Geni: Bat Sheva Miller (Rokah) (1930–1993)",
+   "kind": "Compiled trees (leads only)",
+   "basis": "tree"
+  },
+  "GENI_MORDECHAI": {
+   "url": "https://www.geni.com/people/Mordehai-Rokah/6000000026845737132",
+   "title": "Geni: Mordehai Reuven Rokah (1869–1939)",
+   "kind": "Compiled trees (leads only)",
+   "basis": "tree"
+  },
+  "GENI_NAFTALI": {
+   "url": "https://www.geni.com/people/Naftali-Miller/4841285767090017694",
+   "title": "Geni: Naftali Hertz Miller (1885–1968)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_NECHAMA": {
+   "url": "https://www.geni.com/people/Nechama-Miller/6000000023563840674",
+   "title": "Geni: Nechama Dobe Miller (Zussman) (1901–1978)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_RAPHAEL": {
+   "url": "https://www.geni.com/people/Raphael-Haim-Miller/6000000023710228406",
+   "title": "Geni: Raphael Haim Miller (1866–c.1914), 8 children",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_HAYA": {
+   "url": "https://www.geni.com/people/Haya-Rachel-Miller/6000000023710706867",
+   "title": "Geni: Haya Rachel Miller (1874–1947)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_ZUSSMAN": {
+   "url": "https://www.geni.com/people/Binyamin-Zussman/6000000023851338880",
+   "title": "Geni: Binyamin Yitzhak Zussman (1862–1916)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_CHANA": {
+   "url": "https://www.geni.com/people/Chana-Zussman/6000000023851322964",
+   "title": "Geni: Chana Zussman (Heyman) (1865–1918)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_DVORA": {
+   "url": "https://www.geni.com/people/Dvora-Rokah/6000000008915853233",
+   "title": "Geni: Dvora Rokah (Steinberg) (d. 1960)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_LIBA": {
+   "url": "https://www.geni.com/people/Liba-Rokah/6000000221106406905",
+   "title": "Geni: Liba Rokah",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_SARATOVA": {
+   "url": "https://www.geni.com/people/Sara-Weiss/336743240890004875",
+   "title": "Geni: Sara Tova Weiss (Spiegel)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_BSPIEGEL": {
+   "url": "https://www.geni.com/people/Baruch-Spiegel/339510914650011065",
+   "title": "Geni: Baruch Spiegel (1888–1944)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_DSPIEGEL": {
+   "url": "https://www.geni.com/people/Dvora-Spiegel/339510995860011069",
+   "title": "Geni: Dvora Spiegel (1898–1944)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "YV_BARUCH": {
+   "url": "https://collections.yadvashem.org/he/names/527612",
+   "title": "יד ושם: דף עד – ברוך שפיגל (1888), Velky Dobron, מילא בנו מרדכי שפיגל, יפו 13.11.1955",
+   "kind": "Testimony",
+   "basis": "testimony"
+  },
+  "YV_DVORA": {
+   "url": "https://collections.yadvashem.org/he/names/13733657",
+   "title": "יד ושם: דבורה שפיגל, בת ישראל, אשת ברוך (רשימה מספר תורני, מוסר: מרדכי שפיגל)",
+   "kind": "Testimony",
+   "basis": "testimony"
+  },
+  "YV_SARA": {
+   "url": "https://collections.yadvashem.org/he/names/8755204",
+   "title": "Yad Vashem: Page of Testimony, Sara Spiegel (16), daughter of Baruch and Dvora",
+   "kind": "Testimony",
+   "basis": "testimony"
+  },
+  "YV_ELIEZER": {
+   "url": "https://collections.yadvashem.org/he/names/8755203",
+   "title": "Yad Vashem: Page of Testimony, Eliezer Spiegel (18), son of Baruch and Dvora",
+   "kind": "Testimony",
+   "basis": "testimony"
+  },
+  "YV_ITA": {
+   "url": "https://collections.yadvashem.org/he/names/8756090",
+   "title": "Yad Vashem: Page of Testimony, Ita Spiegel (8), daughter of Baruch and Dvora",
+   "kind": "Testimony",
+   "basis": "testimony"
+  },
+  "YV_SEARCH_DOBRANY": {
+   "url": "https://collections.yadvashem.org/he/names/search-results-names?page=1&gn_last_name=Spiegel&gnt_last_name=yvSynonym&gn_place=Velky%20Dobrany&gnt_place=yvSynonym",
+   "title": "Yad Vashem: Spiegel family, Velky Dobrany (16 records)",
+   "kind": "Testimony",
+   "basis": "testimony"
+  },
+  "MOO_MORDECHAI": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=40853",
+   "title": "Mount of Olives grave card 40853: ר' מרדכי ראובן רוקח (1939)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "MOO_ZUSSMAN": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=71868",
+   "title": "Mount of Olives grave card 71868: הרב בנימין יצחק זוסמן (1916)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "BG_NAFTALI": {
+   "url": "https://billiongraves.com/grave/x/20863809?referrer=myheritage",
+   "title": "BillionGraves: נפתלי הרץ מילר, הר המנוחות (1968)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "BG_BINYAMIN": {
+   "url": "https://billiongraves.com/grave/x/21818292?referrer=myheritage",
+   "title": "BillionGraves: בנימין יצחק מילר, הר המנוחות (2009)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "BG_BATSHEVA": {
+   "url": "https://billiongraves.com/grave/x/22105756?referrer=myheritage",
+   "title": "BillionGraves: בת שבע מילר, הר המנוחות (1993)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "BG_HESHEL": {
+   "url": "https://billiongraves.com/grave/x/22098746?referrer=myheritage",
+   "title": "BillionGraves: יהושע השל וייס, בית העלמין האזורי עמק לוד (1996)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "BG_TOVA": {
+   "url": "https://billiongraves.com/grave/x/22151544?referrer=myheritage",
+   "title": "BillionGraves: טובה שרה וייס (שפיגל), בית העלמין האזורי עמק לוד (1996)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "GENI_HERSHU": {
+   "url": "https://www.geni.com/people/Hershu-Weiss/336743559730003099",
+   "title": "Geni: Yehoshua Heshel (Hershu) Weiss",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "MC1875_GERSHON": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore census 1875, Jerusalem, Kolel Volin, ID 4701: Gershon Sofer, 45, born Iasi, arrived 1866, scribe, head of the Poalei Tzedek yeshiva; wife Batsheva; children Miriam 15, Tzivia 9, Reuven 6 (search: surname Sofer, residence Jerusalem)",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "MC1875_ISRAELZALMAN": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore census 1875, Jerusalem, Kolel Varsha, ID 4520 (search: birthplace Wegrow)",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "GENI_GSOFER_FULL": {
+   "url": "https://www.geni.com/people/Gershon-Sofer/6000000010770464490",
+   "title": "Geni: Gershon Sofer — born Bychaw, buried Mount of Olives (Chabad section)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_ISRAELZALMAN": {
+   "url": "https://www.geni.com/people/Israel/6000000176746896029",
+   "title": "Geni: Israel Zalman (1842–1897)",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "MOO_LIBA": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=179466",
+   "title": "Mount of Olives grave card 179466: ליבע רוקח (1948)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "MC1855_ROKACH": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore censuses 1855/1875, Jerusalem, Kolel Volin — Rokach households (search: surname begins 'Rok')",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "GENI_MR1935": {
+   "url": "https://www.geni.com/people/Mordechay-Reuven-Rokah/6000000008907300974",
+   "title": "Geni: Mordechay Reuven Rokah (b. 1935), son of Gershon Rokach",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_ALTERMM": {
+   "url": "https://www.geni.com/people/Alter-Menachem-Mendel-Steinberg/6000000010778789358",
+   "title": "Geni: Alter Menachem Mendel Steinberg",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_BRACHA": {
+   "url": "https://www.geni.com/people/Bracha-Steinberg/6000000010777572850",
+   "title": "Geni: Bracha Steinberg",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "GENI_CHAIM_ST": {
+   "url": "https://www.geni.com/people/Chaim-Steinberg/6000000010779083209",
+   "title": "Geni: Chaim Steinberg (1900–1965), brother of Dvora",
+   "kind": "Compiled trees (leads only)",
+   "access": "free account",
+   "basis": "tree"
+  },
+  "BG_CHAIM_ST": {
+   "url": "https://billiongraves.com/grave/x/22010917",
+   "title": "BillionGraves: חיים שטיינברג, הר המנוחות (1965)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "YV_HENA": {
+   "url": "https://collections.yadvashem.org/he/names/1930234",
+   "title": "יד ושם: דף עד – חנה (הנה) וייס לבית הנדלר, Kisujlak (מסר: בנה אלכסנדר וייס)",
+   "kind": "Pages of Testimony",
+   "basis": "testimony"
+  },
+  "YV_TOVA_W": {
+   "url": "https://collections.yadvashem.org/he/names/1956157",
+   "title": "יד ושם: דף עד – טובה וייס, Kisujlak (מסר: אחיה אלכסנדר וייס)",
+   "kind": "Pages of Testimony",
+   "basis": "testimony"
+  },
+  "YV_AVIGDOR": {
+   "url": "https://collections.yadvashem.org/he/names/1393480",
+   "title": "יד ושם: דף עד – אביגדור וייס (1916), Kisujlak (מסר: אחיו אלכסנדר וייס)",
+   "kind": "Pages of Testimony",
+   "basis": "testimony"
+  },
+  "YV_ALEX": {
+   "url": "https://collections.yadvashem.org/he/names/16916670",
+   "title": "יד ושם: אלכסנדר וייס, בן אברהם וחנה, Kisujlak – \"בחיים אחרי המלחמה\"",
+   "kind": "Pages of Testimony",
+   "basis": "testimony"
+  },
+  "YV_RACHEL_SP": {
+   "url": "https://collections.yadvashem.org/he/names/1920813",
+   "title": "יד ושם: דף עד – רחל שפיגל לבית וייס, Velike Lučky; מילא נכדה מרדכי שפיגל, תל אביב 1993",
+   "kind": "Pages of Testimony",
+   "basis": "testimony"
+  },
+  "YV_ZECHARJA": {
+   "url": "https://collections.yadvashem.org/he/names/1920815",
+   "title": "יד ושם: דף עד – זכריה שפיגל (1896), בן ישראל מרדכי ורחל, סומוטור; מילא אחיינו מרדכי שפיגל, 1993",
+   "kind": "Pages of Testimony",
+   "basis": "testimony"
+  },
+  "YV_ELIEZER_B": {
+   "url": "https://collections.yadvashem.org/he/names/1694061",
+   "title": "יד ושם: דף עד – אליעזר שפיגל (1925), בן ברוך ודבורה, נולד ב־Biel; מילא אחיו מרדכי שפיגל, תל אביב 1993",
+   "kind": "Pages of Testimony",
+   "basis": "testimony"
+  },
+  "MC1875_GERSHON_BYKHAW": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore census 1875, Jerusalem, Kolel Habad, ID 3193: a different Gershon, 50, born Bykhaw, arrived 1865, scribe; wife Batsheva and three unnamed daughters",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "MC1875_DEREKH": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore census 1875, Jerusalem, Prushim institutions: \"Derekh HaHaim\" (ID 9135), benevolent fund and burial society, founded 5633 (1872/73) by \"Rabbi Gershon Sofer\", president; meets in the \"Or HaHaim\" Torah college (ID 9118), principal \"Gershon Sofer\". The database cross-links both to household 4701 (search: institution name \"Derekh\")",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "MC_ROKACH_IASI": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore censuses, Kolel Volin: 1866 Tiberias ID 3521, Hanna Rokach, 43, widow, born Iasi, arrived 1856; 1875 Jerusalem ID 4940, Hanna Rokach, widow, born Iasi, destitute (search: surname begins \"Rok\")",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "MOO_GNHERTZ": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=64159",
+   "title": "Mount of Olives grave card 64159: הרב גרשון נפתלי הערץ בן ר' יעקב מקאלוואריע, founder of \"חברה דרך החיים\" and of the beit midrash \"אור החיים\"; Perushim burial society; died Adar II, year illegible",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "MC1875_FRENKEL": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore census 1875, Jerusalem, Kolel Suvalk (Prushim), ID 8406: Gershon Frenkel, 31, born Kalvarija (Lithuania), arrived 1868, scribe of Torah, tefillin and mezuzot; wife Gitel Lea; son Haim Yosef",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "MC1875_GERSHONS": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore census 1875, Jerusalem, search: given name begins \"Gershon\": 29 matches, among them three scribes: ID 3193 (Bykhaw, Habad), ID 4701 (Iasi, Volin), ID 8406 (Kalvarija, Suvalk)",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "MOO_ISRAELZALMAN": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73633",
+   "title": "Mount of Olives grave card 73633: פ\"נ ר' ישראל זלמן ב\"ר אלכסנדר חייט מווינגראווע נ' ו' ניסן תרנ\"ז (8.4.1897); Perushim burial society",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "MOO_SHEINDEL": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=99838",
+   "title": "Mount of Olives grave card 99838: מרת שיינדיל בת הר\"ר אלתר מנחם מנדיל זצ\"ל, אשת ר' אהרן רכטשפר, נפטרה ח' תמוז תשמ\"ה (1985)",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "MOO_HANNA_ROKACH": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=35542",
+   "title": "Mount of Olives grave card 35542: מרת חנה רוקח, אשת הרב מוה\"ר יצחק רוקח מ..., בת הרב ר' יחיאל מיכל הכהן מטיסמניץ, נפטרה כ\"ח חשוון תרמ\"ג (10.11.1882); Volin old section",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "MC1866_NOGERSHON": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore census 1866, all cities, given name begins \"Gershon\": 5 matches, none from Iasi (Gershon Sofer arrived in 1866, probably after the census)",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "HZT1895_BRIT": {
+   "url": "https://www.nli.org.il/he/newspapers/hzt/1895/08/02/01/article/15/",
+   "title": "חבצלת, 2 באוגוסט 1895, רשימת נדבות לחברת לינת הצדק במאה שערים: \"בברכנו את ידידנו ר' מרדכי ראובן רוקח ... הכניסו את בנו אהרן נחום בבריתו של אאע\"ה ח' אב\"",
+   "kind": "Newspapers",
+   "basis": "original"
+  },
+  "HSK1906_DONORS": {
+   "url": "https://www.nli.org.il/he/newspapers/hsk/1906/04/03/01/article/12/",
+   "title": "השקפה, 3 באפריל 1906, רשימת נדבות לבית חינוך עיוורים: \"מרדכי ראובן רוקח\" ברשימה אחת עם \"מנחם מרדכי תאומים\", \"ישראל מרדכי טעננבום\", \"אהרן תאומים\" ו\"חוה טעננבום\"",
+   "kind": "Newspapers",
+   "basis": "original"
+  },
+  "SLK1930_BIEL": {
+   "url": "https://slovakiana.sk/scitacie-harky/cair-ko14m79",
+   "title": "מפקד 1930 בצ'כוסלובקיה (Slovakiana): Bieľ, מחוז Kráľovský Chlmec, גיליון 271/397, בית 159 – משק הבית של Bernát Spiegel",
+   "kind": "Census",
+   "basis": "original"
+  },
+  "SLK1930_SOMOTOR_SP": {
+   "url": "https://slovakiana.sk/scitacie-harky/cair-kozz12",
+   "title": "מפקד 1930 בצ'כוסלובקיה (Slovakiana): Somotor, גיליון 269/240, בית 76 – משק הבית של Zigmund Spiegel",
+   "kind": "Census",
+   "basis": "original"
+  },
+  "SLK1930_SOMOTOR_ALL": {
+   "url": "https://slovakiana.sk/scitacie-harky/cair-ko14ab8",
+   "title": "מפקד 1930 בצ'כוסלובקיה (Slovakiana): Somotor, כל 110 הגיליונות (לדוגמה גיליון 269/251, בית 86, משפחת Weisz Ferdinand)",
+   "kind": "Census",
+   "basis": "original"
+  },
+  "ISA_KEDMI": {
+   "url": "https://www.archives.gov.il/",
+   "title": "ארכיון המדינה: חיפוש בתיקי ועדת כהן־קדמי (\"שם הנעדר\"), דצמבר 2026",
+   "kind": "Archive catalog",
+   "basis": "catalog"
+  },
+  "IGRA_NUFUS1909_ROKACH": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): מפקד נפוס 1886–1918, ירושלים, פנקס המוכתר ורשבסקי, 1909, רשומות 3387–3391: מרדכי רוקח בן גרשון, אשתו ליבא; אהרן וגרשון, בני מרדכי; בת שבע רוקח בת הירש; ליבא רוקח בת משה, אשת מרדכי",
+   "kind": "Census index",
+   "basis": "index"
+  },
+  "IGRA_KOLEL_MR": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): רשימות כוללים 1860–1932, ירושלים: מרדכי (ראובן) רוקח, 1917",
+   "kind": "IGRA index",
+   "basis": "index"
+  },
+  "IGRA_CIT_GERSHON": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): אזרחות ארץ־ישראלית, ירושלים, 1926: גרשון רוקח",
+   "kind": "IGRA index",
+   "basis": "index"
+  },
+  "IGRA_MAR1921_NAFTALI": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): נישואין 1918–1928 ירושלים, רשומה 1019 (1921): נפתלי (הרץ) מילר בן רפאל חיים וחיה רחל, בן זוג דובה",
+   "kind": "Marriage index",
+   "basis": "index"
+  },
+  "IGRA_CENSUS1947_HAYA": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): מפקד 1947 ירושלים, רשומה 49285: חיה (רחל) מילר, בת ישראל זלמן (באינדקס: \"Israel Zakman\")",
+   "kind": "Census index",
+   "basis": "index"
+  },
+  "IGRA_MAR_MOSHE_MILLER": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): נישואין וגירושין 1921–1948, רשומה 14940‑351: משה מילר בן רפאל חיים וחיה רחל, בעלה של שיינדל יפה",
+   "kind": "Marriage index",
+   "basis": "index"
+  },
+  "IGRA_VOTERS_NAFTALI": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): רשימות בוחרים, ירושלים: 1928 (10380–10381: נפתלי מילר בן רפאל חיים; \"טובה\" [כנראה דובה] מילר בת בנימין יצחק), 1932, 1942 (76489–76490: נפתלי בן רפאל חיים; נחמה מילר בת בנימין יצחק), 1950; ראשי משפחות 1939; אזרחות 1926; קמחא דפסחא 1929",
+   "kind": "Voters lists index",
+   "basis": "index"
+  },
+  "IGRA_ORPHAN_MILLER": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): בית היתומים דיסקין, ירושלים, 1919: ילד/ה מילר (באינדקס \"Munal\") בן/בת רפאל חיים",
+   "kind": "IGRA index",
+   "basis": "index"
+  },
+  "IGRA_STEINBERG_MAR": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): נישואין וגירושין 1921–1948: חיים שטיינברג בן אלתר וברכה, בעלה של הינדה מלכה (1932); שיינדיל שטיינברג בת אלתר וברכה, אשת אהרן (1940); בוחרים ירושלים 1950: חיים שטיינברג בן מנחם מנדל",
+   "kind": "Marriage index",
+   "basis": "index"
+  },
+  "IGRA_DEATH_ALTER": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): פטירות 1939–1941 ירושלים, רשומה 1713: אלתר שטיינברג (1940)",
+   "kind": "Death index",
+   "basis": "index"
+  },
+  "IGRA_DVORA_ROKACH": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): בוחרים לרשויות המקומיות 1948–1953, ירושלים, רשומה 15724: דבורה רוקח בת מנחם; נישואין 1946: יפה (שיינדל) רוקח בת גרשון ודבורה",
+   "kind": "Voters lists index",
+   "basis": "index"
+  },
+  "IGRA_ROKACH_1905": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס; הפרטים המלאים לחברים משלמים): מפקד 1905 העיר העתיקה ירושלים, רשומות 281–285: יוסף (אליעזר) רוקח בן משה, ובניו יעקב, שלום, שמעלקא ומאיר; בוחרים 1928: ליבא אהובה רוקח בת יוסף אליעזר",
+   "kind": "Census index",
+   "basis": "index"
+  },
+  "IGRA_ZUSSMAN_SONS": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס): בוחרים לרשויות המקומיות, ירושלים 1950: משה (חיים) זוסמן וצבי זוסמן, בני בנימין יצחק",
+   "kind": "Voters lists index",
+   "basis": "index"
+  },
+  "FS_WARSHAVSKY_143": {
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLZ-173C?i=248&lang=en",
+   "title": "פנקסי המוכתר טודרוס ורשבסקי, פנקס 1, \"רשימות נתינים עות'מאניים\" 1824–1909 (ארכיון עיריית ירושלים, תיק 66A), FamilySearch DGS 8189383, תמונה 249: מאה שערים, משק בית 143",
+   "kind": "Mukhtar register (image)",
+   "basis": "original"
+  },
+  "IGRA_MAR1944_HANA": {
+   "url": "https://genealogy.org.il/AID/",
+   "title": "IGRA, All Israel Database (אינדקס): נישואין וגירושין 1921–1948, 1944: חנה מילר, בת נפתלי ודבה נחמה, אשת זרח",
+   "kind": "Marriage index",
+   "basis": "index"
+  },
+  "FS_BERENBLUM_158": {
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLZ-17QT?i=92&lang=en",
+   "title": "פנקס המוכתר אלתר ברנבלום, 1869–1915 (FamilySearch koha:279291; בכותרת התמונה: Memorial books 1865–1912), DGS 8189383, תמונה 93: פרק \"מוסלמה\" (כנראה הרובע המוסלמי בעיר העתיקה, 76 נפשות), שורה 158: \"יוסף אליעזר רוקח\", כולל \"רומניה\", שנה רומית 287 (1287, כלומר 1871/72). שורה 134 באותו עמוד: \"נחמיה רוקח\", כולל ווילנא, 294",
+   "kind": "Mukhtar register (image)",
+   "basis": "original"
+  },
+  "MOO_YOSEF_BEN_ELAZAR": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=68553",
+   "title": "Mount of Olives grave card 68553: \"הרב החסיד מו\"ה יוסף בה\"ר אלעזר רוקח\", נפטר ג' טבת תרכ\"ח (29.12.1867); חסידים, ווהלין ישן, חלקה ג, שורה י, קבר 18",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "MC_VABALNINKAS": {
+   "url": "https://www.montefioreendowment.org.uk/census-search/",
+   "title": "Montefiore censuses, all years, place of birth Vabalninkas (also וואבאלניק, וואבלניק): only two households, both Jerusalem 1875, Kolel Samit-Courland: ID 3598 Abraham Leib HaCohen, 41, arrived 1873; ID 3729 Shimon Cohen, 41, arrived 1863. No Nachum, no Miller",
+   "kind": "Censuses",
+   "basis": "index"
+  },
+  "MOO_VABOLNIK": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/search-results/?fn=&ln=&text-tombstone=%D7%95%D7%95%D7%90%D7%91%D7%90%D7%9C%D7%A0%D7%99%D7%A7",
+   "title": "הר הזיתים, חיפוש בכיתוב המצבות \"וואבאלניק\": 11 קברים של יוצאי העיירה, 1877–1914 (בהם שמשון בר יהודה ליב הכהן, תרמ\"ט; לאנא, אשת הרב אברהם, דיין מוואבאלניק, תרנ\"א). אין ביניהם מילר, נחום או נעמי",
+   "kind": "Burial registers and graves",
+   "basis": "grave"
+  },
+  "JG_VABALNINKAS": {
+   "url": "https://cdp.jewishgen.org/eastern-europe/lithuania/vabalninkas",
+   "title": "JewishGen Cemetery Discovery Project: Vabalninkas, Lithuania. Other names: Vabolnik / וואַבאָלניק (Yiddish), Вобольники (Russian), Wobolniki (Polish); 16 miles south of Biržai, 22 miles northeast of Panevėžys",
+   "kind": "Gazetteer",
+   "basis": "catalog"
+  }
+ },
+ "people": {
+  "yoav": {
+   "name": "יואב מילר",
+   "alt": "Yoav Miller",
+   "living": true,
+   "father": "gershon",
+   "mother": "rachel",
+   "text": "נקודת ההתחלה של העץ."
+  },
+  "gershon": {
+   "name": "גרשון מילר",
+   "alt": "Gershon Miller",
+   "years": "1952",
+   "living": true,
+   "text": "נולד בארץ, למשפחה שחיה בארץ כמה דורות {family}.",
+   "father": "binyamin",
+   "mother": "batsheva"
+  },
+  "rachel": {
+   "name": "רחל וייס",
+   "full": "רחל מילר, לבית וייס",
+   "alt": "Rachel Weiss",
+   "years": "1952",
+   "living": true,
+   "father": "alexander",
+   "text": "נולדה בארץ; הוריה עלו מהונגריה {family}.",
+   "mother": "tova"
+  },
+  "alexander": {
+   "name": "יהושע השל וייס",
+   "full": "יהושע השל (אלכסנדר) וייס",
+   "alt": "Yehoshua Heshel (Alexander) Weiss",
+   "years": "–1996",
+   "place": "Kisújlak (Nová Vieska pri Bodrogu), זמפלין, סלובקיה → צפריה",
+   "status": "ok",
+   "father": "avraham_weiss",
+   "when": "נפטר בכ\"ה בתמוז תשנ\"ו (12.7.1996); קבור בבית העלמין האזורי עמק לוד, אחיעזר",
+   "text": "נקרא גם אלכסנדר; עלה מהונגריה וגר בצפריה {family}. [המצבה בבית העלמין האזורי עמק לוד: \"פ\"נ בעלי אבינו וסבנו היקר / ר' יהושע השל וייס / ב\"ר אברהם ז\"ל / איש צנוע ישר וירא שמים, טוב לב ואוהב את הבריות / נפ' כ\"ה בתמוז תשנ\"ו\", ובתחתית המצבה: \"לזכר בני משפחתו שנספו בשואה הי\"ד\"](BG_HESHEL) (קראתי בעצמי בתמונה ברזולוציה גבוהה, שנפתחה דרך MyHeritage). [ב־Geni: בעלה של Sara Tova ואביהם של ברוך ורחל](GENI_HERSHU). המצבה לא מזכירה עיירה. [ביד ושם יש שלושה דפי עד שמילא \"אלכסנדר וייס\": על אמו הנה (חנה) וייס, ועל אחיו ואחותו טובה ואביגדור. כולם מ־Kisujlak שבזמפלין, ילדי אברהם וחנה](YV_HENA) <<YV_TOVA_W,YV_AVIGDOR>>. [הוא עצמו רשום שם כבן אברהם וחנה מ־Kisujlak, \"בחיים אחרי המלחמה\"](YV_ALEX). העיירה ושמות ההורים תואמים את מה שהמשפחה מספרת (אברהם מקישאוילוק, אשתו חנה) {family}. [בסריקות של דפי העד, בשורה \"הגר בכתובת\", כתוב בכתב יד \"צפריה\" ו\"מושב צפריה\", והחתימה היא \"ויס אלכסנדר\"](YV_HENA). זה מאשר שמי שמילא את הדפים הוא סבא. Kisújlak הוא כיום Nová Vieska pri Bodrogu, ליד זמפלין במחוז טרביושוב.",
+   "mother": "hena_handler",
+   "siblings": [
+    {
+     "name": "טובה וייס",
+     "years": "~1902–1944",
+     "note": "רווקה, נרצחה באושוויץ"
+    },
+    {
+     "name": "אביגדור וייס",
+     "years": "1916–1944",
+     "note": "רווק, נספה באוקראינה"
+    }
+   ],
+   "siblings_note": "לפי דפי העד שמילא אלכסנדר."
+  },
+  "tova": {
+   "name": "טובה שרה שפיגל",
+   "full": "טובה שרה וייס, לבית שפיגל",
+   "alt": "Tova Sara Weiss (Spiegel)",
+   "years": "–1996",
+   "place": "Biel / Velky Dobroň → צפריה",
+   "status": "ok",
+   "father": "bspiegel",
+   "mother": "dspiegel",
+   "when": "נפטרה בי\"ב באייר תשנ\"ו (1.5.1996); קבורה בבית העלמין האזורי עמק לוד, אחיעזר",
+   "text": "נקראה בלונקו; גרה בצפריה {family}. [המצבה בעמק לוד: \"פ\"נ אשה יראת אלהים / מאירת פנים וגומלת חסד / טובה שרה וייס / בת ר' ברוך שפיגל ז\"ל / נפ' י\"ב באייר תשנ\"ו / לזכר הקדושים / הוריה ר' ברוך ומרת דבורה / אחיה אליעזר, יהודה לייב ויצחק אייזיק / אחיותיה מינדל וייטו / שנספו בשואה הי\"ד / לזכר בתה התינוקת חנה דבורה ז\"ל\"](BG_TOVA) (קראתי בעצמי בתמונה ברזולוציה גבוהה, שנפתחה דרך MyHeritage). [ב־Geni: אמם של ברוך ורחל](GENI_SARATOVA). \"ייטו\" היא איטה, בת השמונה מדפי העד ביד ושם.\nלפי המשפחה, חנה דבורה מתה כשהייתה תינוקת. יש במשפחה מי שטוענים שהיא נחטפה, כמו ילדי פרשת ילדי תימן, המזרח והבלקן {family}. המצבה לא מציינת שנה. לפי המשפחה, אחיה מרדכי (\"מורצי\") שפיגל שרד {family}. הוא מי שמילא את דפי העד על בני המשפחה מ־Velky Dobrany.\n[טובה לא רשומה בבית ההורים ב־Bieľ במפקד 1.12.1930. בבית גרים ההורים ועוד חמישה ילדים: Márton (מרדכי, 9.1921, נולד ב־Nové Selo), Lajos (אליעזר, 27.2.1926), Sári (שרה, 16.10.1927), Magda (מינדל, 14.2.1929) ו־Leopold (יהודה לייב, 27.7.1930)](SLK1930_BIEL). השמות ושנות הלידה תואמים את דפי העד שמילא מרדכי ב־1993 <<YV_ELIEZER_B>>.\nהאם טובה היא Sári? יש סימנים לשני הכיוונים. בעד: שמה השני הוא שרה, ומצבתה לא מזכירה אחות בשם שרה. נגד: מרדכי מילא דף עד על אחותו שרה, ילידת 1927, כמי שנספתה <<YV_SARA>>. דף העד של ברוך מ־1955 מונה \"שישה ילדים\". וגם החשבון במפקד מסתדר רק בלי זה: האם ילדה עד 1930 שמונה ילדים חיים ושניים מהם נפטרו, כלומר היו לה שישה ילדים בחיים, אבל בבית רשומים רק חמישה. נראה שילד אחד חי אז מחוץ לבית, ויכול להיות שזו טובה. אם כך, היא נולדה בין 1920 ל־1925. זו השערה, ומה שיכריע הוא תאריך הלידה שלה.",
+   "siblings": [
+    {
+     "name": "מרדכי (\"מורצי\") שפיגל",
+     "years": "1921–",
+     "text": "[Márton, נולד ב־9.1921 ב־Nové Selo](SLK1930_BIEL). שרד, ומילא את דפי העד."
+    },
+    {
+     "name": "אליעזר",
+     "years": "1926–1944",
+     "text": "[Lajos, נולד ב־27.2.1926](SLK1930_BIEL). נספה <<YV_ELIEZER>>."
+    },
+    {
+     "name": "שרה",
+     "years": "1927–1944",
+     "text": "[Sári, נולדה ב־16.10.1927](SLK1930_BIEL). לפי דפי העד נספתה <<YV_SARA>>."
+    },
+    {
+     "name": "מינדל",
+     "years": "1929–1944",
+     "text": "[Magda, נולדה ב־14.2.1929](SLK1930_BIEL). נספתה <<BG_TOVA>>."
+    },
+    {
+     "name": "יהודה לייב",
+     "years": "1930–1944",
+     "text": "[Leopold, נולד ב־27.7.1930](SLK1930_BIEL). נספה <<BG_TOVA>>."
+    },
+    {
+     "name": "יצחק אייזיק",
+     "years": "c.1933–1944",
+     "text": "נולד אחרי המפקד. נספה <<BG_TOVA>>."
+    },
+    {
+     "name": "איטה (\"ייטו\")",
+     "years": "c.1936–1944",
+     "text": "נולדה אחרי המפקד. נספתה <<YV_ITA>>."
+    }
+   ],
+   "siblings_note": "רשימת האחים לפי מפקד 1930, דפי העד והמצבה. שני ילדים נוספים נפטרו לפני 1930."
+  },
+  "binyamin": {
+   "name": "בנימין יצחק מילר",
+   "alt": "Binyamin Itzak Miller",
+   "years": "1926–2009",
+   "place": "ירושלים",
+   "status": "ok",
+   "when": "נולד ב־1.11.1926; נפטר בז' בכסלו תש\"ע (24.11.2009); קבור בהר המנוחות",
+   "text": "אביו של גרשון {family}. [המצבה בהר המנוחות: \"פ\"נ אבינו ומורנו ר' בנימין יצחק מילר / בן ר' נפתלי הרץ ודובה נחמה ז\"ל / … בן ירושלים / איש טוב לב וישר / זיכה את הרבים כשליח ציבור וקורא בתורה / נפטר ז' כסלו תש\"ע\"](BG_BINYAMIN) (קראתי בעצמי בתמונה ברזולוציה גבוהה, שנפתחה דרך MyHeritage). [ב־Geni: נולד ב־1.11.1926, אב לגרשון, מנחם, רפאל ודבורה](GENI_BINYAMIN). לפי המנהג האשכנזי, ייתכן שנקרא על שם סבו, בנימין יצחק זוסמן.\nבמצגת המשפחתית \"משפחת מילר לדורותיה\" (2022), שבנויה מדפים של אלבום ישן עם כיתובים מודפסים: \"בנימין-יצחק נולד ביום הכיפורים תרפ\"ז\" {family}, כלומר 18.9.1926. Geni נותן 1.11.1926. לפי האלבום, בנעוריו אהב אופנועים וצילם נופים, ורוב התמונות באלבום שרדו בזכותו. אחיו רפאל חיים \"נולד ביום י\"ז טבת תרפ\"ד\", כלומר 25.12.1923 (בכיתוב כתוב 1925). [אחותו חנה נישאה ב־1944 לזרח וינשטיין](IGRA_MAR1944_HANA).",
+   "father": "naftali",
+   "mother": "nechama",
+   "siblings": [
+    {
+     "name": "Raphael Chaim Miller"
+    },
+    {
+     "name": "Channa Weinstein"
+    },
+    {
+     "name": "Nachum Miller"
+    },
+    {
+     "name": "Israel Meir Miller"
+    },
+    {
+     "name": "Sara Berkovitch"
+    },
+    {
+     "name": "Yosef Arye Miller"
+    },
+    {
+     "name": "Avraham Miller"
+    }
+   ],
+   "siblings_note": "לפי Geni; לא נבדק מול רשומות."
+  },
+  "batsheva": {
+   "name": "בת שבע רוקח",
+   "full": "בת שבע מילר, לבית רוקח",
+   "alt": "Bat Sheva Miller",
+   "years": "1930–1993",
+   "place": "ירושלים",
+   "status": "ok",
+   "father": "gershon_r",
+   "mother": "dvora",
+   "text": "אמו של גרשון; נפטרה בירושלים {family}. [המצבה בהר המנוחות: \"בת שבע מילר / בת הקדוש / ר' גרשון רוקח\", \"נפטרה ביום הושענא רבא תשנ\"ד\" (6.10.1993)](BG_BATSHEVA) (קראתי בעצמי בתמונה ברזולוציה גבוהה, שנפתחה דרך MyHeritage). המילה \"הקדוש\" מתאימה לאב שנהרג ב־1948. [ב־Geni: \"Bat Sheva Miller (Rokah)\", בתם של גרשון ודבורה](GENI_BATSHEVA). [דף ההנצחה של גרשון רוקח: אשתו דבורה, בן ושלוש בנות](LAAD_GERSHON).",
+   "when": "נפטרה בכ\"א בתשרי תשנ\"ד (6.10.1993); קבורה בהר המנוחות",
+   "siblings": [
+    {
+     "name": "מרדכי ראובן רוקח (נולד ב־1935)"
+    },
+    {
+     "name": "איטה קציר־קורצהנד (נולדה ב־1937)"
+    },
+    {
+     "name": "יפה פשיסוכר בן־ארצי"
+    }
+   ],
+   "siblings_note": "לפי Geni."
+  },
+  "gershon_r": {
+   "name": "גרשון רוקח",
+   "alt": "Gershon Rokach",
+   "years": "1901–1948",
+   "status": "strong",
+   "father": "mordechai",
+   "text": "[דף ההנצחה של הביטוח הלאומי: \"גרשון רוקח, בן מרדכי ראובן\", נולד בירושלים בט\"ז בניסן תרס\"א (5.4.1901)](LAAD_GERSHON). [לפי הדף, גר עם אשתו דבורה וארבעת ילדיהם במאה שערים ועבד בחברה קדישא \"קהילת ירושלים\"](LAAD_GERSHON). [ב־9.7.1948, בקרבות \"עשרת הימים\", נסע עם עובדי החברה קדישא לקבור הרוג בסנהדריה, ובאזור גאולה נפצע קשה מאש ירדנית ומת בבית החולים](LAAD_GERSHON). [נקבר זמנית בשייח באדר, והועבר להר המנוחות: חלקת קהילת ירושלים, גוש יא, חלקה ה, שורה ד. שמו מונצח בלוח 28 באנדרטה בהר הרצל](LAAD_GERSHON). <<GENI_GERSHON_R>>\nאביו של גרשון מילר נולד ב־1952, ארבע שנים אחרי מותו. לפי המנהג האשכנזי, שנותן לילדים שמות של קרובים שנפטרו, זה מתאים לכך שגרשון נקרא על שמו, אבל זה רמז ולא הוכחה. הדף הוא אתר זיכרון ממשלתי שנכתב על סמך תיקי הביטוח הלאומי, ולא רשומה בת התקופה, ולכן הדרגה היא חזק.\n[ב־1909 הוא רשום במפקד הנפוס כבן של מרדכי](IGRA_NUFUS1909_ROKACH). [ב־1926 הגיש בקשה לאזרחות ארץ־ישראלית](IGRA_CIT_GERSHON). זה מתאים למשפחה שהייתה נתינה זרה בתקופה העות'מאנית, אולי רומנית או אוסטרית, כמו רבים מעולי יאשי.\n[בפנקס המוכתר הוא רשום כבן של מרדכי. אחיו אהרן נחום רשום עם שנת לידה 1311 (1895, כמו הברית בחבצלת)](FS_WARSHAVSKY_143).",
+   "place": "ירושלים, מאה שערים",
+   "when": "נולד בט\"ז בניסן תרס\"א (5.4.1901) בירושלים; נהרג בב' בתמוז תש\"ח (9.7.1948); קבור בהר המנוחות",
+   "mother": "liba"
+  },
+  "dvora": {
+   "name": "דבורה שטיינברג",
+   "alt": "Dvora Rokah (Steinberg)",
+   "years": "–1960",
+   "status": "strong",
+   "text": "[דף ההנצחה של גרשון רוקח מציין את אשתו, דבורה](LAAD_GERSHON). [ב־Geni: Dvora Rokah לבית Steinberg, נפטרה ב־9.1.1960 ונקברה בהר המנוחות; בתם של אלתר מנחם מנדל שטיינברג וברכה](GENI_DVORA).\n[ברשימת הבוחרים בירושלים 1948–1953: \"דבורה רוקח, בת מנחם\"](IGRA_DVORA_ROKACH). זה מאשר ברשומה את שם אביה. [וב־1946 נישאה בתם \"יפה (שיינדל) רוקח, בת גרשון ודבורה\"](IGRA_DVORA_ROKACH).",
+   "full": "דבורה רוקח, לבית שטיינברג",
+   "father": "alter_mm",
+   "mother": "bracha",
+   "siblings": [
+    {
+     "name": "חיים שטיינברג",
+     "years": "1900–1965"
+    },
+    {
+     "name": "חיה סגל גסנבויאר"
+    },
+    {
+     "name": "שיינדל רכטשפר"
+    },
+    {
+     "name": "רחל גולדברג"
+    }
+   ],
+   "siblings_note": "לפי Geni. המצבה של חיים מאשרת שאביו הוא אלתר מנחם."
+  },
+  "mordechai": {
+   "name": "מרדכי ראובן רוקח",
+   "alt": "Mordehai Reuven Rokah",
+   "years": "1869–1939",
+   "status": "strong",
+   "father": "gershon_sofer",
+   "text": "[דף ההנצחה של בנו נותן את שמו: \"גרשון רוקח, בן מרדכי ראובן\"](LAAD_GERSHON). [כרטיס הקבר בהר הזיתים: \"ר' מרדכי ראובן רוקח נולד להורים גרשון\", תאריך: כ\"ז באדר תרצ\"ט (18.3.1939), חברה קדישא חסידים, שורה 7, קבר 11](MOO_MORDECHAI). [ב־Geni: נולד ב־1869 בירושלים, בנם של Gershon Sofer ו־Bat Sheva Sofer, ואחד מאחיו רשום בשם \"אהרן עוזיאל סופר־רוקח\"](GENI_MORDECHAI). רישום הקבורה מאשר שאביו נקרא גרשון. [במפקד 1875 הוא רשום כ\"ראובן\", בן 6, בבית גרשון ובת שבע סופר בכולל ווהלין](MC1875_GERSHON). [בעיתון חבצלת, באוגוסט 1895, הוא מנדב לחברת לינת הצדק במאה שערים לכבוד ברית המילה של בנו אהרן נחום, בח' באב תרנ\"ה (29.7.1895)](HZT1895_BRIT). זה מאשר שגר בירושלים ושאהרן נחום, שב־Geni, הוא בנו. [ב־1906 שמו מופיע ברשימת נדבות לצד מנחם מרדכי תאומים, אהרן תאומים, ישראל מרדכי טננבום וחוה טננבום](HSK1906_DONORS). ב־Geni אחיותיו הן צביה פרנקל־תאומים ושרה טננבאום, כך שאלה כנראה גיסיו ומשפחותיהם.\n[במפקד הנפוס העות'מאני בירושלים (פנקס המוכתר ורשבסקי, 1909) רשומים ברצף: מרדכי רוקח בן גרשון, אשתו ליבא; הבנים אהרן וגרשון; בת שבע רוקח בת הירש; וליבא רוקח בת משה](IGRA_NUFUS1909_ROKACH). [ב־1917 הוא ברשימות הכוללים של ירושלים, כ\"מרדכי (ראובן) רוקח\"](IGRA_KOLEL_MR).\n[בצילום של פנקס המוכתר ורשבסקי (מאה שערים, בית 143): \"מרדכי בן גרשון רוקח\", שנת לידה 1281 לפי הלוח העות'מאני (הרומי)](FS_WARSHAVSKY_143). 1281 היא מרץ 1865 עד פברואר 1866. במפקד 1875 הוא \"ראובן, בן 6\", כלומר נולד בערך ב־1869, וגם Geni נותן 1869. אם התאריך העות'מאני נכון, הוא נולד לפני שהמשפחה הגיעה לירושלים ב־1866, כנראה ביאשי. זה לא משנה את ספירת הדורות בארץ.",
+   "place": "ירושלים",
+   "mother": "batsheva_sofer",
+   "when": "כרטיס הקבר: כ\"ז באדר תרצ\"ט (18.3.1939). התאריך חל בשבת, ולכן זה כנראה תאריך הפטירה ולא הקבורה. קבור בהר הזיתים"
+  },
+  "gershon_sofer": {
+   "name": "גרשון סופר",
+   "full": "גרשון סופר (רוקח)",
+   "years": "c.1830–",
+   "status": "strong",
+   "text": "[מפקד מונטיפיורי 1875, כולל ווהלין: \"Gershon Sofer\", בן 45, יליד יאשי (רומניה), עלה ב־1866, סופר, \"ידוע בשם גרשון סופר\", ראש הישיבה בבית המדרש פועלי צדק; אשתו Batsheva Sofer; ילדיו מרים (15), צביה (9) ו־ראובן (6)](MC1875_GERSHON). ראובן בן 6 ב־1875 נולד בערך ב־1869, כמו מרדכי ראובן. [גם כרטיס הקבר של מרדכי ראובן נותן את שם אביו: גרשון](MOO_MORDECHAI), [ו־Geni מונה בין אחיו את מרים ואת צביה (פרנקל־תאומים)](GENI_MORDECHAI). מרדכי ראובן וליבע קבורים בחלקות החברה קדישא של החסידים, וזה מתאים לכולל ווהלין, שהיה כולל של חסידים.\nשלושה גרשונים: [במפקד 1875 רשומים בירושלים לפחות שלושה סופרים בשם גרשון](MC1875_GERSHONS). \"סופר\" היה כינוי של מקצוע, ולכן קל לבלבל ביניהם. (1) [גרשון מביחוב, בן 50, כולל חב\"ד, עלה ב־1865; אשתו בת שבע ושלוש בנות בלי שמות, ואין בן](MC1875_GERSHON_BYKHAW). [Geni מאחד אותו עם גרשון שלנו: נותן ללידה את ביחוב ו־1825, ולפטירה את 25.10.1900 וחלקת חב\"ד בהר הזיתים, אבל את הילדים של גרשון מיאשי](GENI_GSOFER_FULL). (2) גרשון שלנו, מיאשי. (3) [המפקד מייחס את ייסוד \"דרך החיים\", חברה קדישא של בעלי מלאכה בכולל הפרושים, ל־\"Rabbi Gershon Sofer\", ומקשר אותו למשפחה 4701](MC1875_DEREKH). [אבל על המצבה של מייסד \"דרך החיים\" ובית המדרש \"אור החיים\" כתוב שהוא הרב גרשון נפתלי הערץ בן ר' יעקב מקאלוואריע, והוא קבור בחלקת הפרושים](MOO_GNHERTZ). [במפקד יש סופר סת\"ם מקלווריה: Gershon Frenkel, בן 31, כולל סובאלק (פרושים), עלה ב־1868](MC1875_FRENKEL). כנראה זה המייסד, ולא גרשון מיאשי. הקישור במאגר המפקד הוא כנראה טעות של העורכים, שחיברו לפי השם בלבד.\nתאריך הפטירה ומקום הקבורה של גרשון שלנו לא ידועים; במאגר הר הזיתים לא מצאתי אותו. [במפקד 1866 הוא עוד לא מופיע](MC1866_NOGERSHON). [באותו כולל ווהלין רשומה גם חנה רוקח, אלמנה, ילידת יאשי, שעלתה ב־1856](MC_ROKACH_IASI). לפי Geni הוריו של גרשון היו \"סופר־רוקח\", אבל Geni מערבב אותו עם גרשון מביחוב, כך שזה לא מוכח. הקשר לחנה רוקח לא ידוע.",
+   "place": "יאשי (Iași), רומניה → ירושלים (1866)",
+   "when": "נולד בערך ב־1830 ביאשי; עלה לירושלים ב־1866; סופר וראש הישיבה בבית המדרש פועלי צדק (כולל ווהלין)"
+  },
+  "naftali": {
+   "name": "נפתלי הרץ מילר",
+   "alt": "Naftali Hertz Miller",
+   "years": "1895–1968",
+   "place": "ירושלים",
+   "status": "ok",
+   "father": "raphael",
+   "mother": "haya",
+   "text": "[המצבה בהר המנוחות: \"פ\"נ הר' נפתלי הרץ / בהר\"ר רפאל חיים ז\"ל / מילר / יליד ירושלים / נלב\"ע בש\"ק י\"ב טבת תשכ\"ח\"](BG_NAFTALI) (קראתי בעצמי בתמונה ברזולוציה גבוהה, שנפתחה דרך MyHeritage). התאריך על המצבה (13.1.1968) מתאים ל־Geni. התמלול של BillionGraves (\"20 בטבת\") היה שגוי. [ב־Geni: צבעי במקצועו, בנם של Raphael Haim ו־Haya Rachel](GENI_NAFTALI). לפי המצבה הוא \"יליד ירושלים\", כך שאביו רפאל חיים גר בירושלים לפחות מ־1885.\n[ברשומת הנישואין שלו בירושלים, 1921: \"נפתלי (הרץ) מילר בן רפאל חיים וחיה רחל\", ואשתו דובה](IGRA_MAR1921_NAFTALI). [ברשימות הבוחרים (1928, 1932, 1942, 1950), בראשי המשפחות של 1939 ובבקשת אזרחות מ־1926 הוא רשום \"בן רפאל חיים\". ב־1942 רשומה לידו נחמה מילר, בת בנימין יצחק](IGRA_VOTERS_NAFTALI). מכיוון שחיה רחל נולדה ב־1874, שנת הלידה 1885 שב־Geni כמעט בוודאות שגויה. סביר שנולד בשנות ה־90 של המאה ה־19.\nבמצגת המשפחתית \"משפחת מילר לדורותיה\" (2022), שבנויה מדפים של אלבום ישן עם כיתובים מודפסים, כתוב: \"סבא נפתלי הרץ, בנם של רפאל חיים ואשתו חיה רחל. נולד בירושלים, ב' טבת תרנ\"ו, 27.12.85. נפטר י\"ב טבת תשכ\"ח, 26.1.68. שמיים בכו ביום מותו ושלג ירד. במקצועו היה בעל מלאכות רבות: מסגר, חלבן, צבע וגם חייל (שרת בצבא הטורקי, בים המלח ובדמשק)\" {family}. ב' בטבת תרנ\"ו הוא 19.12.1895. התאריך הלועזי שבאותו כיתוב, 27.12.85, הוא כנראה המקור של Geni, אבל הוא לא מתאים לתאריך העברי. גם תאריך הפטירה הלועזי שם (26.1.68) לא מתאים לי\"ב בטבת תשכ\"ח, שהוא 13.1.1968, כמו על המצבה. התאריך העברי מתאים לגיל אמו (21) ולנישואיו ב־1921. לכן, לפי ההסקה שלי, הוא נולד ב־1895 ולא ב־1885.",
+   "when": "נולד בירושלים בב' בטבת תרנ\"ו (19.12.1895), לפי אלבום המשפחה; נישא לדובה נחמה ב־1921; נפטר בשבת י\"ב בטבת תשכ\"ח (13.1.1968)",
+   "siblings": [
+    {
+     "name": "לאה רחל שוורץ",
+     "years": "1894–1962",
+     "text": "אשתו של יעקב שוורץ. בנה משה בריסק גדל בבית היתומים דיסקין ועבר לדרום אפריקה. נפטרה ברודזיה {family}."
+    },
+    {
+     "name": "ישראל זלמן מילר",
+     "years": "1899–1965",
+     "text": "אשתו בלה; גרו בגן יבנה. בנם רפאל ואשתו רחל {family}."
+    },
+    {
+     "name": "יעקב (ינקל) מילר",
+     "years": "1905–",
+     "text": "נישא לאידה בגן יבנה. היגר לרודזיה ב־1938 ועבד שם בנגרות. חזר לארץ, נפטר בעפולה ונקבר בשדמות דבורה. בניו: יוסף (ג'ו), שנולד בארץ, ורלף, שנולד ברודזיה {family}."
+    },
+    {
+     "name": "חנה (אן) קפלן",
+     "years": "1908–1981"
+    },
+    {
+     "name": "משה יצחק מילר",
+     "years": "1909–1978",
+     "text": "נשא את יפה בארץ. גרו בקונגו הבלגית, שם היה בעל מוסך. חזרו לארץ עם ילדיהם, סופיה ושילו, וגרו בסביון {family}."
+    },
+    {
+     "name": "סם מילר",
+     "years": "1910–1975",
+     "text": "שמואל. היה שען ברודזיה ובעל חנות תכשיטים בסולסברי. נשא את סילביה ב־7.7.1940, והיא נפטרה ברודזיה ב־1966. הוא נפטר בארץ ב־1975 {family}."
+    },
+    {
+     "name": "שרה צימנר",
+     "years": "–1980",
+     "text": "הצעירה מכולם (בתמונה מ־1920 היא \"שרה הקטנה\"). גרה ברודזיה {family}."
+    }
+   ],
+   "siblings_note": "לפי Geni, כולם ילדי רפאל חיים וחיה רחל. באלבום המשפחה יש תמונה של חיה רחל עם ילדיה מ־1920, ונפתלי הוא \"בכור הבנים\" {family}. רוב האחים היגרו לרודזיה, לדרום אפריקה ולקונגו, ושמרו על קשר: ביקורים בארץ ב־1954 וב־1957."
+  },
+  "nechama": {
+   "name": "נחמה דובה זוסמן",
+   "full": "דובה נחמה מילר, לבית זוסמן",
+   "alt": "Nechama Dobe Miller (Zussman)",
+   "years": "1901–1978",
+   "place": "וישנייבה → ירושלים",
+   "status": "ok",
+   "father": "zussman",
+   "mother": "chana",
+   "text": "[ב־Geni: נולדה ב־11.2.1901 בווישנייבה (היום מחוז וולוז'ין, בלארוס), נפטרה בירושלים ב־9.11.1978](GENI_NECHAMA). [במצבת בנה בנימין יצחק היא רשומה כ\"דובה נחמה\"](BG_BINYAMIN). המצבה של בעלה נפתלי לא מזכירה אותה. שם המשפחה זוסמן ושמות הוריה באים רק מ־Geni. ב־Geni כתוב שנקברה בגבעת שאול. ייתכן שזה אותו מקום, כי הר המנוחות נמצא בגבעת שאול.\n[ברשימת הבוחרים של 1942 היא רשומה \"נחמה מילר, בת בנימין יצחק\", מיד אחרי בעלה נפתלי. ב־1928 היא רשומה, כנראה בטעות העתקה, \"טובה מילר, בת בנימין יצחק\" (דובה ← טובה)](IGRA_VOTERS_NAFTALI). זה מאשר ברשומה ששם אביה היה בנימין יצחק.\nבמצגת המשפחתית \"משפחת מילר לדורותיה\" (2022), שבנויה מדפים של אלבום ישן עם כיתובים מודפסים: \"לסבתא, שהיתה יתומה מהוריה, חיפשו שידוך ומצאו את ר' נפתלי. כששמעה סבתא שנפתלי צבעי סרבה להינשא לו ונסעה לתל-אביב לאחותה ליבע-לאה. שם הגיע אליה מכתב נרגש מנפתלי החתן ונתרצתה לו. שבה לירושלים ושם נישאו\" {family}. זה מתאים לכך שאביה, בנימין יצחק זוסמן, נפטר ב־1916. [ברשומת הנישואין של בתם חנה (1944) ההורים רשומים \"נפתלי ודבה נחמה\"](IGRA_MAR1944_HANA)."
+  },
+  "raphael": {
+   "name": "רפאל חיים מילר",
+   "alt": "Raphael Haim Miller",
+   "years": "1866–c.1914",
+   "status": "strong",
+   "text": "[המצבה של בנו נפתלי הרץ: \"בהר\"ר רפאל חיים ז\"ל\", ובנו נולד בירושלים](BG_NAFTALI). [ב־Geni: ‏1866 – בערך 1914, בנם של Nochem Nachum ו־Naomi Miller](GENI_RAPHAEL).\n[בני רפאל חיים ברשומות: נפתלי (הרץ)](IGRA_MAR1921_NAFTALI), [משה](IGRA_MAR_MOSHE_MILLER) [וילד/ה שהיה בבית היתומים דיסקין ב־1919, אחרי מות האב](IGRA_ORPHAN_MILLER).\nבמצגת המשפחתית \"משפחת מילר לדורותיה\" (2022), שבנויה מדפים של אלבום ישן עם כיתובים מודפסים: \"רפאל חיים בן נחום מילר, נולד בעיר העתיקה בירושלים, מלמד ב'עץ חיים' בבית הכנסת 'החורבה' בעיר העתיקה. נלקח לשרת בצבא הטורקי במלחמת העולם הראשונה ועקבותיו אבדו\" {family}. באלבום יש גם תמונת דיוקן שלו. זה לא מסתדר עם Geni, שלפיו אחיו פיליפ נולד בקובנה ב־1874. אם רפאל חיים אכן נולד בירושלים ב־1866, נחום היה בעיר כבר אז. גם במקרה הזה נחום הוא זה שעלה, כך שספירת הדורות לא משתנה.\nלפי המשפחה (יואב, דצמבר 2026), נחום, אביו של רפאל חיים, הגיע מ\"ובויניק\" שבמחוז וילנה {family}. [כנראה זו העיירה Vabalninkas שבצפון ליטא, ביידיש וואבאלניק (Vabolnik), ברוסית Вобольники, כ־35 ק\"מ מצפון־מזרח לפוניבז'](JG_VABALNINKAS). עד 1843 האזור היה חלק מפלך וילנה, ואחר כך מפלך קובנה. אם כך, זה מתאים גם ל־Geni, שלפיו אחיו פיליפ נולד ב\"קובנה\" ב־1874, אם הכוונה לפלך ולא לעיר. [במפקדי מונטיפיורי יש רק שני משקי בית של יוצאי וואבאלניק, שניהם בירושלים ב־1875: אברהם לייב הכהן (עלה ב־1873) ושמעון כהן (עלה ב־1863). נחום לא ביניהם](MC_VABALNINKAS). גם בין כל מי שנקרא נחום בירושלים במפקדי 1866 ו־1875 אין אחד מליטא שאשתו נעמי. [בהר הזיתים קבורים 11 יוצאי וואבאלניק, שנפטרו בין 1877 ל־1914, ואף אחד מהם אינו מילר](MOO_VABOLNIK). כלומר היו בירושלים באותן שנים עוד אנשים מהעיירה. המסקנה לא השתנתה: כנראה משפחת נחום הגיעה אחרי 1875, ורפאל חיים נולד עוד בליטא, לא בירושלים כמו שכתוב באלבום.",
+   "siblings": [
+    {
+     "name": "פיליפ מילר",
+     "years": "1874–",
+     "note": "נולד בקובנה, נפטר בארה\"ב"
+    },
+    {
+     "name": "קלרה פרידמן",
+     "years": "1882–1936",
+     "note": "נולדה בירושלים, נפטרה בקנדה"
+    },
+    {
+     "name": "אדית מילר",
+     "note": "נולדה בקובנה, נפטרה בארה\"ב"
+    }
+   ],
+   "siblings_note": "לפי Geni. ההורים: נחום (Nochem Nachum) ונעמי מילר, בלי תאריכים ובלי מקומות. מתאריכי הלידה של האחים עולה שהמשפחה הייתה בקובנה (קאונס) ב־1874 ובירושלים ב־1882. במפקד מונטיפיורי של 1875 בירושלים אין נחום מקובנה.",
+   "when": "נולד בעיר העתיקה בירושלים, לפי אלבום המשפחה (לפי Geni ב־1866); מלמד ב'עץ חיים'; גויס לצבא הטורקי במלחמת העולם הראשונה ונעלם"
+  },
+  "haya": {
+   "name": "חיה רחל",
+   "alt": "Haya Rachel Miller",
+   "years": "1874–1947",
+   "place": "ירושלים",
+   "status": "strong",
+   "text": "[ב־Geni: נולדה בירושלים ב־1874, נפטרה בירושלים ב־26.3.1947, בתם של ישראל זלמן ואסתר חנה](GENI_HAYA). [במפקד 1875 היא כנראה \"Haya Rahel\", בת שנה, בבית ישראל זלמן ואסתר חנה](MC1875_ISRAELZALMAN). זה מתאים ל־Geni, וגם לכך שבן שלה נולד ב־1899 ונקרא ישראל זלמן, שנתיים אחרי מות ישראל זלמן.\n[ברשומת הנישואין של נפתלי הרץ בירושלים (1921) הוריו הם \"רפאל חיים וחיה רחל\"](IGRA_MAR1921_NAFTALI). [גם בנישואי בן נוסף, משה, ההורים הם רפאל חיים וחיה רחל](IGRA_MAR_MOSHE_MILLER). [ובמפקד 1947 בירושלים היא רשומה \"חיה (רחל) מילר, בת ישראל זלמן\"](IGRA_CENSUS1947_HAYA). כך שתי השאלות נסגרו ברשומות: היא אמו של נפתלי, והיא בתו של ישראל זלמן. מה שלא מסתדר הוא שנת הלידה של נפתלי ב־Geni (1885). כנראה שזו טעות.\nבמצגת המשפחתית \"משפחת מילר לדורותיה\" (2022), שבנויה מדפים של אלבום ישן עם כיתובים מודפסים: \"חיה רחל רעייתו, אמא של נפתלי, נולדה אף היא בעיר העתיקה בירושלים\" {family}. באלבום יש תמונת דיוקן שלה, תמונה שלה עם ילדיה מ־1920, ותמונה עם נכדה משה בריסק מ־1935.",
+   "father": "israel_zalman",
+   "mother": "esther_hanna"
+  },
+  "zussman": {
+   "name": "בנימין יצחק זוסמן",
+   "alt": "Binyamin Yitzhak Zussman",
+   "years": "1862–1916",
+   "place": "וילנה → ירושלים",
+   "status": "strong",
+   "text": "[המצבה בהר הזיתים: \"הרב בנימין יצחק בהר משה זצ\"ל זוסמן נפ' י\"ג כסלו תרע\"ז\"](MOO_ZUSSMAN). [ב־Geni: נולד בווילנה ב־1862, נפטר בירושלים ב־8.12.1916, \"ברעב בשנות מלחמת העולם הראשונה\", בנם של הרב משה ובתיה](GENI_ZUSSMAN). המצבה מאשרת את שם האב ואת תאריך הפטירה. [ברשימות הבוחרים בירושלים רשומה \"נחמה מילר, בת בנימין יצחק\"](IGRA_VOTERS_NAFTALI), [וב־1950 גרו בירושלים משה (חיים) וצבי זוסמן, \"בני בנימין יצחק\"](IGRA_ZUSSMAN_SONS). שם האב ברשומה, יחד עם Geni, מחזקים את הקשר לבתו נחמה. לפי המנהג האשכנזי, ייתכן שנכדו בנימין יצחק מילר (נולד ב־1926) נקרא על שמו. רמז תומך: בין ילדי נפתלי ונחמה יש בנימין יצחק, וגם יוסף אריה, השם של אבי חנה היימן לפי Geni. אלה שמות שניתנים על שם סבים שנפטרו.",
+   "when": "נפטר בי\"ג בכסלו תרע\"ז (8.12.1916); קבור בהר הזיתים"
+  },
+  "chana": {
+   "name": "חנה היימן",
+   "full": "חנה זוסמן, לבית היימן",
+   "alt": "Chana Zussman (Heyman)",
+   "years": "1865–1918",
+   "place": "וישנייבה → כפר סבא",
+   "status": "lead",
+   "text": "[ב־Geni: נולדה בווישנייבה ב־1865, נפטרה בכפר סבא ב־5.1.1918 ונקברה שם; בתם של יוסף אריה ליב הכהן היימן ומרים מריאשה](GENI_CHANA). זו הייתה תקופת הגירוש מתל אביב ויפו לכפר סבא, אבל לא נמצא מקור שקושר אותה לגירוש."
+  },
+  "liba": {
+   "name": "ליבע רוקח",
+   "alt": "Liba Rokah",
+   "status": "strong",
+   "text": "[כרטיס הקבר בהר הזיתים: \"פ\"נ ליבע בת ר' משה יצחק רוקח ע\"ה, אלמנת ר' מרדכי ראובן רוקח ע\"ה, נלב\"ע ט\"ו שבט\", נקברה ב־26.1.1948, חברה קדישא חסידים, עתיק סגור, חלקה א, שורה יט, קבר 7](MOO_LIBA). בתמלול של הכיתוב השנה היא תש\"ד, אבל לפי תאריך הקבורה זו תש\"ח. כנראה טעות בקריאה בין ד ל־ח. [ב־Geni: נולדה ב־1867, בתו של Moshe Itzchak, אשתו של מרדכי ראובן ואמם של אהרן נחום וגרשון](GENI_LIBA).\nכלומר גם ליבה נולדה למשפחת רוקח. היא ובעלה מרדכי ראובן נשאו שניהם את השם רוקח, וייתכן שהיו קרובי משפחה. מקום הלידה שלה עדיין לא ידוע.\n[במפקד הנפוס בירושלים, 1909: \"ליבא רוקח, בת משה, אשת מרדכי\"](IGRA_NUFUS1909_ROKACH). זו רשומה שנייה, אחרי המצבה, ששם אביה בה הוא משה. גיל ומקום הלידה רשומים בפרטים המלאים, והם זמינים רק לחברי IGRA.\n[בפנקס המוכתר ורשבסקי, שבו קראתי את הצילום בעצמי: \"אשתו ליבא בת משה\", שנת לידה 1283 (רומי), כלומר 1867 או תחילת 1868](FS_WARSHAVSKY_143). הספרה השנייה לא ברורה, אבל 1283 היא הקריאה היחידה שאפשרית, והיא תואמת את Geni (1867). מקום לידה לא נרשם במשפחה הזאת.",
+   "full": "ליבע (ליבה) רוקח, בת משה יצחק רוקח",
+   "years": "1867–1948",
+   "place": "ירושלים",
+   "father": "moshe_yitzhak",
+   "when": "נפטרה בט\"ו בשבט תש\"ח (26.1.1948); קבורה בהר הזיתים"
+  },
+  "batsheva_sofer": {
+   "name": "בת שבע",
+   "alt": "Bat Sheva Sofer",
+   "status": "strong",
+   "text": "[מפקד 1875: Batsheva Sofer, אשתו של גרשון סופר מיאשי, ואם המשפחה שבה רשומים מרים, צביה וראובן](MC1875_GERSHON). [ב־Geni: 1840–1912, בתו של צבי יצחק (הירש) סופר](GENI_MORDECHAI). Geni איחד את גרשון שלנו עם גרשון מביחוב, ולכן גם הפרטים האלה עליה צריכים בדיקה.\n[במפקד הנפוס בירושלים, 1909, באותו רצף של משפחת מרדכי רוקח, רשומה \"בת שבע רוקח, בת הירש\"](IGRA_NUFUS1909_ROKACH). זה מתאים ל־Geni, שלפיו אביה היה צבי יצחק (הירש). מכאן כנראה שב־1909 היא הייתה אלמנה, גרה עם בנה מרדכי ראובן, ונרשמה בשם רוקח. כלומר המשפחה של גרשון סופר עצמה כבר השתמשה בשם רוקח, ולא רק משפחתה של ליבע. זו הסקה שלי, כי הפרטים המלאים של הרשומה זמינים רק לחברי IGRA.\n[בצילום של פנקס המוכתר: \"אמו בת שבע בת הרש\", כלומר אמו של מרדכי, שנת לידה 1255 (רומי), כלומר 1839 או תחילת 1840](FS_WARSHAVSKY_143). זה מתאים ל־Geni (1840). כך מאושר שבת שבע, אשתו של גרשון סופר, היא אמו של מרדכי ראובן, ושגרה איתו.",
+   "years": "1840–1912",
+   "place": "יאשי? → ירושלים (1866)"
+  },
+  "bspiegel": {
+   "name": "ברוך שפיגל",
+   "alt": "Baruch Spiegel",
+   "years": "1888–1944",
+   "status": "ok",
+   "text": "[דף עד ביד ושם, שמילא בנו מרדכי שפיגל: \"ברוך Spiegel נולד בצ'כוסלובקיה בשנת 1888 לאליעזר ואיטה\", סוחר, נשוי לדבורה, התגורר ב־Velky Dobrany, בזמן המלחמה היה בהונגריה ונרצח באושוויץ](YV_BARUCH). [ב־Geni: אותם הורים (אליעזר ויטה), אותה אישה ואותו בן מרדכי, ושרה טובה רשומה כבתו](GENI_BSPIEGEL) <<GENI_SARATOVA>>. [מרדכי מילא דפי עד גם לאחיו: שרה (16), אליעזר (18), איטה (8), ועוד](YV_SEARCH_DOBRANY) <<YV_SARA,YV_ELIEZER,YV_ITA>>. השמות אליעזר, שרה ויהודה תואמים את רשימת האחים של שרה טובה ב־Geni. נכדו ברוך (אברהם) וייס, אחיה של רחל, נקרא כנראה על שמו.\nהכפר נרשם כ־Velky Dobrany. המפה של יד ושם ממקמת אותו בבוהמיה, אבל כמעט בוודאות מדובר בנאג'דוברון (Nagydobrony; בצ'כית Velké Dobroně; היום Velyki Dobroni באוקראינה), ליד אונגוואר/אוז'הורוד. האזור היה חלק מצ'כוסלובקיה וסופח להונגריה ב־1938. זו הסקה שלי: הרשומות אומרות שבזמן המלחמה היו \"בהונגריה\", תאריך הרצח 19.5.1944 תואם את הגירושים מאזור אוז'הורוד במאי 1944, ויש ביד ושם עוד משפחות יהודיות רבות מנאג'דוברון. צריך לאשר את זה ברשומה.\n[מצבת בתו טובה שרה בעמק לוד מנציחה את \"הוריה ר' ברוך ומרת דבורה\" ואת אחיה אליעזר, יהודה לייב ויצחק אייזיק](BG_TOVA). אלה אותם ילדים שמרדכי רשם ביד ושם. כך הקשר בין טובה שרה להוריה מוכח ברשומה. [בסריקת דף העד שמילא בנו מרדכי ביפו ב־13.11.1955: שם האב אליעזר, שם האם איטה, נולד ב־1888, סוחר, גר ב־Velky Dobron, נרצח באושוויץ; נשוי לדבורה (44), שישה ילדים; הילדים מתחת לגיל 18: אליעזר (18), שרה (16), מינדל (14) ויהודה (13)](YV_BARUCH). [לפי דפי העד שמילא מרדכי ב־1993, הילדים נולדו ב־Biel (Bél שבזמפלין, ליד Kisújlak וסומוטור) בין 1925 ל־1936, והמשפחה גרה אחר כך ב־Velka Dobroň](YV_ELIEZER_B).\n[במפקד צ'כוסלובקיה מ־1.12.1930 המשפחה גרה ב־Bieľ, בית 159. ברוך רשום כ־\"Spiegel Bernát\", ראש משק הבית: נולד ב־26.8.1888 ב־Nové Davidkovo שבמחוז מונקאץ' (Podkarpatská Rus), יהודי, הגיע ל־Bieľ ב־10.2.1926, וכפר המוצא הרשמי שלו (domovská obec) הוא Nové Selo שבמחוז ברגסס. מקצועו סוחר, כשכיר בעסק עצים](SLK1930_BIEL). שנת הלידה 1888 תואמת את דף העד. Nové Selo הוא כנראה Beregújfalu או Tiszaújhely שליד ברגסס, ולא קישאוילוק. זה עוד לא נבדק.",
+   "place": "Nové Davidkovo (ליד מונקאץ') → Bieľ (1926–1930) → Velky Dobrany",
+   "when": "נולד ב־26.8.1888 (מפקד 1930); נרצח באושוויץ ב־1944",
+   "father": "eliezer_spiegel",
+   "mother": "ita_spiegel"
+  },
+  "dspiegel": {
+   "name": "דבורה",
+   "alt": "Dvora Spiegel",
+   "years": "1898–1944",
+   "status": "ok",
+   "text": "[יד ושם: דבורה Spiegel, נולדה בערך ב־1900, עקרת בית ב־Velky Dobrany, נרצחה באושוויץ ב־19.5.1944; בת ישראל מרדכי ואשת ברוך; מקורות: דף עד של מרדכי שפיגל והספר \"נחלי האשכולות\"](YV_DVORA). [ב־Geni: נולדה ב־1898, בתם של ישראל מרדכי ורחל](GENI_DSPIEGEL). ההבדל בשנת הלידה, שנתיים, רגיל בין מסמכים. המנהג האשכנזי מתאים לכך שנכדתה רחל (נולדה ב־1952) נקראה על שם אמה, רחל, אבל זה רמז ולא הוכחה. [מצבת בתה טובה שרה מנציחה אותה: \"הוריה ר' ברוך ומרת דבורה\"](BG_TOVA). [ברשימה מספר תורני: \"דבורה שפיגל, בת ישראל, אשת ברוך\"](YV_DVORA). [ב־1993 מילא בנה מרדכי דף עד על רחל שפיגל, לבית וייס, אשתו של ישראל מרדכי שפיגל מ־Velike Lučky, והגדיר את עצמו \"נכד\"](YV_RACHEL_SP). [באותו יום מילא דף על זכריה שפיגל (1896), בנם של ישראל מרדכי ורחל, סוחר בסומוטור, והגדיר אותו \"דוד\"](YV_ZECHARJA). הוריו של ברוך היו אליעזר ואיטה, ולכן ישראל מרדכי ורחל הם ההורים של דבורה. כנראה שגם היא נולדה בשם שפיגל.\n[במפקד 1930 היא רשומה כ־\"Spiegel Teréz\": נולדה ב־28.2.1898 ב־Veľké Lučky (מחוז מונקאץ'), נישאה ב־2.11.1919, עקרת בית. בעמודה \"מספר הילדים שנולדו בנישואים האחרונים\" כתוב: 8 נולדו חיים, ומהם 2 נפטרו](SLK1930_BIEL). תאריך הלידה תואם את Geni (1898) ואת מקום המוצא של הוריה בדפי העד.",
+   "place": "Velky Dobrany",
+   "when": "נולדה ב־28.2.1898 ב־Veľké Lučky (מפקד 1930); נישאה ב־2.11.1919; נרצחה באושוויץ ב־19.5.1944",
+   "father": "israel_mordechai_spiegel",
+   "mother": "rachel_weisz",
+   "siblings": [
+    {
+     "name": "זכריה שפיגל",
+     "years": "1896–1944",
+     "text": "[לפי דף העד: סוחר בסומוטור, אשתו חיה, נרצח באושוויץ](YV_ZECHARJA). [במפקד 1930 בסומוטור יש \"Spiegel Zigmund\", בעל הבית: נולד ב־1.4.1896 במחוז מונקאץ', כפר המוצא הרשמי Veľká Lučka, בסומוטור מ־1922. אשתו Helena נולדה ב־20.7.1896 בסומוטור והם נישאו ב־21.11.1922. הילדים: Ernest (4.9.1923), Edit (24.11.1924), Piroska (1.1926), Sára (20.10.1927), Alexander (2.1.1929) ו־Ľudovít (5.7.1930)](SLK1930_SOMOTOR_SP). שנת הלידה, הכפר והעיירה תואמים את זכריה. ביד ושם יש גם \"משפחת שפיגל אחרת\" מסומוטור: זכריה, יליד 1894, ואשתו הלנה/חנה דויטש. ייתכן שזה אותו אדם, שנרשם בשני סטים של דפי עד."
+    }
+   ]
+  },
+  "avraham_weiss": {
+   "name": "אברהם וייס",
+   "alt": "Avraham Weiss",
+   "status": "ok",
+   "text": "[המצבה של בנו: \"ר' יהושע השל וייס / ב\"ר אברהם ז\"ל\"](BG_HESHEL) (קראתי בעצמי בתמונה ברזולוציה גבוהה, שנפתחה דרך MyHeritage). המצבה מזכירה \"בני משפחתו שנספו בשואה\". ייתכן שאברהם היה ביניהם. [לפי דף העד, הנה (חנה) הייתה נשואה לאברהם וגרה ב־Kisujlak](YV_HENA). לפי המשפחה אברהם היה מקישאוילוק {family}.",
+   "place": "Kisújlak, זמפלין"
+  },
+  "israel_zalman": {
+   "name": "ישראל זלמן",
+   "alt": "Yisrael Zalman",
+   "years": "c.1842–1897",
+   "place": "Węgrów → ירושלים (1871)",
+   "status": "strong",
+   "text": "[מפקד מונטיפיורי 1875, ירושלים, כולל ורשה: \"Yisrael Zalman, 33, born Wegrow, Poland, arrived 1871\", מתקן בגדים ישנים ומקבל מהחלוקה; אשתו Esther Hanna; בנותיו Sara Rivka (3) ו־Haya Rahel (1)](MC1875_ISRAELZALMAN). [המצבה בהר הזיתים: \"פ\"נ ר' ישראל זלמן ב\"ר אלכסנדר חייט מווינגראווע נ' ו' ניסן תרנ\"ז\"](MOO_ISRAELZALMAN). ו' בניסן תרנ\"ז הוא 8.4.1897, [בדיוק תאריך הפטירה שב־Geni](GENI_ISRAELZALMAN). ווינגראווע היא ווגרוב, והמקצוע מתאים: \"חייט\" הוא חייט, והמפקד רושם אותו כמתקן בגדים. כלומר זה הוא, והמצבה מוסיפה את שם אביו, אלכסנדר.\nהמפקד, המצבה ו־Geni מסכימים שחיה רחל היא בתו. השאלה הפתוחה היא אחרת: אם חיה רחל היא אמו של נפתלי הרץ (ראו אצלה).",
+   "father": "alexander_wegrow",
+   "when": "נפטר בו' בניסן תרנ\"ז (8.4.1897); קבור בהר הזיתים, חלקת הפרושים"
+  },
+  "esther_hanna": {
+   "name": "אסתר חנה",
+   "alt": "Esther Hanna",
+   "status": "lead",
+   "text": "[מפקד מונטיפיורי 1875: אשתו של ישראל זלמן](MC1875_ISRAELZALMAN). אותו סייג כמו אצל ישראל זלמן."
+  },
+  "moshe_yitzhak": {
+   "name": "משה יצחק רוקח",
+   "alt": "Moshe Yitzhak Rokach",
+   "status": "lead",
+   "text": "[המצבה של בתו ליבע: \"בת ר' משה יצחק רוקח\"](MOO_LIBA). הוא לא נמצא במפקדי מונטיפיורי בשם המשפחה הזה, ולא במאגרי הקברים. [מפקדי 1855 ו־1875 מראים שמשפחות רוקח חיו בירושלים כבר מ־1849: יוסף רוקח מברדיצ'ב, דיין כולל ווהלין, והמשפחות מאומן (יצחק ויעקב רוקח, אביו של שמעון רוקח)](MC1855_ROKACH). אם משה יצחק הוא בן של אחת המשפחות האלה, יואב הוא דור שביעי בארץ. זה עדיין לא מוכח. [לנכדו של גרשון רוקח, מרדכי ראובן (נולד ב־1935), יש בן בשם משה יצחק, ובנים בשמות גרשון ואהרן נחום](GENI_MR1935). אלה שמות של דורות קודמים במשפחה. זה מתאים לכך שמשה יצחק רוקח היה אב קדמון שזכרו אותו במשפחה. [חנה רוקח, אלמנה מיאשי, בת 43 ב־1866, עלתה ב־1856 וחיה בטבריה ואחר כך בירושלים](MC_ROKACH_IASI). [בהר הזיתים קבורה חנה רוקח, אשת הרב יצחק רוקח ובת הרב יחיאל מיכל הכהן מטיסמניץ, שנפטרה ב־1882 ונקברה בחלקת ווהלין](MOO_HANNA_ROKACH). ייתכן שזו אותה חנה. אם כן, ייתכן שמשה יצחק הוא בנה או נכדה, אבל אין לזה עדיין שום מסמך. ליבע לא רשומה במפקדים, כך שאולי נולדה מחוץ לארץ.\nרמז חדש: [במפקד 1905 בעיר העתיקה רשום יוסף (אליעזר) רוקח, בן משה, עם בניו יעקב, שלום, שמעלקא ומאיר. לבתו קראו ליבא אהובה](IGRA_ROKACH_1905). אם משה, אביו של יוסף אליעזר, הוא משה יצחק, אז יוסף אליעזר הוא אחיה של ליבע. זה לא מוכח: בפרטים המלאים של הרשומה, שזמינים רק לחברי IGRA, אמורים להיות גיל ומקום לידה.\nבדיקת הפנקס של ברנבלום (דצמבר 2026): [בפרק של הרובע המוסלמי רשום \"יוסף אליעזר רוקח\", נולד בשנה הרומית 1287 (1871/72), ובעמודת הכולל כתוב \"רומניה\". שם האב לא נרשם בשורה הזאת](FS_BERENBLUM_158). כלומר הוא צעיר מליבע (1867) בארבע שנים, והמשפחה שלו שייכת לכולל של יוצאי רומניה. זה מתאים לקשר של משפחת רוקח שלנו ליאשי: גרשון סופר הגיע מיאשי, וחנה רוקח, האלמנה מיאשי, חיה בארץ מ־1856. גם זה לא מוכיח שאביו של יוסף אליעזר הוא משה יצחק. [בחיפוש בכיתוב המצבות בהר הזיתים, \"משה יצחק רוקח\" מופיע רק במצבה של ליבע](MOO_LIBA). לא נמצא קבר של יוסף אליעזר רוקח ולא של משה יצחק עצמו. רמז לבדיקה: [בהר הזיתים קבור הרב יוסף בן אלעזר רוקח, שנפטר בטבת תרכ\"ח (סוף 1867) ונקבר בחלקת ווהלין](MOO_YOSEF_BEN_ELAZAR). ילד שנולד כעבור ארבע שנים וקיבל את השם \"יוסף אליעזר\" אולי נקרא על שמו. אם כך, ייתכן שמשה, אביו, הוא בנו של הרב יוסף. אין לזה שום מסמך, וזה רק כיוון לחיפוש."
+  },
+  "alter_mm": {
+   "name": "מנחם מנדל שטיינברג",
+   "alt": "Alter Menachem Mendel Steinberg",
+   "place": "ירושלים",
+   "status": "strong",
+   "text": "[ב־Geni: אביהם של חיים, דבורה, חיה, שיינדל ורחל, בעלה של ברכה; אין תאריכים ומקומות](GENI_ALTERMM). [בנו חיים נולד בירושלים ב־1900 ונפטר בה ב־1965](GENI_CHAIM_ST), [ועל המצבה של חיים בהר המנוחות שם האב הוא \"אלתר מנחם שטיינברג\" (לפי התמלול)](BG_CHAIM_ST). כלומר המשפחה גרה בירושלים לפחות מ־1900. את הקבר של אלתר מנחם מנדל עצמו לא מצאתי, לא בהר הזיתים ולא ב־BillionGraves. גם במפקדי מונטיפיורי לא מצאתי אותו, אבל ב־1875 הוא כנראה היה עדיין ילד או צעיר. כדי שהענף הזה יוסיף דור שביעי, הוריו צריכים להיות ילידי הארץ. [גם המצבה של בתו שיינדיל רכטשפר בהר הזיתים (1985) נותנת: \"בת הר\"ר אלתר מנחם מנדיל זצ\"ל\"](MOO_SHEINDEL). זה מאשר את השם המלא ואת אחת הבנות שב־Geni, אבל לא מוסיף מידע על הוריו.\n[ברשומות הנישואין: חיים שטיינברג \"בן אלתר וברכה\" (1932) ושיינדיל שטיינברג \"בת אלתר וברכה\" (1940); ב־1950 חיים רשום \"בן מנחם מנדל\"](IGRA_STEINBERG_MAR). [ובבוחרים של 1950: \"דבורה רוקח, בת מנחם\"](IGRA_DVORA_ROKACH). [במאגר הפטירות בירושלים 1939–1941 יש \"אלתר שטיינברג\", שנפטר ב־1940](IGRA_DEATH_ALTER). ייתכן מאוד שזה הוא. אם כן, פרטי הרשומה (גיל ומקום לידה, זמינים רק לחברי IGRA) יכולים לענות על השאלה אם הוא נולד בארץ.",
+   "full": "אלתר מנחם מנדל שטיינברג"
+  },
+  "bracha": {
+   "name": "ברכה",
+   "alt": "Bracha Steinberg",
+   "status": "strong",
+   "text": "[ב־Geni: אשתו של אלתר מנחם מנדל שטיינברג; אחותה רשומה בשם איטה לאה](GENI_BRACHA). שם הנעורים שלה לא ידוע. [ברשומות הנישואין של שניים מילדיה, חיים (1932) ושיינדיל (1940), הם רשומים \"בן/בת אלתר וברכה\"](IGRA_STEINBERG_MAR)."
+  },
+  "hena_handler": {
+   "name": "חנה (הנה) הנדלר",
+   "full": "חנה (הנה) וייס, לבית הנדלר",
+   "alt": "Hena (Chana) Weiss née Handler",
+   "years": "~1884–1944",
+   "place": "Homonna → Kisújlak",
+   "status": "strong",
+   "when": "נרצחה באושוויץ ב־1944, בגיל 60 בערך",
+   "text": "[דף עד שמילא בנה אלכסנדר וייס: הנה/חנה וייס לבית הנדלר, בת 60, נולדה ב־Homonna (היום Humenné) לאביה משה ולאמה לאה, אשתו של אברהם, עקרת בית, גרה ב־Kisujlak ונרצחה באושוויץ](YV_HENA). לפי המשפחה היא מהעיירה סומוטור {family}. דף העד מציין את Homonna כמקום הלידה. ייתכן ששתי הגרסאות נכונות: נולדה בהומונה וגרה בסומוטור לפני הנישואין.",
+   "father": "moshe_handler",
+   "mother": "lea_handler"
+  },
+  "moshe_handler": {
+   "name": "משה הנדלר",
+   "alt": "Moshe Handler",
+   "place": "Homonna?",
+   "status": "strong",
+   "text": "[לפי דף העד שמילא נכדו אלכסנדר וייס, משה הוא אביה של הנה (חנה) וייס לבית הנדלר](YV_HENA). בדף לא מופיעים תאריכים ומקומות שלו. שם המשפחה הנדלר מוסק משם הנעורים של בתו."
+  },
+  "lea_handler": {
+   "name": "לאה",
+   "alt": "Lea (Handler)",
+   "status": "strong",
+   "text": "[לפי דף העד שמילא נכדה אלכסנדר וייס, לאה היא אמה של הנה (חנה) וייס](YV_HENA). שם הנעורים שלה לא ידוע."
+  },
+  "ita_spiegel": {
+   "name": "איטה",
+   "alt": "Ita (Spiegel)",
+   "status": "strong",
+   "text": "[לפי דף העד שמילא נכדה מרדכי שפיגל, איטה היא אמו של ברוך שפיגל](YV_BARUCH). כך קראתי את כתב היד. נכדתה איטה (\"ייטו\"), בת השמונה, נקראה כנראה על שמה."
+  },
+  "eliezer_spiegel": {
+   "name": "אליעזר שפיגל",
+   "alt": "Eliezer Spiegel",
+   "status": "strong",
+   "text": "[לפי דף העד שמילא נכדו מרדכי שפיגל ב־1955, אליעזר הוא אביו של ברוך שפיגל](YV_BARUCH). קודם קראתי את השם בטעות \"אלימלך\". בהגדלה של כתב היד כתוב \"אליעזר\". נכדו הבכור, אליעזר בן ה־18, נקרא כנראה על שמו."
+  },
+  "israel_mordechai_spiegel": {
+   "name": "ישראל מרדכי שפיגל",
+   "alt": "Israel Mordechai Spiegel",
+   "place": "Velike Lučky (ליד מונקאץ')",
+   "status": "strong",
+   "father": null,
+   "mother": null,
+   "text": "[בעלה של רחל שפיגל, לבית וייס](YV_RACHEL_SP), [ואביו של זכריה שפיגל](YV_ZECHARJA), לפי דפי העד שמילא נכדו מרדכי שפיגל ב־1993. [לפי רשימה מספר תורני, דבורה, אשת ברוך שפיגל, היא \"בת ישראל\"](YV_DVORA). נכדו מרדכי נקרא כנראה על שמו. בדפי העד אין עליו תאריכים, וייתכן שהוא נפטר לפני המלחמה."
+  },
+  "rachel_weisz": {
+   "name": "רחל וייס",
+   "full": "רחל שפיגל, לבית וייס",
+   "alt": "Rachel Spiegel (Weisz)",
+   "years": "–1944",
+   "place": "Velike Lučky → סומוטור",
+   "status": "strong",
+   "father": "yehuda_weisz",
+   "mother": null,
+   "text": "[דף עד שמילא נכדה מרדכי שפיגל בתל אביב ב־1993: רחל שפיגל, לבית וייס, בת יהודה, אשת ישראל מרדכי שפיגל, עקרת בית. גרה ב־Velike Lučky (צ'כוסלובקיה), ובזמן המלחמה בסומוטור. נרצחה באושוויץ ב־1944](YV_RACHEL_SP). בזמן המלחמה גרה כנראה אצל בנה זכריה בסומוטור."
+  },
+  "yehuda_weisz": {
+   "name": "יהודה וייס",
+   "alt": "Yehuda Weisz",
+   "status": "strong",
+   "text": "[אביה של רחל שפיגל לבית וייס, לפי דף העד שמילא נינו מרדכי שפיגל](YV_RACHEL_SP). זו משפחת וייס אחרת, שאין לה קשר ידוע למשפחת וייס של סבא השל."
+  },
+  "alexander_wegrow": {
+   "name": "אלכסנדר",
+   "alt": "Alexander (of Węgrów)",
+   "place": "Węgrów, פולין",
+   "status": "strong",
+   "text": "[המצבה של בנו: \"ר' ישראל זלמן ב\"ר אלכסנדר חייט מווינגראווע\"](MOO_ISRAELZALMAN). לא ידוע אם הגיע לארץ. \"חייט\" יכול להיות מקצוע או שם משפחה."
+  }
+ },
+ "questions": [
+  {
+   "q": "האם יואב דור שביעי בארץ?",
+   "detail": "השרשרת המוכחת נותנת דור שישי: גרשון סופר עלה מיאשי ב־1866 ⟵ מרדכי ראובן ⟵ גרשון רוקח ⟵ בת שבע ⟵ גרשון ⟵ יואב. כדי להגיע לשבעה צריך אב קדמון בדור השישי שכבר נולד בארץ. המועמדים: (1) משה יצחק רוקח, אביה של ליבע (נולדה ב־1867). חנה רוקח, אלמנה מיאשי, חיה בארץ מ־1856. אם משה יצחק הוא בנה ונולד בארץ, יואב הוא דור שביעי. אבל ליבע לא רשומה במפקדי 1866 ו־1875, ואולי נולדה מחוץ לארץ. (2) ההורים של אלתר מנחם מנדל שטיינברג, שלפי Geni היה בירושלים לפחות מ־1900. צעדים: מקום הלידה של ליבע, ופנקסי כולל ווהלין. עדכון (IGRA, דצמבר 2026): [במפקד הנפוס של 1909 ליבע רשומה \"בת משה\", ובאותו בית גרה גם בת שבע, אמו של מרדכי](IGRA_NUFUS1909_ROKACH). [במפקד 1905 יש יוסף אליעזר רוקח בן משה, אולי אחיה של ליבע](IGRA_ROKACH_1905). [אלתר שטיינברג נפטר בירושלים ב־1940](IGRA_DEATH_ALTER). בשלוש הרשומות האלה, הפרטים המלאים (גיל, מקום לידה) עשויים להכריע. הם זמינים רק לחברי IGRA משלמים. [בצילום של פנקס המוכתר ורשבסקי, שהוא המקור של רשומת IGRA, לא נרשם מקום לידה למשפחת רוקח](FS_WARSHAVSKY_143). כך שמקום הלידה של ליבע עדיין לא ידוע."
+  },
+  {
+   "q": "מתי ואיפה נולדה סבתא טובה שרה?",
+   "detail": "במפקד 1930 היא לא גרה עם ההורים ב־Bieľ. החשבון במפקד מצביע על ילד חי אחד שגר מחוץ לבית, אז אולי היא נולדה בין 1920 ל־1925 וגרה אצל סבא וסבתא (ב־Veľké Lučky?). תאריך הלידה בתעודת הזהות שלה, או בתיק העלייה שלה, יכריע אם היא Sári, ילידת 16.10.1927."
+  },
+  {
+   "q": "מה קרה לחנה דבורה, התינוקת של טובה שרה ויהושע השל?",
+   "detail": "קודם צריך לברר באיזו שנה ובאיזה מקום היא נולדה (מחנה עולים? בית חולים?). [בדצמבר 2026 חיפשתי באתר ארכיון המדינה, דרך הכרום של יואב, את תיקי ועדת כהן־קדמי לפי \"שם הנעדר\". אין תיק על ילדה בשם וייס להורים יהושע וטובה, ואין תיק משם צפריה. החיפוש עובד: \"שם הנעדר וייס\" מצא תיק על ילד אחר, צבי יהודה בן דב ומלכה וייס](ISA_KEDMI). פירוש הדבר שלא הוגשה תלונה לוועדה הזו בשמה. לא נבדקו ועדת בהלול־מינקובסקי וועדת שלגי. הצעד הבא: רישום הקבורה שלה (חברה קדישא) ותעודת הפטירה."
+  },
+  {
+   "q": "האם המשפחה קרובה לרבי אברהם יהושע השל מאפטא (\"האוהב ישראל\")?",
+   "detail": "זו מסורת משפחתית מצד אמא. לבדוק כשנדע את העיירה ואת שמות ההורים והסבים של יהושע השל וייס. השם \"אברהם יהושע השל\" ניתן לילדים רבים על שם הרבי מאפטא, ולכן השם לבדו אינו מוכיח קרבה."
+  },
+  {
+   "q": "סומוטור או הומונה?",
+   "detail": "לפי המשפחה חנה הייתה מסומוטור, ולפי דף העד היא נולדה ב־Homonna. אפשר לבדוק ברישומי לידות ונישואין של זמפלין (FamilySearch, Slovakia Church and Synagogue Books)."
+  },
+  {
+   "q": "משפחת וייס מסומוטור?",
+   "detail": "לפי המשפחה, חנה וייס הייתה \"מסומוטור\". מדפי העד עולה שזכריה שפיגל, דוד של סבתא טובה, גר בסומוטור עם אמו רחל, לבית וייס. אולי שתי המסורות התערבבו. במפקד 1930 בסומוטור (כל 110 הגיליונות) גר זכריה (Zigmund) שפיגל, בנה של רחל לבית וייס. בסריקה של עמודת השמות (בתמונות מוקטנות, כלומר חלקית) ראיתי רק משפחת וייס אחת, Ferdinand Weisz יליד הונגריה, שאינה שלנו. זה מחזק את ההשערה ש\"מסומוטור\" שייך לצד שפיגל."
+  },
+  {
+   "q": "איפה קבור גרשון סופר מיאשי, ומתי נפטר?",
+   "detail": "Geni נותן את 1900 וחלקת חב\"ד, אבל זה גרשון מביחוב. המייסד של \"דרך החיים\", שקבור בחלקת הפרושים, הוא גרשון שלישי, מקלווריה. כדאי לבקש ממרכז המידע של הר הזיתים חיפוש של \"גרשון בן ...\" בחלקות החסידים וכולל ווהלין, בין 1875 ל־1912, ולחפש מודעת אבל בעיתונים חבצלת והצבי."
+  }
+ ],
+ "searched": [
+  {
+   "what": "Geni (search pages): אלכסנדר וייס, טובה וייס, ברוך וייס",
+   "result": "לא נמצא פרופיל שמתאים למשפחת וייס מצפריה."
+  },
+  {
+   "what": "National Library of Israel, Historical Jewish Press",
+   "result": "נבדק בכרום של יואב (דצמבר 2026). \"גרשון סופר\": 17 תוצאות, אף אחת לא על גרשון מיאשי (גרשון סופר מצפת ב־1890 הוא אדם אחר). \"ראובן רוקח\": ברית בנו אהרן נחום (1895) ורשימת נדבות (1906). מודעת פטירה של גרשון לא נמצאה."
+  },
+  {
+   "what": "Geni profile pages",
+   "result": "לא נבדק: האתר חסם עם בדיקת רובוטים; נעשה שימוש רק בדפי החיפוש."
+  },
+  {
+   "what": "לעד – אתר הביטוח הלאומי לחללי פעולות איבה, שם משפחה \"רוקח\"",
+   "result": "נמצא: גרשון רוקח, בן מרדכי ראובן (1901–1948)."
+  },
+  {
+   "what": "מאגר איתור הקברים של הר הזיתים (cityofdavid.org.il)",
+   "result": "לא נבדק: באנר עוגיות שמציע רק \"קבל הכל\" חוסם את הטופס. הבאנר לא אושר בשמך."
+  },
+  {
+   "what": "Geni, דפי פרופיל מלאים (חשבון של יואב)",
+   "result": "נקראו פרופילים של 4 דורות בכל הענפים. אין בהם תאריכים לסבא יהושע העשל ולסבתא שרה טובה."
+  },
+  {
+   "what": "יד ושם: Weiss + Velky Dobrany",
+   "result": "0 תוצאות. עם Dobrony וחיפוש לפי צליל: 73 תוצאות לוייס מנאג'דוברון, קישדוברון ועוד. אי אפשר לקשר אף אחת מהן בלי שמות הורי יהושע העשל."
+  },
+  {
+   "what": "יד ושם: Spiegel + Velky Dobrany",
+   "result": "16 רשומות, ביניהן ברוך, דבורה וילדיהם; רובן דפי עד של מרדכי שפיגל."
+  },
+  {
+   "what": "מאגר קברי הר הזיתים (עיר דוד): גרשון סופר; גרשון רוקח; גרשון בן מרדכי",
+   "result": "גרשון סופר לא נמצא. במאגר כ־40,000 קברים ממופים, לא כל ההר."
+  },
+  {
+   "what": "מאגר קברי הר הזיתים: רפאל מילר; חיה מילר",
+   "result": "רפאל: אין תוצאות. חיה: נמצאה \"חיה רחל ליכטמן־מילר\", קבורה בב' בסיון בשנה לא ידועה. לפי Geni חיה רחל שלנו נפטרה בניסן 1947, כך שלא קושר."
+  },
+  {
+   "what": "BillionGraves: נפתלי מילר, בנימין מילר, בת שבע מילר, יהושע וייס, טובה וייס",
+   "result": "נמצאו המצבות של נפתלי הרץ, בנימין יצחק ובת שבע (הר המנוחות) ושל יהושע השל וטובה שרה (עמק לוד). התמונות בחינם ברזולוציה נמוכה, והקריאה המלאה בתשלום."
+  },
+  {
+   "what": "מפקדי מונטיפיורי: Liba (ירושלים, כל השנים, 53 רשומות); Moshe Yitzhak; שם משפחה Rok*",
+   "result": "אין רשומה של ליבה כבת של משה יצחק. משה יצחק גולדשמיד מירושלים (1866, 1875) נבדק ונפסל, כי אין לו ילדים. נמצאו משפחות רוקח בירושלים מ־1849 (ברדיצ'ב, אומן), אבל לא משה יצחק."
+  },
+  {
+   "what": "הר הזיתים (עיר דוד) ו־BillionGraves: משה יצחק רוקח",
+   "result": "לא נמצא קבר. ב־Geni יש משה יצחק רוקח אחד בלבד, והוא בן של מרדכי ראובן מהדור הצעיר, שנקרא על שמו."
+  },
+  {
+   "what": "ענף שטיינברג: הר הזיתים (שטיינברג, שטיינבערג, שטינברג), BillionGraves (מנדל, חיים ודבורה), מפקדי מונטיפיורי (Steinberg)",
+   "result": "נמצאה המצבה של חיים שטיינברג (1965), עם שם האב אלתר מנחם. לא נמצאו הקברים של אלתר מנחם מנדל, של ברכה ושל דבורה. במפקדים יש רק משפחות שטיינברג שאינן קשורות (מאיר מנירסקו, 1866; אביגדור בחברון, 1875)."
+  },
+  {
+   "what": "יד ושם: דפי עד ורשומות שמסר \"יהושע / העשיל / השל וייס\" (חיפוש מתקדם לפי שם המוסר ושם אב הקורבן אברהם)",
+   "result": "נמצאו 9 רשומות בחיפוש \"קורבן וייס, אב אברהם, מוסר יהושע וייס\", ועוד מאות רשומות של מוסר בשם העשיל וייס. אף אחת לא קשורה בוודאות לסבא יהושע השל בן אברהם מצפריה. הקרובות ביותר: (1) צירל ואסתר וייס מדונאסרדהלי, בנות אברהם יעקב, שמסר \"יהושע וייס\" שהיה אחיהן; (2) משפחת משה שמואל וייס והענטשע גינצלר מהומונה, ומשפחת הרב בן ציון וייס מרוסוויגובה, שמסר \"העשיל יהושע ווייס\". אלה רשימות זיכרון מספרי קודש (הגדת ספינקא, ירושלים תשכ\"ד), ולא דפי עד אישיים; (3) משפחת אברהם יהושע השל וסימה רחל וייס מהולבני, ששמו של האב דומה."
+  },
+  {
+   "what": "יד ושם: רשומות שמסר ברוך / אברהם ברוך וייס (הדוד), וגם רשומות על משפחת שפיגל שמסר מישהו בשם וייס",
+   "result": "14 רשומות של מוסר בשם ברוך וייס על נספים בשם וייס. כולן נמסרו בידי ניצולים (אח, בן או אב של הנספה) מקלניג, וולחובצה, פלאוויה ועוד, ולא בידי הדוד שנולד בארץ. לא נמצאה אף רשומה על משפחת שפיגל מדוברוני."
+  },
+  {
+   "what": "האחים של נפתלי הרץ: Geni (רפאל חיים וכל אחד מהילדים), הר הזיתים (מילר, מילער, מיללער, מיללר)",
+   "result": "ב־Geni יש 7 אחים ואחיות, שנולדו בין 1894 ל־1910. בהר הזיתים אין קבר של אף אחד מילדי רפאל חיים. סביר, כי כולם נפטרו אחרי 1948, כשההר היה סגור."
+  },
+  {
+   "what": "ההורים והאחים של רפאל חיים: Geni, ומפקד מונטיפיורי 1875 בירושלים (נחום, נעמי, רפאל, וכל מי שנולד בקובנה)",
+   "result": "ב־Geni ההורים הם נחום ונעמי מילר, והאחים פיליפ (קובנה 1874), קלרה (ירושלים 1882) ואדית (קובנה). במפקד 1875 לא נמצא נחום מקובנה ולא אף מילר. כלומר המשפחה כנראה הגיעה לירושלים בין 1875 ל־1882. לכן בקו הזה יואב הוא דור שישי, ולא שביעי."
+  },
+  {
+   "what": "יד ושם: וייס, אב אברהם, אם חנה; ודפי העד שמסר אלכסנדר וייס",
+   "result": "נמצאו שלושה דפי עד שמילא אלכסנדר וייס, על אמו הנה (חנה) לבית הנדלר ועל אחיו ואחותו טובה ואביגדור, כולם מ־Kisujlak. הוא עצמו רשום שם כמי ששרד."
+  },
+  {
+   "what": "מאגר הר הזיתים: אחיות מרדכי ראובן (מרים, צביה, צביה פרנקל־תאומים) ובת שבע סופר",
+   "result": "לא נמצאו."
+  },
+  {
+   "what": "מאגר הר הזיתים: \"דרך החיים\"",
+   "result": "נמצאה המצבה של המייסד: הרב גרשון נפתלי הערץ בן ר' יעקב מקאלוואריע, חלקת הפרושים. זה גרשון שלישי, לא גרשון שלנו."
+  },
+  {
+   "what": "מאגר הר הזיתים: ישראל זלמן",
+   "result": "נמצא: ר' ישראל זלמן ב\"ר אלכסנדר חייט מווינגראווע, נפטר ו' ניסן תרנ\"ז (8.4.1897), כמו ב־Geni."
+  },
+  {
+   "what": "מאגר הר הזיתים: שטיינברג, אלתר מנחם מנדל",
+   "result": "נמצאה רק בתו שיינדיל רכטשפר (1985). אלתר מנחם מנדל עצמו לא נמצא."
+  },
+  {
+   "what": "מאגר הר הזיתים: חיה רחל מילר (1947), רפאל חיים מילר, נחום מילר",
+   "result": "לא נמצאו."
+  },
+  {
+   "what": "מפקדי מונטיפיורי: כל הגרשונים בירושלים; ילידי יאשי ב־1866; רוקח",
+   "result": "שלושה סופרים בשם גרשון ב־1875. גרשון מיאשי לא רשום ב־1866. חנה רוקח מיאשי ב־1866 וב־1875."
+  },
+  {
+   "what": "ארכיון המדינה, תיקי ילדי תימן, המזרח והבלקן",
+   "result": "לא נבדק: הכתובת הישנה (archives.gov.il/yco) לא קיימת, והקטלוג החזיר שגיאה 403."
+  },
+  {
+   "what": "FamilySearch (חשבון של יואב): Slovakia, Church and Synagogue Books 1592–1935; פנקס הקהילה היהודית בהומונה (Humenné) 1838–1895, ממופתח",
+   "result": "בהומונה רשומות כמה משפחות הנדלר (ישראל ומלי ליכטיג; גרשון ורוחל; איסור; מנדל ופרל; אברהם ושיינדל). בחיפושים שעשיתי לא נמצאה לידה של הנה/חנה בת משה ולאה בסביבות 1884. זו תוצאה חלקית בלבד: האתר חסם אותי זמנית באמצע (429), ומסנן הסרט לא תמיד הופעל, כך שאין להסיק מזה שהלידה לא רשומה. אברהם וייס מקישאוילוק ומשפחות שפיגל מבל ומלוצ'קי לא נמצאו: הרישומים האזרחיים של מזרח סלובקיה אחרי 1895 לא ממופתחים באתר."
+  },
+  {
+   "what": "מפקד 1930 בצ'כוסלובקיה (Slovakiana): Bieľ. בדקתי את עמודת השמות בתמונות מוקטנות",
+   "result": "נמצא משק הבית של ברוך (Bernát) ודבורה (Teréz) שפיגל עם חמישה ילדים, בגיליון 271/397, בית 159. את המשפחה הזאת קראתי ברזולוציה מלאה. על כל השאר, למשל אם טובה גרה בבית אחר בכפר, זו תוצאה חלקית בלבד."
+  },
+  {
+   "what": "מפקד 1930 בצ'כוסלובקיה (Slovakiana): Somotor, 110 גיליונות. בדקתי רק את עמודת השמות, בתמונות מוקטנות",
+   "result": "נמצא זכריה (Zigmund) שפיגל, בגיליון 269/240, בית 76. [נמצאה גם משפחת וייס אחת, Ferdinand Weisz יליד הונגריה בבית 86, שאינה שלנו](SLK1930_SOMOTOR_ALL). לא ראיתי משפחת הנדלר. זו תוצאה חלקית: בתמונות מוקטנות אפשר לפספס שם, ולכן אי אפשר לקבוע ש\"אין\"."
+  },
+  {
+   "what": "ארכיון המדינה: תיקי ועדת כהן־קדמי (\"שם הנעדר\" וייס, חנה דבורה, צפריה)",
+   "result": "לא נמצא תיק על חנה דבורה. החיפוש עבד, ומצא ילד אחר בשם וייס."
+  },
+  {
+   "what": "Arolsen Archives (Spiegel Sara)",
+   "result": "לא נבדק: בדפדפן של יואב החיפוש לא החזיר תוצאות. ניסיתי שלוש פעמים ועצרתי."
+  },
+  {
+   "what": "IGRA, All Israel Database (חשבון חינמי של יואב): רוקח (928 רשומות), שטיינברג, מילר, זוסמן, סופר; וייס, ויס ושפיגל עם טובה, יהושע, אלכסנדר ומרדכי",
+   "result": "באינדקס החינמי נמצאו: משפחת מרדכי רוקח במפקד הנפוס של 1909, נישואי נפתלי הרץ (1921), חיה רחל במפקד 1947, רשומות של שטיינברג ושל זוסמן. הפרטים המלאים (גיל, מקום לידה) זמינים רק לחברים משלמים. לא נמצאה רשומה של משפחת וייס בצפריה. \"טובה (יהודית) ויס\" ב־1953 היא מתפרח, לא מצפריה."
+  },
+  {
+   "what": "FamilySearch (חשבון של יואב): Palestine, Ottoman Census and Population Registers 1876–1917 (אוסף 4496121)",
+   "result": "תוצאה חלקית. האינדקס כתוב באותיות ערביות: חיפוש באנגלית (Rokach, Sofer, Cohen) החזיר 0, ויהודים מופיעים בשמות כמו \"مردخاى\". המסננים לפי שם האב לא עבדו כמצופה, והאתר חסם זמנית (429) אחרי כ־15 חיפושים. עצרתי. לא נמצאה רשומה, ואין להסיק מזה שאין רשומה."
+  },
+  {
+   "what": "FamilySearch, צילומי פנקסי המוכתר ורשבסקי (DGS 8189383): פנקס 1, מאה שערים; פנקס 2 (גברים אשכנזים נתינים עות'מאנים, מסודר לפי שכונה; מאה שערים מעמוד 118)",
+   "result": "פנקס 1: נמצא משק הבית של מרדכי רוקח (בית 143, תמונה 249), עם שנות לידה ובלי מקום לידה. פנקס 2, שבו כן רשום מקום לידה: עברתי רק על חלק מעמודי מאה שערים (תמונות 386–393) ולא מצאתי את מרדכי. לא סיימתי."
+  },
+  {
+   "what": "FamilySearch, הפנקס של המוכתר אלתר ברנבלום (DGS 8189383, תמונות 88–94): פרקים לפי שכונה, עם עמודת כולל ושנת לידה רומית",
+   "result": "נמצא יוסף אליעזר רוקח (תמונה 93, שורה 158, 1871/72, כולל רומניה), בלי שם אב. עברתי רק על תמונות 88–94. לא חיפשתי את בנו יעקב (IGRA 504) ואת אהרן בן מרדכי (596) בפרק שמסודר לפי שנות לידה."
+  },
+  {
+   "what": "הר הזיתים (עיר דוד), חיפוש בכיתוב המצבות: \"משה יצחק רוקח\"; \"משה יצחק\" עם שם משפחה רוקח; \"יוסף אליעזר רוקח\"; ובשמות: יוסף רוקח, אליעזר רוקח",
+   "result": "\"משה יצחק רוקח\" מופיע רק במצבה של ליבע. לא נמצא קבר של יוסף אליעזר ולא של משה יצחק. יוסף רוקח היחיד הוא הרב יוסף בן אלעזר, שנפטר ב־1867. החיפוש הוא באינדקס של האתר בלבד. קבר שלא תומלל או שנכתב בכתיב אחר לא יימצא."
+  },
+  {
+   "what": "מפקדי מונטיפיורי, כל השנים: מקום לידה Vabalninkas, וואבאלניק, וואבלניק; ושם פרטי שמתחיל ב\"נחום\" בירושלים, 1866 ו־1875 (21 תוצאות, עברתי על כולן)",
+   "result": "רק שני יוצאי וואבאלניק, שניהם בירושלים ב־1875: אברהם לייב הכהן ושמעון כהן. אין נחום מליטא עם אישה בשם נעמי. נחום צבי מקידאן (1866) הוא אדם אחר: אשתו הענא ואין לו ילדים."
+  },
+  {
+   "what": "הר הזיתים (עיר דוד): נחום מילר, נחום מילער; כיתוב המצבה \"וואבאלניק\" (ובכתיבים אחרים)",
+   "result": "לא נמצא קבר של נחום מילר. בכיתוב \"וואבאלניק\": 11 קברים של יוצאי העיירה (1877–1914), ואין ביניהם מילר, נחום או נעמי. בכתיבים \"וואבלניק\" ו\"בלניק\" לא נמצא דבר. החיפוש הוא באינדקס של האתר בלבד."
+  }
+ ],
+ "versions": [
+  {
+   "v": 1,
+   "date": "1 Dec 2026",
+   "notes": "גרסה ראשונה: מה שהמשפחה יודעת. עוד אין רשומות."
+  },
+  {
+   "v": 2,
+   "date": "1 Dec 2026",
+   "notes": "נוספו בנימין יצחק מילר ובת שבע רוקח, וענף רוקח (גרשון, דבורה, מרדכי ראובן, גרשון סופר) מעץ קיים ב־Geni, כולם כרמזים. נוספה סבתא טובה."
+  },
+  {
+   "v": 3,
+   "date": "1 Dec 2026",
+   "notes": "נמצא דף ההנצחה הממשלתי של גרשון רוקח. גרשון רוקח, דבורה ומרדכי ראובן עלו ל\"חזק\", ובת שבע ל\"חזק\"."
+  },
+  {
+   "v": 4,
+   "date": "1 Dec 2026",
+   "notes": "נוספו מהעץ הקיים ב־Geni: הורי בנימין יצחק (נפתלי הרץ מילר ונחמה זוסמן) וסביו, הורי סבתא טובה (ברוך ודבורה שפיגל), ושמות הנעורים שטיינברג ושפיגל. כולם רמזים."
+  },
+  {
+   "v": 5,
+   "date": "1 Dec 2026",
+   "notes": "יד ושם: דפי עד לברוך ודבורה שפיגל ולילדיהם מ־Velky Dobrany (כנראה נאג'דוברון), שנרצחו באושוויץ ב־1944. שניהם עלו ל\"חזק\". הקשר לסבתא שרה טובה מסומן כלא מוכח."
+  },
+  {
+   "v": 6,
+   "date": "1 Dec 2026",
+   "notes": "הר הזיתים: כרטיס הקבר של מרדכי ראובן רוקח (שם האב: גרשון) ומצבת בנימין יצחק זוסמן (בן משה, 1916). זוסמן עלה ל\"חזק\"."
+  },
+  {
+   "v": 7,
+   "date": "1 Dec 2026",
+   "notes": "מצבות מ־BillionGraves: בנימין יצחק, בת שבע ונפתלי הרץ מילר (הר המנוחות), יהושע השל וטובה שרה וייס (עמק לוד). ברוך ודבורה שפיגל עלו ל\"מאומת\" בזכות מצבת בתם. רוב ענף מילר עלה ל\"חזק\". נוסף אברהם וייס, אביו של יהושע השל."
+  },
+  {
+   "v": 8,
+   "date": "1 Dec 2026",
+   "notes": "מפקדי מונטיפיורי 1875: גרשון הסופר מביחוב (עלה ב־1865) וישראל זלמן מווגרוב (עלה ב־1871). נמצאה סתירה בגילים בענף חיה רחל. לפי הראיות עד עכשיו יואב הוא דור שישי בארץ."
+  },
+  {
+   "v": 9,
+   "date": "2 Dec 2026",
+   "notes": "מצבת ליבע רוקח: היא בתו של משה יצחק רוקח, שנוסף לעץ כרמז. נמצאו משפחות רוקח בירושלים מ־1849. דור שביעי אפשרי דרך ענף זה, אבל עוד לא מוכח."
+  },
+  {
+   "v": 10,
+   "date": "2 Dec 2026",
+   "notes": "נבנה ענף שטיינברג: אלתר מנחם מנדל וברכה, הורי דבורה. המצבה של חיים שטיינברג (1965) מאשרת את שם האב. המשפחה בירושלים לפחות מ־1900."
+  },
+  {
+   "v": 11,
+   "date": "2 Dec 2026",
+   "notes": "נקראו בעצמנו המצבות של בת שבע, בנימין יצחק, נפתלי הרץ, יהושע השל וטובה שרה, בתמונות ברזולוציה גבוהה דרך MyHeritage. בת שבע, בנימין יצחק, נפתלי הרץ ואברהם וייס עלו ל\"מאומת\". נפתרה הסתירה בתאריך הפטירה של נפתלי הרץ."
+  },
+  {
+   "v": 12,
+   "date": "2 Dec 2026",
+   "notes": "חיפוש ביד ושם לפי שם המוסר (יהושע / העשיל וייס): נמצאו מועמדים, ואף אחד מהם לא קושר בוודאות. נוספה שאלה פתוחה על קרבה לרבי מאפטא."
+  },
+  {
+   "v": 13,
+   "date": "6 Dec 2026",
+   "notes": "נוספו האחים של נפתלי הרץ מ־Geni, ונוספה שאלה על האם של נפתלי."
+  },
+  {
+   "v": 14,
+   "date": "6 Dec 2026",
+   "notes": "נוספו ההורים והאחים של רפאל חיים מ־Geni, וזמן משוער להגעת משפחת מילר מקובנה (1875–1882)."
+  },
+  {
+   "v": 15,
+   "date": "6 Dec 2026",
+   "notes": "פריצת דרך בענף וייס: Kisújlak, ושמות האם חנה הנדלר ושני האחים, מתוך דפי העד שמילא סבא. נוספו ההורים של חנה, משה ולאה הנדלר."
+  },
+  {
+   "v": 16,
+   "date": "22 Dec 2026",
+   "notes": "בסריקות של דפי העד ביד ושם כתובה הכתובת \"צפריה\", וזה מאשר שהמוסר הוא סבא יהושע השל."
+  },
+  {
+   "v": 17,
+   "date": "22 Dec 2026",
+   "notes": "ענף שפיגל: אביו של ברוך הוא אליעזר (תיקון של קריאה שגויה), ונוספו הוריה של דבורה, ישראל מרדכי שפיגל ורחל לבית וייס, וגם אביה של רחל, יהודה."
+  },
+  {
+   "v": 18,
+   "date": "22 Dec 2026",
+   "notes": "בדיקה חוזרת: גרשון סופר עלה מיאשי (1866), לא מביחוב (תיקון לפי מפקד 1875); הוסרה טענה שגויה על מצבת נפתלי; תוקן הקשר הלא ודאי אצל חיה רחל; תיקונים קטנים."
+  },
+  {
+   "v": 19,
+   "date": "22 Dec 2026",
+   "notes": "מייסד \"דרך החיים\" הוא גרשון שלישי, מקלווריה, ולא גרשון מיאשי (לפי מצבתו). נמצאה המצבה של ישראל זלמן, עם שם אביו אלכסנדר. נמצאה המצבה של שיינדיל בת אלתר מנחם מנדל. רמזים על חנה רוקח מיאשי. ממצאים מהעיתונים: ברית אהרן נחום (1895) ומרדכי ראובן ברשימת נדבות עם משפחות תאומים וטננבאום (1906)."
+  },
+  {
+   "v": 20,
+   "date": "23 Dec 2026",
+   "notes": "מפקד 1930 בצ'כוסלובקיה: משפחת שפיגל ב־Bieľ, עם תאריכי לידה מדויקים לברוך (26.8.1888), לדבורה (28.2.1898) ולחמשת הילדים. טובה לא גרה בבית, וזו שאלה פתוחה. זכריה שפיגל בסומוטור. ארכיון המדינה: אין תיק ועדת כהן־קדמי על חנה דבורה."
+  },
+  {
+   "v": 21,
+   "date": "23 Dec 2026",
+   "notes": "IGRA: משפחת מרדכי רוקח במפקד הנפוס 1909 (כולל ליבע בת משה ובת שבע בת הירש); נישואי נפתלי הרץ (1921) מאשרים שאמו היא חיה רחל; חיה רחל בת ישראל זלמן (מפקד 1947); אישורים לשמות ההורים של דבורה, חיים ושיינדל שטיינברג ושל נחמה; אלתר שטיינברג נפטר בירושלים ב־1940 (כנראה)."
+  },
+  {
+   "v": 22,
+   "date": "23 Dec 2026",
+   "notes": "קראתי את הרשומה המקורית בפנקס המוכתר ורשבסקי (FamilySearch): משפחת מרדכי רוקח במאה שערים, עם שנות לידה לפי הלוח העות'מאני. ליבע 1867, בת שבע 1839/40, מרדכי 1865/66 (שונה מ־1869)."
+  },
+  {
+   "v": 23,
+   "date": "24 Dec 2026",
+   "notes": "אלבום המשפחה \"משפחת מילר לדורותיה\": נפתלי הרץ נולד בב' בטבת תרנ\"ו (1895, לא 1885); רפאל חיים היה מלמד ב'עץ חיים', גויס לצבא הטורקי ונעלם; חיה רחל נולדה בעיר העתיקה; סיפור השידוך של דובה נחמה; פרטים על אחי נפתלי."
+  },
+  {
+   "v": 24,
+   "date": "24 Dec 2026",
+   "notes": "נוסף לכל מקור סוג (מסמך מקורי, מצבה, דף עד, אינדקס, עץ מקוון). הממצאים השליליים בסומוטור וב־Bieľ סומנו כחלקיים. נוספו רשימת \"שללנו\" ורשימת השערות, לכל אחת בדיקה מכריעה."
+  },
+  {
+   "v": 25,
+   "date": "24 Dec 2026",
+   "notes": "פנקס המוכתר ברנבלום: יוסף אליעזר רוקח נולד ב־1871/72 ורשום בכולל רומניה, כך שההשערה שהוא אחיה של ליבע עלתה ל\"סבירה\". בהר הזיתים לא נמצא קבר שלו או של משה יצחק. נוסף רמז: הרב יוסף בן אלעזר רוקח (נפטר 1867)."
+  },
+  {
+   "v": 26,
+   "date": "26 Dec 2026",
+   "notes": "לפי המשפחה, נחום מילר הגיע מ\"ובויניק\" שבמחוז וילנה, כנראה וואבאלניק (Vabalninkas) בליטא. במפקדי מונטיפיורי ובהר הזיתים לא נמצא נחום משם. ספירת הדורות לא השתנתה."
+  }
+ ],
+ "footer": "Built with the family-tree-research skill.",
+ "basis_labels": {
+  "original": "מסמך מקורי",
+  "grave": "מצבה",
+  "testimony": "דף עד",
+  "index": "אינדקס / תמליל",
+  "tree": "עץ מקוון",
+  "catalog": "חיפוש בקטלוג",
+  "family": "זיכרון משפחתי"
+ },
+ "ruled_out": [
+  {
+   "who": "גרשון סופר מבחוב (Bykhaw), חסיד חב\"ד",
+   "why": "[במפקד 1875 יש שלושה סופרים בשם גרשון בירושלים. שלנו הוא זה מיאשי, מכולל ווהלין, מספר 4701](MC1875_GERSHONS). זה שמבחוב הוא מספר 3193."
+  },
+  {
+   "who": "גרשון נפתלי הרץ מקלווריה (כנראה גרשון פרנקל), מייסד \"דרך החיים\"",
+   "why": "[המצבה בהר הזיתים מראה שמייסד דרך החיים היה גרשון אחר](MOO_GNHERTZ), [מספר 8406 במפקד 1875](MC1875_FRENKEL)."
+  },
+  {
+   "who": "\"גרשון סופר מצפת\" בעיתונות של 1890",
+   "why": "אדם אחר, מצפת. שלנו גר בירושלים."
+  },
+  {
+   "who": "\"דבורה שטיינברג, בת אלתר, אשת ישראל\" (נפוס 1909)",
+   "why": "[ב־1909 היא כבר הייתה נשואה, ולכן אינה דבורה שלנו. דבורה שלנו נישאה לגרשון רוקח, שנולד ב־1901](IGRA_DVORA_ROKACH)."
+  },
+  {
+   "who": "\"טובה (יהודית) ויס\", שינוי שם ב־1953",
+   "why": "היא מתפרח, לא מצפריה."
+  },
+  {
+   "who": "צבי יהודה וייס, בן דב ומלכה (תיק בוועדת כהן־קדמי)",
+   "why": "[ילד אחר: ההורים שלו אינם יהושע וטובה](ISA_KEDMI)."
+  },
+  {
+   "who": "Ferdinand Weisz בסומוטור (מפקד 1930)",
+   "why": "[יליד הונגריה, שהגיע לסומוטור ב־1920; אשתו Eta ובתו Judita](SLK1930_SOMOTOR_ALL). לא מתאים לאברהם וייס ולחנה."
+  },
+  {
+   "who": "\"Hena\" בת משה ולאה, בפנקס היהודי של הומונה (FamilySearch)",
+   "why": "לא נמצאה. החיפוש היה חלקי, כי האתר חסם זמנית (429). לכן זה לא \"שללנו\", אלא \"עוד לא נמצא\"."
+  }
+ ],
+ "hypotheses": [
+  {
+   "claim": "טובה שפיגל היא Sári, שנולדה ב־16.10.1927",
+   "status": "חלשה",
+   "for": "שמה השני הוא שרה, ובמצבתה אין אחות בשם שרה.",
+   "against": "מרדכי מילא דף עד על אחותו שרה, ילידת 1927, כמי שנספתה. החשבון במפקד מצביע על ילד חי אחד שגר מחוץ לבית.",
+   "test": "תאריך הלידה של טובה בתעודת הזהות שלה, בתיק העלייה או ברשומות של צפריה. שאלה להורים."
+  },
+  {
+   "claim": "יוסף אליעזר רוקח, בן משה (במפקד 1905), הוא אחיה של ליבע",
+   "status": "סבירה",
+   "for": "[גם ליבע היא בת משה](IGRA_NUFUS1909_ROKACH), ושניהם גרו בירושלים באותן שנים. [בפנקס של ברנבלום הוא נולד ב־1871/72, ארבע שנים אחרי ליבע, ורשום בכולל רומניה](FS_BERENBLUM_158). זה מתאים למשפחה שהגיעה מיאשי. לבתו קראו ליבא אהובה.",
+   "against": "שם האב לא רשום בפנקס של ברנבלום, ו\"משה\" הוא שם נפוץ. לא ידוע לאיזה כולל השתייכה ליבע עצמה. אם ליבא אהובה נקראה על שם ליבע, זה חריג, כי ליבע עוד הייתה בחיים.",
+   "test": "מצבה או רישום פטירה של יוסף אליעזר רוקח (\"בן ר' משה יצחק\"). בהר הזיתים לא נמצא. אפשר לחפש בהר המנוחות ובסנהדריה, או בפרטים המלאים של IGRA (מפקד 1905)."
+  },
+  {
+   "claim": "אלתר שטיינברג שנפטר בירושלים ב־1940 הוא אלתר מנחם מנדל, אביה של דבורה",
+   "status": "סבירה",
+   "for": "[השם, העיר והתקופה מתאימים](IGRA_DEATH_ALTER), [וילדיו נישאו ב־1932 וב־1940](IGRA_STEINBERG_MAR).",
+   "against": "לא ידוע אם היו בירושלים עוד אלתר שטיינברג באותה תקופה.",
+   "test": "רישום הקבורה (חברה קדישא, הר הזיתים או הר המנוחות) או מודעת אבל בעיתון מ־1940."
+  },
+  {
+   "claim": "רפאל חיים מילר נולד בירושלים ולא בליטא",
+   "status": "פתוחה",
+   "for": "כך כתוב באלבום המשפחה.",
+   "against": "לפי Geni אחיו פיליפ נולד בקובנה ב־1874. [במפקדי 1866 ו־1875 אין בירושלים נחום מליטא, וגם לא מוואבאלניק, העיירה שהמשפחה זוכרת](MC_VABALNINKAS).",
+   "test": "רשומות הלידה של וואבאלניק ושל פלך קובנה (JewishGen, LitvakSIG), או רשימות המעבר והעלייה של 1875–1882. ועמודת מקום הלידה בפנקס השני של ורשבסקי."
+  },
+  {
+   "claim": "מרדכי ראובן רוקח נולד ביאשי ב־1865, לפני העלייה",
+   "status": "פתוחה",
+   "for": "[בפנקס המוכתר: 1281 עות'מאנית, כלומר 1865/66](FS_WARSHAVSKY_143).",
+   "against": "[במפקד 1875 הוא בן 6, כלומר נולד בערך ב־1869](MC1875_GERSHON), וגם Geni נותן 1869.",
+   "test": "עמודת מקום הלידה בפנקס השני של ורשבסקי (מאה שערים, מתמונה 385). זה לא משנה את ספירת הדורות."
+  },
+  {
+   "claim": "זכריה (Zigmund) מסומוטור הוא אחיה של דבורה, ו\"משפחת שפיגל האחרת\" ביד ושם היא אותה משפחה",
+   "status": "סבירה",
+   "for": "[הוא נולד ב־1896, כפר המוצא שלו הוא Veľká Lučka, והוא היה בעל בית בסומוטור](SLK1930_SOMOTOR_SP). [ביד ושם: זכריה, יליד 1896, סוחר בסומוטור](YV_ZECHARJA).",
+   "against": "בדפי העד של \"המשפחה האחרת\" הוא יליד 1894, ושם האם שונה.",
+   "test": "להשוות את שמות הילדים בדפי העד של המשפחה האחרת לרשימה מהמפקד: Ernest, Edit, Piroska, Sára, Alexander, Ľudovít."
+  }
+ ]
+}

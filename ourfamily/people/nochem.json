@@ -1,0 +1,23 @@
+{
+  "id": "nochem",
+  "name": "נחום מילר",
+  "aliases": [
+    "Nochem Nachum Miller"
+  ],
+  "names": [
+    {
+      "value": "נחום מילר",
+      "kind": "display",
+      "language": "he",
+      "script": "Hebr"
+    },
+    {
+      "value": "Nochem Nachum Miller",
+      "kind": "transliteration",
+      "language": "en",
+      "script": "Latn"
+    }
+  ],
+  "life": "deceased",
+  "status": "possible"
+}

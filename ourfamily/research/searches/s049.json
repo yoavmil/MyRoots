@@ -1,0 +1,16 @@
+{
+  "id": "s049",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-27T00:00:00Z",
+  "question": "clara-family",
+  "repository": "FamilySearch",
+  "scope": "FamilySearch: מפקדי קנדה 1911, 1916, 1921, 1926, 1931, משפחת Freedman/Friedman בוויניפג",
+  "query": "מפקדי קנדה 1911, 1916, 1921, 1926, 1931, משפחת Freedman/Friedman בוויניפג",
+  "method": "index",
+  "outcome": "found",
+  "result": "נמצאה המשפחה ב־1916, 1921, 1926 ו־1931 (Morris/Maurice וקלרה וילדיהם). ב־1911 היא לא במניטובה.",
+  "control": "עם ביקורת: חיפוש 1911 באותה שיטה מצא משפחות Freedman אחרות בוויניפג.",
+  "sources": [
+    "CA1931_FREEDMAN"
+  ]
+}

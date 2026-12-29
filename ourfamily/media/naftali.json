@@ -1,0 +1,19 @@
+{
+  "id": "naftali",
+  "caption": "המצבה של נפתלי הרץ",
+  "filename": "naftali.jpg",
+  "people": [
+    "naftali",
+    "raphael"
+  ],
+  "events": [
+    "e37"
+  ],
+  "sources": [
+    "BG_NAFTALI"
+  ],
+  "kind": "document",
+  "transcription": "הר המנוחות, ירושלים. התמלול ב־BillionGraves (\"כ' בטבת\") שגוי. על האבן כתוב י\"ב בטבת.\n\nנוסח: פ\"נ הר' נפתלי הרץ / בהר\"ר רפאל חיים ז\"ל / מילר / יליד ירושלים / נלב\"ע בש\"ק י\"ב טבת תשכ\"ח",
+  "status": "documented",
+  "sha256": "5f10443592f2bf010458f758a53f56357b705c94367fafa145a1e46ce01724a6"
+}

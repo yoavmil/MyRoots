@@ -1,0 +1,13 @@
+{
+  "id": "death-years",
+  "by": "Claude, עם יואב מילר",
+  "at": "2026-12-28T00:00:00Z",
+  "subjects": [
+    "people:alexander",
+    "people:tova"
+  ],
+  "question": "באיזו שנה נפטרו השל וטובה וייס?",
+  "state": "waiting",
+  "priority": "normal",
+  "next": "לשאול את רחל."
+}

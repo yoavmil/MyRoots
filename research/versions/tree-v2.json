@@ -1,0 +1,190 @@
+{
+  "title": "The Miller Family",
+  "title_alt": "משפחת מילר",
+  "subtitle": "Family tree of Yoav Miller · version 2, December 2026",
+  "intro": "מה שהמשפחה יודעת, ועץ קיים ב־Geni שמתאים לו. עץ ברשת הוא רק רמז: עוד אף אחד כאן לא אומת מול רשומה מקורית.",
+  "root": "yoav",
+  "root_label": "Yoav",
+  "highlight": "paternal",
+  "highlight_label": "Miller surname line",
+  "facts": [
+    {
+      "big": "6 דורות",
+      "text": "מיואב עד [גרשון סופר](GENI_SOFER), שנולד בערך ב־1825 לפי עץ ב־Geni (עדיין לא מאומת)"
+    }
+  ],
+  "access_notes": [
+    "דפי הפרופיל ב־Geni עשויים לדרוש התחברות (חשבון חינמי)."
+  ],
+  "sources": {
+    "GENI_GERSHON_R": {
+      "url": "https://www.geni.com/people/Gershon-Rokach/6000000022672326634",
+      "title": "Geni: Gershon Rokach (1901–1948)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_SOFER": {
+      "url": "https://www.geni.com/people/Gershon-Sofer/6000000010770464490",
+      "title": "Geni: Gershon Sofer (1825–1900)",
+      "kind": "Compiled trees (leads only)",
+      "access": "free account"
+    },
+    "GENI_SEARCH_BATSHEVA": {
+      "url": "https://www.geni.com/search?search_type=people&names=%D7%91%D7%AA+%D7%A9%D7%91%D7%A2+%D7%9E%D7%99%D7%9C%D7%A8",
+      "title": "Geni search: Bat Sheva Miller (1930–1993)",
+      "kind": "Compiled trees (leads only)"
+    },
+    "GENI_SEARCH_BINYAMIN": {
+      "url": "https://www.geni.com/search?search_type=people&names=Binyamin+Itzak+Miller",
+      "title": "Geni search: Binyamin Itzak Miller (1926–2009)",
+      "kind": "Compiled trees (leads only)"
+    },
+    "GENI_SEARCH_MORDECHAI": {
+      "url": "https://www.geni.com/search?search_type=people&names=Mordehai+Reuven+Rokah",
+      "title": "Geni search: Mordehai Reuven Rokah (1869–1939)",
+      "kind": "Compiled trees (leads only)"
+    },
+    "GENI_SEARCH_DVORA": {
+      "url": "https://www.geni.com/search?search_type=people&names=Dvora+Rokah",
+      "title": "Geni search: Dvora Rokah (d. 1960)",
+      "kind": "Compiled trees (leads only)"
+    }
+  },
+  "people": {
+    "yoav": {
+      "name": "יואב מילר",
+      "alt": "Yoav Miller",
+      "living": true,
+      "father": "gershon",
+      "mother": "rachel",
+      "text": "נקודת ההתחלה של העץ."
+    },
+    "gershon": {
+      "name": "גרשון מילר",
+      "alt": "Gershon Miller",
+      "years": "1952",
+      "living": true,
+      "text": "נולד בארץ, למשפחה שחיה בארץ כמה דורות {family}.",
+      "father": "binyamin",
+      "mother": "batsheva"
+    },
+    "rachel": {
+      "name": "רחל וייס",
+      "full": "רחל מילר, לבית וייס",
+      "alt": "Rachel Weiss",
+      "years": "1952",
+      "living": true,
+      "father": "alexander",
+      "text": "נולדה בארץ; הוריה עלו מהונגריה {family}.",
+      "mother": "tova"
+    },
+    "alexander": {
+      "name": "אלכסנדר יהושע וייס",
+      "alt": "Alexander Yehoshua Weiss",
+      "living": true,
+      "text": "נקרא גם יהושע העשל. עלה מהונגריה וגר בצפריה {family}."
+    },
+    "tova": {
+      "name": "טובה",
+      "alt": "Blonka",
+      "living": true,
+      "text": "אמה של רחל; בשפתה נקראה בלונקו {family}."
+    },
+    "binyamin": {
+      "name": "בנימין יצחק מילר",
+      "alt": "Binyamin Itzak Miller",
+      "years": "1926–2009",
+      "place": "ירושלים",
+      "status": "lead",
+      "when": "נפטר בירושלים (לפי המשפחה)",
+      "text": "אביו של גרשון; נפטר בירושלים {family}. [עץ ב־Geni נותן לו את השנים 1926–2009, כבעלה של Bat Sheva Miller ואב לארבעה](GENI_SEARCH_BINYAMIN), וזה מתאים לגרשון ולשלושת אחיו. הוריו לא מוצגים בגרסה הציבורית של העץ. עוד לא נמצאה רשומה מקורית.",
+      "siblings_note": "ב־Geni רשומים לו כמה אחים ואחיות, בלי שמות בגרסה הציבורית."
+    },
+    "batsheva": {
+      "name": "בת שבע רוקח",
+      "full": "בת שבע מילר, לבית רוקח",
+      "alt": "Bat Sheva Miller",
+      "years": "1930–1993",
+      "place": "ירושלים",
+      "status": "lead",
+      "father": "gershon_r",
+      "mother": "dvora",
+      "text": "אמו של גרשון, בתו של גרשון רוקח; נפטרה בירושלים {family}. [ב־Geni: Bat Sheva Miller, ‏1930–1993, בתה של Dvora Rokah ואשתו של Binyamin Itzak Miller](GENI_SEARCH_BATSHEVA). עוד לא נמצאה רשומה מקורית."
+    },
+    "gershon_r": {
+      "name": "גרשון רוקח",
+      "alt": "Gershon Rokach",
+      "years": "1901–1948",
+      "status": "lead",
+      "father": "mordechai",
+      "text": "אביה של בת שבע {family}. [ב־Geni: Gershon Rokach, ‏1901–1948, בנו של Mordehai Reuven Rokah, בעלה של Dvora Rokah ואביה של Bat Sheva Miller](GENI_GERSHON_R). הוא נפטר ב־1948, לפני שנולד נכדו גרשון ב־1952. זה מתאים למנהג האשכנזי לקרוא לילדים על שם קרובים שנפטרו, אבל זה רק רמז ולא הוכחה."
+    },
+    "dvora": {
+      "name": "דבורה",
+      "alt": "Dvora Rokah",
+      "years": "–1960",
+      "status": "lead",
+      "text": "[ב־Geni: Dvora Rokah, נפטרה ב־1960, אמה של Bat Sheva Miller](GENI_SEARCH_DVORA). שם הנעורים שלה לא ידוע; אחת מאחיותיה רשומה שם בשם חיה סגל גסנבויאר. המשפחה לא הזכירה אותה, כך שכדאי לשאול עליה."
+    },
+    "mordechai": {
+      "name": "מרדכי ראובן רוקח",
+      "alt": "Mordehai Reuven Rokah",
+      "years": "1869–1939",
+      "status": "lead",
+      "father": "gershon_sofer",
+      "text": "[ב־Geni: Mordehai Reuven Rokah, ‏1869–1939, ישראל, אביו של Gershon Rokach ושל Ahron Nachum Rokah](GENI_SEARCH_MORDECHAI). עדיין לא נמצאה רשומה מקורית."
+    },
+    "gershon_sofer": {
+      "name": "גרשון סופר",
+      "full": "גרשון סופר סת\"ם ב\"ר מרדכי",
+      "years": "1825–1900",
+      "status": "lead",
+      "text": "[ב־Geni: \"גרשון סופר סת\"ם ב\"ר מרדכי מביחאוו\", ‏1825–1900, אביו של Mordehai Reuven Rokah](GENI_SOFER). שימו לב: בעץ שם שם המשפחה שלו סופר ושל בנו רוקח. \"סופר סת\"ם\" הוא מקצוע, וייתכן שהוא נרשם לפי המקצוע. זה צריך הסבר מרשומה לפני שאפשר לסמוך על הקשר. ובשמו רואים שוב את המנהג: מרדכי נקרא כנראה על שם אביו של גרשון, והנכד גרשון רוקח נקרא כנראה על שמו של גרשון סופר."
+    }
+  },
+  "questions": [
+    {
+      "q": "האם סבא אלכסנדר יהושע וייס וסבתא טובה נפטרו? מתי, ואיפה הם קבורים?",
+      "detail": "כל עוד זה לא ידוע הם מוצגים כאנשים חיים, בלי פרטים. מצבה ורישום חברה קדישא בדרך כלל נוקבים גם בשם האב."
+    },
+    {
+      "q": "מאיזו עיר בהונגריה באו אלכסנדר וטובה, ומה שם הנעורים של טובה?",
+      "detail": "רשימות העולים 1919–1974 (Israel State Archives / MyHeritage) או תיק עלייה בגנזך המדינה."
+    },
+    {
+      "q": "מי היו הורי בנימין יצחק מילר, ומתי הגיעה משפחת מילר לארץ?",
+      "detail": "רישום הקבורה שלו בירושלים (2009) והמצבה שלו."
+    },
+    {
+      "q": "האם גרשון סופר ומרדכי ראובן רוקח הם באמת אב ובן, ולמה יש להם שמות משפחה שונים?",
+      "detail": "מצבות בהר הזיתים או בהר המנוחות, ומפקדי מונטיפיורי בירושלים (1839–1875)."
+    }
+  ],
+  "searched": [
+    {
+      "what": "Geni (search pages): אלכסנדר וייס, טובה וייס, ברוך וייס",
+      "result": "לא נמצא פרופיל שמתאים למשפחת וייס מצפריה."
+    },
+    {
+      "what": "National Library of Israel, Historical Jewish Press",
+      "result": "לא נבדק: האתר חסם עם בדיקת \"אני לא רובוט\"."
+    },
+    {
+      "what": "Geni profile pages",
+      "result": "לא נבדק: האתר חסם עם בדיקת רובוטים; נעשה שימוש רק בדפי החיפוש."
+    }
+  ],
+  "versions": [
+    {
+      "v": 1,
+      "date": "1 Dec 2026",
+      "notes": "גרסה ראשונה: מה שהמשפחה יודעת. עוד אין רשומות."
+    },
+    {
+      "v": 2,
+      "date": "1 Dec 2026",
+      "notes": "נוספו בנימין יצחק מילר ובת שבע רוקח, וענף רוקח (גרשון, דבורה, מרדכי ראובן, גרשון סופר) מעץ קיים ב־Geni, כולם כרמזים. נוספה סבתא טובה."
+    }
+  ],
+  "footer": "Built with the family-tree-research skill."
+}

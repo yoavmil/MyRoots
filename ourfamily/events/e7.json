@@ -1,0 +1,20 @@
+{
+  "id": "e7",
+  "kind": "census",
+  "year": 1875,
+  "people": [
+    "gershon_sofer",
+    "mordechai"
+  ],
+  "text": "מפקד מונטיפיורי. גרשון סופר, בן 45, ראש ישיבת פועלי צדק, עם בת שבע, מרים, צביה, וראובן בן ה־6. במפקד אין עדיין אף מילר בירושלים.",
+  "sources": [
+    "MC1875_GERSHON"
+  ],
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "documented"
+}

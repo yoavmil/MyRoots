@@ -1,0 +1,17 @@
+{
+  "id": "e22",
+  "kind": "record",
+  "year": 1920,
+  "people": [
+    "haya",
+    "naftali"
+  ],
+  "text": "חיה רחל וילדיה. תמונה משפחתית: חיה רחל עם נפתלי, ישראל, חנה, משה, שמואל ושרה הקטנה.",
+  "locations": [
+    {
+      "place": "jerusalem",
+      "role": "site"
+    }
+  ],
+  "status": "reported"
+}
