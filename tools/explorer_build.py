@@ -35,7 +35,7 @@ for k,p in P.items():
     people[k]={"name":p.get('name'),"full":p.get('full'),"alt":p.get('alt'),"years":p.get('years'),"place":p.get('place'),
       "when":p.get('when'),"status":p.get('status') or ('living' if k in living else 'ok'),"father":p.get('father'),"mother":p.get('mother'),
       "uncertain":p.get('link')=='uncertain',"siblings":p.get('siblings'),"story":conv(p.get('text')),"living":k in living}
-people['yoav']['story']='<p>נקודת ההתחלה של העץ. נשוי לדורית, ולהם שישה ילדים: איתן, בנימין, ספיר, שהם, זיו ונעם. <span class="fam">מסורת משפחתית</span></p>'
+people['yoav']['story']='<p>נקודת ההתחלה של העץ. נשוי לדורית, ולהם שישה ילדים: איתן, בנימין אהרן, ספיר, שהם, זיו ונעם. <span class="fam">מסורת משפחתית</span></p>'
 for k,p in P.items():
     if p.get('sex'): people[k]['sex']=p['sex']
     if p.get('spouse'): people[k]['spouse']=p['spouse']
