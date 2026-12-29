@@ -14,7 +14,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Assistant:wght@400;600;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#121614);--soft:light-dark(#f2f1ec,#1b201d);--line:light-dark(#dcdad2,#2e3531);--ink:light-dark(#1c1f1d,#ecebe6);--mute:light-dark(#5c625e,#a6ada8);--band:light-dark(#17372d,#0e231c);--bandink:#f3f1e8;--acc:light-dark(#c8452a,#ef7a5c);
---miller:light-dark(#1f6b5e,#5fb3a2);--rokach:light-dark(#a24a2a,#e0876a);--weiss:light-dark(#4a4f8c,#9aa0e0);--spiegel:light-dark(#9a7318,#d8b25a)}
+--miller:light-dark(#1f6b5e,#5fb3a2);--rokach:light-dark(#a24a2a,#e0876a);--weiss:light-dark(#4a4f8c,#9aa0e0);--spiegel:light-dark(#9a7318,#d8b25a);--seftel:light-dark(#7a3f7a,#c98fc9);--shadmi:light-dark(#2f6f93,#7fbde0)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Assistant,Arial,sans-serif;overflow-x:clip}
@@ -43,7 +43,7 @@ section.view{display:none}section.view.on{display:block}
 </style>
 <header><div class="in">
 <h1>משפחת מילר</h1>
-<p>שישה דורות, ארבע משפחות: מילר, רוקח, וייס ושפיגל. מיאשי, ליטא וזמפלין אל ירושלים וצפריה. כל אדם וכל עובדה מקושרים למקור שלהם.</p>
+<p>שש משפחות: מילר, רוקח, וייס ושפיגל מצד יואב, ספטל ושדמי מצד דורית. מיאשי, ליטא, זמפלין, טרנופול ומינסק אל ירושלים, צפריה ורחובות. כל אדם וכל עובדה מקושרים למקור שלהם.</p>
 <nav id="nav">
 <a href="#tree">עץ</a><a href="#docs">מסמכים</a><a href="#timeline">ציר זמן</a><a href="#lives">ציר חיים</a><a href="#places">מקומות</a><a href="#story">הסיפור</a>
 </nav>
@@ -264,7 +264,7 @@ section.view{display:none}section.view.on{display:block}
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let D=null;
 const BR={4:'miller',5:'rokach',6:'weiss',7:'spiegel'};
-const BRN={miller:'מילר',rokach:'רוקח',weiss:'וייס',spiegel:'שפיגל'};
+const BRN={miller:'מילר',rokach:'רוקח',weiss:'וייס',spiegel:'שפיגל',seftel:'ספטל',shadmi:'שדמי'};
 const STAT={ok:['מאושר במסמך','#1f6b5e'],strong:['חזק','#4a4f8c'],lead:['רמז בלבד','#9a7318'],living:['בחיים','#5c625e']};
 const branchOf=n=>{if(n<4)return null;let g=Math.floor(Math.log2(n));return BR[n>>(g-2)]};
 const col=b=>b?`var(--${b})`:'var(--mute)';
@@ -551,7 +551,7 @@ function drawLives(){
   }
   rows.push(r);
  }
- const ORDER=['miller','rokach','weiss','spiegel',null];
+ const ORDER=['miller','rokach','weiss','spiegel','seftel','shadmi',null];
  let groups;
  if(lvMode==='line'){groups=ORDER.map(g=>({g,rows:rows.filter(r=>r.br===g).sort((a,c)=>a.b-c.b)})).filter(x=>x.rows.length)}
  else groups=[{g:'all',rows:rows.slice().sort((a,c)=>a.b-c.b)}];

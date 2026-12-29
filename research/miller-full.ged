@@ -746,6 +746,7 @@
 2 DATE 1984
 1 NOTE נולדה ב־20.6.1984
 1 NOTE אשתו של יואב. שם המשפחה שלה טל, ובמקור ספטל (זיכרון משפחתי).
+1 FAMC @F21@
 1 FAMS @F2@
 0 @I38@ INDI
 1 NAME איתן /מילר/
@@ -807,6 +808,136 @@
 1 NOTE נולד ב־3.1.2021
 1 NOTE הבן של יואב ודורית (זיכרון משפחתי).
 1 FAMC @F2@
+0 @I44@ INDI
+1 NAME חיים /טל/
+1 NAME Chaim /Tal/
+2 TYPE aka
+1 SEX M
+1 NOTE אביה של דורית. שם המשפחה המקורי ספטל (זיכרון משפחתי). אחיו: אהרן ספטל, הגדול, וצביקה ספטל, הצעיר (זיכרון משפחתי). ב־Geni הוא רשום כבן של אברהם יהודה לייב ("לאון") ושרה ספטל, ואחיו אהרן, צביקה ו־Tzvi Yosef. שני הפרופילים, "Zvika" ו־"Tzvi Yos
+2 CONC ef", הם כנראה אותו אדם (צבי = צביקה); את השני הוסיף מנהל אחר, עם פטירה באפריל 2026.
+1 SOUR @S125@
+1 FAMC @F22@
+1 FAMS @F21@
+0 @I45@ INDI
+1 NAME חיה /טל/
+1 NAME Chaya /Tal/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 1954
+1 DEAT
+2 DATE 2026
+1 NOTE נולדה ב־2.3.1954 ברחובות; נפטרה ב־8.9.2026; קבורה ברחובות
+1 NOTE מקומות: רחובות
+1 NOTE אמה של דורית. נולדה ברחובות, נפטרה ב־2026, וקבורה בבית הקברות ברחובות (זיכרון משפחתי). ב־Geni: נולדה ב־2.3.1954, נפטרה ב־8.9.2026; בת אהרן שדמי ומרים מינדל; אחיה אהובה דינר, אסתר עידן ואברהם שדמי.
+1 SOUR @S128@
+1 FAMC @F23@
+1 FAMS @F21@
+0 @I46@ INDI
+1 NAME אברהם יהודה לייב /ספטל/
+1 NAME Avraham Yehuda Leyb /Seftel/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 1901
+1 DEAT
+2 DATE 1968
+1 NOTE מקומות: טרנופול → בואנוס איירס
+1 NOTE רמת ביטחון: רמז
+1 NOTE ב־Geni: נולד ב־1901 בטרנופול, נפטר בפברואר 1968; בעלה של שרה ואביהם של אהרן, חיים, צביקה ו־Tzvi Yosef. את הפרופיל הוסיפה דורית מילר ב־2015. המשפחה גרה בבואנוס איירס: על המצבה של אשתו כתוב שהייתה "מפעילי החינוך התורני בבואנוס איירס ארגנטינה"
+2 CONC  , ואהרן, הבן הגדול, רשום ב־Geni בארגנטינה. מקום הפטירה ב־Geni (ירושלים) לא נבדק.
+1 SOUR @S125@
+1 SOUR @S127@
+1 FAMC @F24@
+1 FAMS @F22@
+0 @I47@ INDI
+1 NAME שרה /ספטל/
+1 NAME Sara /Seftel/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 1915
+1 DEAT
+2 DATE 1963
+1 NOTE מקומות: בואנוס איירס → רחובות
+1 NOTE רמת ביטחון: חזק
+1 NOTE המצבה בבית העלמין רחובות מזרח: "שרה ספטל (בורדוביץ)", "מפעילי החינוך התורני בבואנוס איירס ארגנטינה", "נפ' כ' כסלו תשכ"ד" (6.12.1963), "הובאה ארצה ע"י משפחתה" בכ' בתמוז תשד"מ (1984). כלומר נפטרה בארגנטינה, ואחרי 20 שנה הילדים העבירו אותה לרח
+2 CONC ובות. את ראש המצבה, עם שם האב, לא ראיתי. ב־Geni: נולדה ב־4.1.1915, בת אברהם בורדוביץ' ואיטה בתיה ספטל. שם המשפחה של האם, ספטל, אומר אולי ששרה ולאון היו קרובים. ב־Geni תאריך הפטירה 12.6.1963, כנראה היום והחודש התחלפו (6.12).
+1 SOUR @S127@
+1 SOUR @S126@
+1 FAMS @F22@
+0 @I48@ INDI
+1 NAME אהרן /ספטל/
+1 NAME Aron /Seftel/
+2 TYPE aka
+1 SEX M
+1 NOTE מקומות: טרנופול
+1 NOTE רמת ביטחון: רמז
+1 NOTE ב־Geni: אביו של לאון, מטרנופול; בלי תאריכים. את הפרופיל הוסיף מנהל אחר, Asaf Feig. הנכד אהרן נקרא כנראה על שמו.
+1 SOUR @S125@
+1 FAMS @F24@
+0 @I49@ INDI
+1 NAME אהרן /שדמי/
+1 NAME Aharon /Shadmi/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 1918
+1 DEAT
+2 DATE 2008
+1 NOTE נפטר בכ"ד בתשרי תשס"ט (23.10.2008); קבור ברחובות מזרח
+1 NOTE מקומות: מינסק → רחובות
+1 NOTE רמת ביטחון: חזק
+1 NOTE המצבה ברחובות מזרח: אהרן שדמי, אביו אריה לייב, נפטר בכ"ד בתשרי תשס"ט (23.10.2008). ב־Geni: נולד ב־1918 במינסק, בן אריה יהודה לייב ובשה (בתיה) לאה; בעלה של מרים מינדל ואביהם של אהובה, אסתר, אברהם וחיה. השם המקורי פשדמייסקי.
+1 SOUR @S131@
+1 SOUR @S129@
+1 FAMC @F25@
+1 FAMS @F23@
+0 @I50@ INDI
+1 NAME מרים מינדל /שדמי/
+1 NAME Miriam Mindel /Shadmi/
+2 TYPE aka
+1 SEX F
+1 DEAT
+2 DATE 2001
+1 NOTE נפטרה ב־29.12.2001; קבורה ברחובות מזרח
+1 NOTE רמת ביטחון: רמז
+1 NOTE ב־Geni: נפטרה ב־29.12.2001 ונקברה ברחובות; בת ברוך ובתיה גוטרמן (בתיה לבית מילר, בת משה דוד מילר); אחיה חיים, שלום, צבי ומנחם גוטרמן. ברוך גוטרמן רשום שם מ־Chechanovich, ליד ביאליסטוק. משפחת מילר הזו אינה קשורה, כנראה, למילר של יואב.
+1 SOUR @S130@
+1 FAMS @F23@
+0 @I51@ INDI
+1 NAME אריה יהודה לייב /שדמי/
+1 NAME Aryeh Yehuda Leib /Shadmi/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE 1879
+1 DEAT
+2 DATE 1972
+1 NOTE מקומות: פיליפוב → מינסק → ירושלים
+1 NOTE רמת ביטחון: חזק
+1 NOTE ב־Geni: נולד ב־1879 בפיליפוב (מחוז סובאלק), נפטר בד' בניסן תשל"ב (19.3.1972), קבור בהר הזיתים בחלקה המשפחתית; בן משה אהרן וליבה אהובה פשדמייסקי. שמו כאב מופיע במצבה של בנו אהרן , במצבה של בנו ישראל בהר הזיתים , ובערך על בנו הרב אברהם . הקבר
+2 CONC  שלו עצמו לא נמצא במאגר הר הזיתים (חיפשתי שדמי ופשדמייסקי).
+1 SOUR @S129@
+1 SOUR @S131@
+1 SOUR @S133@
+1 SOUR @S132@
+1 FAMS @F25@
+0 @I52@ INDI
+1 NAME בשה לאה /שדמי/
+1 NAME Bashe Leah /Shadmi/
+2 TYPE aka
+1 SEX F
+1 BIRT
+2 DATE 1882
+1 DEAT
+2 DATE 1974
+1 NOTE מקומות: קדאינייאי → מינסק → ירושלים
+1 NOTE רמת ביטחון: חזק
+1 NOTE ב־Geni: נולדה ב־30.12.1882 בקדאינייאי, נפטרה בי"א בשבט תשל"ד (2.3.1974), קבורה בהר הזיתים; בת ישראל בנימינוביץ הכהן ושרה אסתר. בערך על בנה הרב אברהם: "בתיה לאה".
+1 SOUR @S129@
+1 SOUR @S132@
+1 FAMS @F25@
 0 @X1@ INDI
 1 NAME ברוך /וייס/
 1 SEX U
@@ -1085,6 +1216,46 @@
 1 SOUR @S62@
 1 SOUR @S119@
 1 FAMC @F17@
+0 @X39@ INDI
+1 NAME אהרן /ספטל/
+1 SEX U
+1 FAMC @F22@
+0 @X40@ INDI
+1 NAME צביקה /ספטל/
+1 SEX U
+1 DEAT
+2 DATE 2024
+1 FAMC @F22@
+0 @X41@ INDI
+1 NAME הרב אברהם /שדמי/
+1 SEX U
+1 BIRT
+2 DATE 1910
+1 DEAT
+2 DATE 1971
+1 NOTE ראש ישיבת בית זבול בירושלים, נולד במינסק לרב אריה לייב שדמי ולבתיה לאה; חתנו של הרב יעקב משה חרל"פ.
+1 SOUR @S132@
+1 FAMC @F25@
+0 @X42@ INDI
+1 NAME ר' ישראל /שדמי/
+1 SEX U
+1 DEAT
+2 DATE 1994
+1 NOTE קבור בהר הזיתים, "ב"ר אריה לייב שדמי", "פעל רבות להצלת ילדי ישראל לתורה".
+1 SOUR @S133@
+1 FAMC @F25@
+0 @X43@ INDI
+1 NAME משה /שדמי/
+1 SEX U
+1 FAMC @F25@
+0 @X44@ INDI
+1 NAME ברטה ביילה /הרטמן/
+1 SEX U
+1 FAMC @F25@
+0 @X45@ INDI
+1 NAME חנה /דרומי/
+1 SEX U
+1 FAMC @F25@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -1193,6 +1364,10 @@
 0 @F20@ FAM
 1 HUSB @I35@
 1 CHIL @I34@
+0 @F21@ FAM
+1 HUSB @I44@
+1 WIFE @I45@
+1 CHIL @I37@
 0 @F2@ FAM
 1 HUSB @I1@
 1 WIFE @I37@
@@ -1202,6 +1377,33 @@
 1 CHIL @I41@
 1 CHIL @I42@
 1 CHIL @I43@
+0 @F22@ FAM
+1 HUSB @I46@
+1 WIFE @I47@
+1 CHIL @I44@
+1 CHIL @X39@
+1 CHIL @X40@
+0 @F23@ FAM
+1 HUSB @I49@
+1 WIFE @I50@
+1 CHIL @I45@
+0 @F24@ FAM
+1 HUSB @I48@
+1 CHIL @I46@
+0 @F25@ FAM
+1 HUSB @I51@
+1 WIFE @I52@
+1 CHIL @I49@
+1 CHIL @X41@
+1 CHIL @X42@
+1 CHIL @X43@
+1 CHIL @X44@
+1 CHIL @X45@
+0 @S131@ SOUR
+1 ABBR BG_AHARON_SHADMI
+1 TITL BillionGraves: אהרן שדמי, בית העלמין רחובות מזרח (נפטר כ״ד בתשרי תשס״ט, 23.10.2008; אביו אריה לייב)
+1 PUBL https://billiongraves.com/grave/x/20306286
+1 NOTE מצבה
 0 @S27@ SOUR
 1 ABBR BG_BATSHEVA
 1 TITL BillionGraves: בת שבע מילר, הר המנוחות (1993)
@@ -1226,6 +1428,11 @@
 1 ABBR BG_NAFTALI
 1 TITL BillionGraves: נפתלי הרץ מילר, הר המנוחות (1968)
 1 PUBL https://billiongraves.com/grave/x/20863809?referrer=myheritage
+1 NOTE מצבה
+0 @S127@ SOUR
+1 ABBR BG_SARA_SEFTEL
+1 TITL BillionGraves: שרה ספטל (בורדוביץ), בית העלמין רחובות מזרח (נפטרה כ׳ בכסלו תשכ״ד, 6.12.1963)
+1 PUBL https://billiongraves.com/grave/x/20661245
 1 NOTE מצבה
 0 @S29@ SOUR
 1 ABBR BG_TOVA
@@ -1277,6 +1484,11 @@
 1 TITL פנקסי המוכתר טודרוס ורשבסקי, פנקס 1, "רשימות נתינים עות'מאניים" 1824–1909 (ארכיון עיריית ירושלים, תיק 66A), FamilySearch DGS 8189383, תמונה 249: מאה שערים, משק בית 143
 1 PUBL https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSLZ-173C?i=248&lang=en
 1 NOTE מסמך מקורי
+0 @S129@ SOUR
+1 ABBR GENI_AHARON_SHADMI
+1 TITL Geni: Aharon Shadmi (Pshedmeiski) (1918–2008), בן Aryeh Yehuda Leib ו־Bashe (Batya) Leah
+1 PUBL https://www.geni.com/people/Aharon-Shadmi/6000000035616835187
+1 NOTE online
 0 @S38@ SOUR
 1 ABBR GENI_ALTERMM
 1 TITL Geni: Alter Menachem Mendel Steinberg
@@ -1312,6 +1524,11 @@
 1 TITL Geni: Chana Zussman (Heyman) (1865–1918)
 1 PUBL https://www.geni.com/people/Chana-Zussman/6000000023851322964
 1 NOTE עץ מקוון
+0 @S128@ SOUR
+1 ABBR GENI_CHAYA_TAL
+1 TITL Geni: Chaya Tal (Shadmi) (1954–2026), בת Aharon Shadmi ו־Miriam Mindel
+1 PUBL https://www.geni.com/people/Chaya-Tal/6000000035634358833
+1 NOTE online
 0 @S16@ SOUR
 1 ABBR GENI_DSPIEGEL
 1 TITL Geni: Dvora Spiegel (1898–1944)
@@ -1352,6 +1569,11 @@
 1 TITL Geni: Liba Rokah
 1 PUBL https://www.geni.com/people/Liba-Rokah/6000000221106406905
 1 NOTE עץ מקוון
+0 @S130@ SOUR
+1 ABBR GENI_MIRIAM_SHADMI
+1 TITL Geni: Miriam Mindel Shadmi (Gutterman) (נפטרה 2001), בת Baruch ו־Batya Gutterman
+1 PUBL https://www.geni.com/people/Miriam-Shadmi/6000000024156647977
+1 NOTE online
 0 @S5@ SOUR
 1 ABBR GENI_MORDECHAI
 1 TITL Geni: Mordehai Reuven Rokah (1869–1939)
@@ -1382,11 +1604,26 @@
 1 TITL Geni: Sara Tova Weiss (Spiegel)
 1 PUBL https://www.geni.com/people/Sara-Weiss/336743240890004875
 1 NOTE עץ מקוון
+0 @S126@ SOUR
+1 ABBR GENI_SARA_SEFTEL
+1 TITL Geni: Sara Seftel (Bordowitz) (1915–1963), בת אברהם בורדוביץ' ואיטה בתיה ספטל
+1 PUBL https://www.geni.com/people/Sara-Seftel/6000000038047727638
+1 NOTE online
+0 @S125@ SOUR
+1 ABBR GENI_SEFTEL
+1 TITL Geni: Avraham Yehuda Leyb Seftel "לאון" (1901–1968), ילדיו ואביו Aron (הפרופילים בניהול דורית מילר)
+1 PUBL https://www.geni.com/people/%D7%90%D7%91%D7%A8%D7%94%D7%9D-%D7%99%D7%94%D7%95%D7%93%D7%94-%D7%9C%D7%99%D7%99%D7%91-%D7%A1%D7%A4%D7%98%D7%9C/6000000038049211935
+1 NOTE online
 0 @S10@ SOUR
 1 ABBR GENI_ZUSSMAN
 1 TITL Geni: Binyamin Yitzhak Zussman (1862–1916)
 1 PUBL https://www.geni.com/people/Binyamin-Zussman/6000000023851338880
 1 NOTE עץ מקוון
+0 @S132@ SOUR
+1 ABBR HAMICHLOL_AVRAHAM_SHADMI
+1 TITL המכלול: הרב אברהם שדמי (פשדמייסקי), 1910–1971
+1 PUBL https://www.hamichlol.org.il/%D7%A8%D7%91%D7%99_%D7%90%D7%91%D7%A8%D7%94%D7%9D_%D7%A9%D7%93%D7%9E%D7%99
+1 NOTE derived
 0 @S60@ SOUR
 1 ABBR HSK1906_DONORS
 1 TITL השקפה, 3 באפריל 1906, רשימת נדבות לבית חינוך עיוורים: "מרדכי ראובן רוקח" ברשימה אחת עם "מנחם מרדכי תאומים", "ישראל מרדכי טעננבום", "אהרן תאומים" ו"חוה טעננבום"
@@ -1626,6 +1863,11 @@
 1 ABBR MOO_ISRAELZALMAN
 1 TITL Mount of Olives grave card 73633: פ"נ ר' ישראל זלמן ב"ר אלכסנדר חייט מווינגראווע נ' ו' ניסן תרנ"ז (8.4.1897); Perushim burial society
 1 PUBL https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=73633
+1 NOTE מצבה
+0 @S133@ SOUR
+1 ABBR MOO_ISRAEL_SHADMI
+1 TITL הר הזיתים: ר' ישראל שדמי ב"ר אריה לייב (נקבר 15.11.1994)
+1 PUBL https://cityofdavid.org.il/locating-graves-mount-of-olives/search-results/?fn=&ln=%D7%A9%D7%93%D7%9E%D7%99
 1 NOTE מצבה
 0 @S35@ SOUR
 1 ABBR MOO_LIBA

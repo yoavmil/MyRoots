@@ -55,6 +55,8 @@ def _line(n):
     g=n.bit_length()-1
     return {4:'miller',5:'rokach',6:'weiss',7:'spiegel'}[n>>(g-2)]
 for n,k in slots.items(): people[k]['line']=_line(n)
+for k,p in P.items():
+    if p.get('line') and k in people and not people[k].get('line'): people[k]['line']=p['line']
 
 sources={k:{"title":v.get('title'),"url":v.get('url'),"kind":v.get('kind'),"basis":v.get('basis')} for k,v in S.items()}
 
