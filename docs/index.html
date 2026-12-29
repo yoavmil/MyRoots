@@ -57,12 +57,19 @@ section.view{display:none}section.view.on{display:block}
 #fan .seg{cursor:pointer;transition:opacity .15s}
 #fan .seg:hover{opacity:.8}
 #fan text{pointer-events:none;fill:var(--ink);font-family:Assistant,Arial,sans-serif}
+.mebar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 10px;padding:10px 14px;background:var(--soft);border-radius:12px}
+.mebar label{font-weight:700;font-size:18px;font-family:'Frank Ruhl Libre',Georgia,serif}
+.mebar select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
+#mecap{color:var(--mute);font-size:14px}
+.rel{margin-top:8px;font-size:15px}.rel b{color:var(--acc)}.rel small{display:block;color:var(--mute)}
+.mebtn{margin-top:8px}
 .legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 .keyrow{display:flex;flex-wrap:wrap;gap:16px;color:var(--mute);font-size:14px;margin-top:10px}
 .keyrow span b{display:inline-block;width:22px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:middle}
 </style>
 <section class="view" id="v-tree">
-<p class="lede">לחצו על אדם כדי לפתוח את הסיפור שלו, את המשפחה ואת המקורות. במרכז יואב, ומשם אחורה: הורים, סבים וסבי־סבים, עד הדור השישי.</p>
+<div class="mebar"><label for="mesel">מי את/ה?</label><select id="mesel"></select><button id="meback" class="chip" hidden>חזרה ליואב</button><span id="mecap"></span></div>
+<p class="lede" id="melede">לחצו על אדם כדי לפתוח את הסיפור שלו, את המשפחה ואת המקורות. במרכז מי שבחרתם, ומשם אחורה: הורים, סבים וסבי־סבים. בכל אדם כתוב מה הוא בשבילכם.</p>
 <div class="treewrap"><svg id="fan" viewBox="0 0 1160 610" role="img" aria-label="תרשים מניפה של שישה דורות"></svg></div>
 <div class="legend" id="legend"></div>
 <div class="keyrow"><span><b style="background:var(--miller)"></b>מאושר במסמך</span><span><b style="background:var(--miller);opacity:.6"></b>חזק: כמה מקורות מתאימים</span><span><b style="border:2px dashed var(--miller);background:transparent"></b>רמז: עץ מקוון בלבד</span><span><b style="background:var(--soft);border:1px solid var(--line)"></b>לא ידוע עדיין</span></div>
@@ -273,46 +280,96 @@ function route(){const h=(location.hash||'#tree').slice(1);const v=VIEWS.include
  if(v!=='tree'&&typeof closePerson==='function')closePerson();}
 addEventListener('hashchange',route);
 
+/* ---------- who am I ---------- */
+let ME='yoav';
+try{const u=new URLSearchParams(location.search).get('me');ME=u||localStorage.getItem('me')||'yoav'}catch(e){}
+const nm1=k=>{const p=D.people[k];if(!p)return'';const w=p.name.split(' ');return w.length>1?w.slice(0,-1).join(' '):w[0]};
+const G=(k,m,f,n)=>{const x=D.people[k]&&D.people[k].sex;return x==='M'?m:x==='F'?f:n};
+function ancMap(k){const out=new Map([[k,{d:0,via:[k]}]]);const q=[k];while(q.length){const c=q.shift(),o=out.get(c),p=D.people[c];if(!p||o.d>12)continue;for(const r of['father','mother']){const a=p[r];if(a&&D.people[a]&&!out.has(a)){out.set(a,{d:o.d+1,via:[...o.via,a]});q.push(a)}}}return out}
+function spouseOf(k){const p=D.people[k];if(!p)return null;if(p.spouse)return p.spouse;for(const q of Object.values(D.people)){if(q.spouse===k)return Object.keys(D.people).find(x=>D.people[x]===q)}
+ for(const q of Object.values(D.people)){if(q.father===k&&q.mother)return q.mother;if(q.mother===k&&q.father)return q.father}return null}
+function upName(n,k){if(n===1)return G(k,'אבא','אמא','הורה');if(n===2)return G(k,'סבא','סבתא','סבא/סבתא');if(n===3)return G(k,'סבא רבא','סבתא רבתא','סבא רבא/סבתא רבתא');if(n===4)return G(k,'סבא רבא רבא','סבתא רבתא רבתא','סב/ה רבא רבא');return G(k,'אב קדמון','אם קדמונית','אב/אם קדמון/ה')+`, ${n} דורות אחורה`}
+function downName(n,k){if(n===1)return G(k,'בן','בת','בן/בת');if(n===2)return G(k,'נכד','נכדה','נכד/ה');if(n===3)return G(k,'נין','נינה','נין/נינה');return G(k,'צאצא','צאצאית','צאצא/ית')+`, ${n} דורות קדימה`}
+function blood(e,k){if(e===k)return{t:'self'};const A=ancMap(e),B=ancMap(k);let best=null;
+ for(const[a,o]of A){const b=B.get(a);if(b&&(!best||o.d+b.d<best.u+best.dn))best={a,u:o.d,dn:b.d,pu:o.via,pd:b.via}}return best}
+function kin(e,k){
+ if(e===k)return{label:'זה את/ה',path:''};
+ const r=blood(e,k);
+ if(r&&r.pu){const u=r.u,dn=r.dn;let L;
+  if(dn===0)L=upName(u,k);
+  else if(u===0)L=downName(dn,k);
+  else if(u===1&&dn===1){const pe=D.people[e],pk=D.people[k];const full=pe.father&&pe.mother&&pe.father===pk.father&&pe.mother===pk.mother;L=G(k,'אח','אחות','אח/אחות')+(full?'':' (מצד אחד)')}
+  else if(u===1&&dn===2)L=G(k,'אחיין','אחיינית','אחיין/ית');
+  else if(u===2&&dn===1)L=G(k,'דוד','דודה','דוד/ה');
+  else if(dn===1)L=G(k,'אח','אחות','אח/אחות')+' של '+upName(u-1,r.pu[u-1]);
+  else if(u===2&&dn===2)L=G(k,'בן דוד','בת דודה','בן/בת דוד/ה');
+  else L=`קרוב/ת משפחה: ${u} דורות למעלה עד ${nm1(r.a)}, ו־${dn} למטה`;
+  const p=[...r.pu].concat(r.pd.slice(0,-1).reverse());
+  return{label:L,path:p.length>2?'דרך: '+p.slice(1).map(nm1).join(' ← '):''}}
+ const sp=spouseOf(e);
+ if(sp===k)return{label:G(k,'בעלך','אשתך','בן/בת הזוג שלך'),path:''};
+ if(sp){const r2=blood(sp,k);if(r2&&r2.pu){const inner=kin(sp,k).label;return{label:inner+' של '+G(sp,'בעלך','אשתך','בן/בת הזוג'),path:''}}}
+ // spouse of a blood relative
+ const ks=spouseOf(k);if(ks){const r3=blood(e,ks);if(r3&&r3.pu)return{label:G(k,'בעלה','אשתו','בן/בת הזוג')+' של '+nm1(ks)+` (${kin(e,ks).label})`,path:''}}
+ return{label:'לא נמצא קשר בעץ',path:''}}
+function ahn(e){const m={};const go=(k,n)=>{if(!k||!D.people[k]||n>=128)return;m[n]=k;const p=D.people[k];go(p.father,2*n);go(p.mother,2*n+1)};go(e,1);return m}
+function setMe(k,push=true){if(!D.people[k])k='yoav';ME=k;try{localStorage.setItem('me',k)}catch(e){}
+ if(push){try{const u=new URL(location.href);if(k==='yoav')u.searchParams.delete('me');else u.searchParams.set('me',k);history.replaceState(null,'',u)}catch(e){}}
+ const sel=$('#mesel');if(sel)sel.value=k;$('#meback').hidden=k==='yoav';
+ const anc=Object.keys(ahn(k)).length-1;$('#mecap').textContent=anc?`${anc} אבות ואמהות בעץ`:'אין בעץ הורים של '+nm1(k)+' עדיין';
+ drawFan()}
+function fillMe(){const P=D.people,sel=$('#mesel');
+ const grp=(t,ks)=>ks.length?`<optgroup label="${esc(t)}">${ks.map(k=>`<option value="${k}">${esc(P[k].name)}${P[k].years?' · '+esc(P[k].years):''}</option>`).join('')}</optgroup>`:'';
+ const kidsY=Object.keys(P).filter(k=>P[k].father==='yoav'||P[k].mother==='yoav');
+ const fam=['yoav',spouseOf('yoav'),...kidsY].filter(Boolean);
+ const rest=Object.keys(P).filter(k=>!fam.includes(k));
+ const byLine=l=>rest.filter(k=>(P[k].line||null)===l).sort((a,b)=>(parseInt(P[a].years)||0)-(parseInt(P[b].years)||0));
+ sel.innerHTML=grp('יואב ומשפחתו',fam)+Object.entries(BRN).map(([l,n])=>grp('קו '+n,byLine(l))).join('')+grp('אחרים',byLine(null));
+ sel.addEventListener('change',()=>setMe(sel.value));$('#meback').addEventListener('click',()=>setMe('yoav'));setMe(ME,false)}
+
 /* ---------- fan chart ---------- */
 function drawFan(){
- const svg=$('#fan'),cx=580,cy=592,R=[0,78,160,244,328,440,575];
+ const svg=$('#fan'),cx=580,cy=592;
+ const bySlot=ahn(ME);const maxN=Math.max(...Object.keys(bySlot).map(Number));const maxG=Math.min(6,Math.max(3,Math.floor(Math.log2(maxN))));
+ const R=[0,78];for(let g=2;g<=maxG+1;g++)R.push(78+(575-78)*(g-1)/maxG);
  const pol=(r,a)=>[cx+r*Math.cos(a),cy-r*Math.sin(a)];
- const bySlot={};for(const [k,p] of Object.entries(D.people)) if(p.slot) bySlot[p.slot]=k;
  let out='';
- for(let n=2;n<64;n++){
+ for(let n=2;n<2**(maxG+1);n++){
   const g=Math.floor(Math.log2(n)),i=n-2**g,span=Math.PI/2**g,a0=i*span,a1=a0+span,r0=R[g],r1=R[g+1];
-  const k=bySlot[n],p=k&&D.people[k],b=branchOf(n);
+  const k=bySlot[n],p=k&&D.people[k],b=p&&p.line||null;
   const [x0,y0]=pol(r1,a0),[x1,y1]=pol(r1,a1),[x2,y2]=pol(r0,a1),[x3,y3]=pol(r0,a0);
   const d=`M${x0},${y0}A${r1},${r1} 0 0 0 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 0 1 ${x3},${y3}Z`;
   let fill='var(--soft)',op=1,dash='',stroke='var(--bg)',sw=2;
   if(p){fill=col(b);op=p.status==='strong'?.62:p.status==='lead'?.16:p.living?.28:.88;
    if(p.status==='lead'){dash='stroke-dasharray="5 4"';stroke=col(b);sw=2}
-   if(g<2){fill='var(--band)';op=p.living?.22:.85}}
-  out+=`<path class="seg" d="${d}" fill="${fill}" fill-opacity="${op}" stroke="${stroke}" stroke-width="${sw}" ${dash} ${k?`data-k="${k}" tabindex="0" role="button" aria-label="${esc(p.name)}"`:''}/>`;
+   if(g<2&&!b){fill='var(--band)';op=p.living?.22:.85}}
+  const rel=p?kin(ME,k).label:'';
+  out+=`<path class="seg" d="${d}" fill="${fill}" fill-opacity="${op}" stroke="${stroke}" stroke-width="${sw}" ${dash} ${k?`data-k="${k}" tabindex="0" role="button" aria-label="${esc(p.name+', '+rel)}"><title>${esc(p.name+' · '+rel)}</title></path>`:'/>'}`;
   const am=(a0+a1)/2,rm=(r0+r1)/2,[tx,ty]=pol(rm,am),deg=am*180/Math.PI;
   const dark=p&&(op>.5)&&g>=1;const fc=dark?'#fff':'var(--ink)';
   if(!p){if(g<=4)out+=`<text x="${tx}" y="${ty}" text-anchor="middle" dominant-baseline="middle" font-size="16" style="fill:var(--mute)">?</text>`;continue}
-  const nm=esc(p.name),yr=esc(p.years||'');
+  const nm=esc(p.name),yr=esc(p.years||'');const ring=r1-r0;
   if(g<=2){const rot=90-deg;const arc=rm*span-12;const fs0=Math.min(g===1?19:16,arc/(p.name.length*.56));out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs0}" font-weight="700" style="fill:${fc}" y="-2">${nm}</text><text text-anchor="middle" font-size="13" y="16" style="fill:${fc};opacity:.85">${yr}</text></g>`}
-  else{let rot=-deg;if(deg>90)rot=180-deg;const room=(r1-r0)-10;const fs=Math.min(g===3?14:g===4?13:12.5,room/(p.name.length*.56));
-   out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="${g===5?0:-3}">${nm}</text>${g<5&&yr?`<text text-anchor="middle" font-size="11" y="11" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
+  else{let rot=-deg;if(deg>90)rot=180-deg;const room=ring-10;const thick=rm*span;const fs=Math.min(g===3?14:g===4?13:12.5,room/(p.name.length*.56),thick*.8);
+   out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="${g>=5?0:-3}">${nm}</text>${g<5&&yr?`<text text-anchor="middle" font-size="11" y="11" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
  }
- const yo=D.people.yoav;
- out+=`<path class="seg" data-k="yoav" tabindex="0" role="button" aria-label="${esc(yo.name)}" d="M${cx-78},${cy}A78,78 0 0 1 ${cx+78},${cy}Z" fill="var(--acc)"/><text x="${cx}" y="${cy-28}" text-anchor="middle" font-size="22" font-weight="700" style="fill:#fff">יואב</text>`;
+ const yo=D.people[ME];
+ out+=`<path class="seg" data-k="${ME}" tabindex="0" role="button" aria-label="${esc(yo.name)}" d="M${cx-78},${cy}A78,78 0 0 1 ${cx+78},${cy}Z" fill="var(--acc)"/><text x="${cx}" y="${cy-28}" text-anchor="middle" font-size="${Math.min(22,130/(nm1(ME).length*.6))}" font-weight="700" style="fill:#fff">${esc(nm1(ME))}</text>`;
  svg.innerHTML=out;fixBidi(svg);
+ svg.setAttribute('aria-label',`תרשים מניפה: האבות והאמהות של ${yo.name}`);
  svg.querySelectorAll('[data-k]').forEach(el=>{el.addEventListener('click',()=>openPerson(el.dataset.k));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPerson(el.dataset.k)}})});
  $('#legend').innerHTML=Object.entries(BRN).map(([b,n])=>`<span class="chip"><i style="background:${col(b)}"></i>קו ${n}</span>`).join('');
 }
 
 /* ---------- person drawer ---------- */
 function citeify(root){root.querySelectorAll('a.cite').forEach(a=>{const s=D.sources[a.dataset.src];if(s){a.href=s.url;a.target='_blank';a.rel='noopener';a.title=s.title}})}
-function pchip(k){const p=D.people[k];if(!p)return'';const b=p.slot?branchOf(p.slot):null;return `<button class="chip" data-open="${k}"><i style="background:${col(b)}"></i>${esc(p.name)}</button>`}
+function pchip(k){const p=D.people[k];if(!p)return'';const b=p.line||null;return `<button class="chip" data-open="${k}"><i style="background:${col(b)}"></i>${esc(p.name)}</button>`}
 const LG={proven:['קשר מוכח','#2E6E4E'],probable:['קשר סביר','#9A6A1C'],lead:['רמז בלבד','#9A4F24']};
 function wcite(t){return esc(t||'').replace(/\[([^\]]*)\]\(([A-Z0-9_,]+)\)/g,(m,x,k)=>x+k.split(',').map(z=>` <a class="cite" data-src="${z}">↗</a>`).join(''))}
 function plink(k,rel,q){const L=((D.links||{})[k]||{})[rel];const g=L&&LG[L.grade];const linked=L&&/\]\([A-Z0-9_,]+\)/.test(L.why||'');return `<div class="lrow">${pchip(q)}${g?`<span class="lg" style="color:${g[1]};border-color:${g[1]}">${g[0]}</span>`:''}${L&&L.why?`<small>${wcite(L.why)}${L.key&&!linked?` <a class="cite" data-src="${L.key}">↗</a>`:''}${L.conflict?`<br><b class="cfl">סתירה פתוחה: ${esc(L.conflict)}</b>`:''}</small>`:''}</div>`}
 function bindOpen(root){root.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{closeViewer();location.hash='#tree';openPerson(b.dataset.open)}))}
 function openPerson(k,tab='story'){
- const p=D.people[k];if(!p)return;const b=p.slot?branchOf(p.slot):null;const st=STAT[p.living?'living':p.status]||STAT.ok;
+ const p=D.people[k];if(!p)return;const b=p.line||null;const st=STAT[p.living?'living':p.status]||STAT.ok;
  const kids=Object.entries(D.people).filter(([,q])=>q.father===k||q.mother===k).map(([kk])=>kk);
  const srcKeys=[...new Set([...(p.story||'').matchAll(/data-src="([A-Z0-9_]+)"/g)].map(m=>m[1]))];
  const docs=D.docs.filter(d=>d.people.includes(k));
@@ -320,18 +377,18 @@ function openPerson(k,tab='story'){
  let body='';
  if(tab==='story'){body=`<dl class="facts">${p.full?`<dt>שם מלא</dt><dd>${esc(p.full)}</dd>`:''}${p.years?`<dt>שנים</dt><dd>${esc(p.years)}</dd>`:''}${p.place?`<dt>מקום</dt><dd>${esc(p.place)}</dd>`:''}${p.when?`<dt>פרטים</dt><dd>${esc(p.when)}</dd>`:''}</dl>${p.story||''}${p.uncertain?'<p><b>שימו לב:</b> הקשר להורים כאן עוד לא מוכח.</p>':''}`}
  if(tab==='family'){body=`<h3>הורים</h3><div class="plinks">${[['father',p.father],['mother',p.mother]].filter(x=>x[1]).map(([r,q])=>plink(k,r,q)).join('')||'<span>לא ידועים עדיין</span>'}</div>
- <h3>ילדים בעץ</h3><div class="plist">${kids.map(pchip).join('')||'<span>—</span>'}</div>
+ ${spouseOf(k)?`<h3>בן/בת זוג</h3><div class="plist">${pchip(spouseOf(k))}</div>`:''}<h3>ילדים בעץ</h3><div class="plist">${kids.map(pchip).join('')||'<span>—</span>'}</div>
  ${p.siblings?`<h3>אחים ואחיות</h3><ul>${p.siblings.map(s=>`<li>${esc(s.name)}${s.years?` · ${esc(s.years)}`:''}${s.note?` · <small>${esc(s.note)}</small>`:''}</li>`).join('')}</ul>`:''}`}
  if(tab==='sources'){body=srcKeys.length?`<ol class="srcs">${srcKeys.map(s=>{const o=D.sources[s];return o?`<li><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>${bt(o.basis)}<br><small>${esc(o.kind||'')}</small></li>`:''}).join('')}</ol>`:'<p>אין עדיין מקור כתוב. מה שידוע בא מהמשפחה.</p>'}
  if(tab==='docs'){body=docs.length?`<div class="dthumbs">${docs.map(d=>`<button data-doc="${d.id}" title="${esc(d.title)}">${d.img?`<img src="${d.img}" alt="${esc(d.title)}">`:`<span style="padding:8px;font-size:13px">${esc(d.title)}</span>`}</button>`).join('')}</div>`:'<p>אין עדיין מסמכים מקושרים.</p>'}
  const dr=$('#drawer');
- dr.innerHTML=`<div class="dh"><button class="x" id="dx" aria-label="סגירה">×</button><h2 style="color:${col(b)}">${esc(p.name)}</h2>${p.alt?`<div class="alt">${esc(p.alt)}</div>`:''}<span class="badge" style="background:${st[1]}22;color:${st[1]}">${st[0]}</span></div>
+ dr.innerHTML=`<div class="dh"><button class="x" id="dx" aria-label="סגירה">×</button><h2 style="color:${col(b)}">${esc(p.name)}</h2>${p.alt?`<div class="alt">${esc(p.alt)}</div>`:''}<span class="badge" style="background:${st[1]}22;color:${st[1]}">${st[0]}</span>${(()=>{const r=kin(ME,k);return k===ME?'':`<div class="rel">בשביל ${esc(nm1(ME))}: <b>${esc(r.label)}</b>${r.path?`<small>${esc(r.path)}</small>`:''}</div>`})()}${k!==ME?`<button class="chip mebtn" id="dme">לראות את העץ מנקודת המבט של ${esc(nm1(k))}</button>`:''}</div>
  <div class="tabs" role="tablist">${Object.entries(tabs).map(([t,n])=>`<button role="tab" aria-selected="${t===tab}" data-t="${t}">${n}</button>`).join('')}</div><div class="db">${body}</div>`;
  fixBidi(dr);dr.classList.add('open');$('#scrim').classList.add('on');
  citeify(dr);bindOpen(dr);
  dr.querySelectorAll('[data-t]').forEach(x=>x.addEventListener('click',()=>openPerson(k,x.dataset.t)));
  dr.querySelectorAll('[data-doc]').forEach(x=>x.addEventListener('click',()=>openDoc(x.dataset.doc)));
- $('#dx').addEventListener('click',closePerson);$('#dx').focus();
+ $('#dx').addEventListener('click',closePerson);$('#dx').focus();const dm=$('#dme');if(dm)dm.addEventListener('click',()=>{closePerson();setMe(k);scrollTo({top:0,behavior:'smooth'})});
 }
 function closePerson(){$('#drawer').classList.remove('open');$('#scrim').classList.remove('on')}
 $('#scrim').addEventListener('click',closePerson);
@@ -470,7 +527,7 @@ function drawLives(){
  const kids={},evBy={};
  for(const[k,p]of Object.entries(P))for(const par of[p.father,p.mother])if(par)(kids[par]=kids[par]||[]).push(k);
  for(const e of D.events)for(const k of e.people||[])(evBy[k]=evBy[k]||[]).push(e);
- const brOf=(k,depth=0)=>{const p=P[k];if(!p||depth>6)return null;if(p.slot>=4)return branchOf(p.slot);if(p.slot===2)return'miller';if(p.slot===3)return'weiss';for(const c of kids[k]||[]){const b=brOf(c,depth+1);if(b)return b}return null};
+ const brOf=(k,depth=0)=>{const p=P[k];if(!p||depth>6)return null;if(p.line)return p.line;for(const c of kids[k]||[]){const b=brOf(c,depth+1);if(b)return b}return null};
  const ENDRX=/נולד|נולדה|נפטר|נפטרה|נהרג|נרצח|נרצחה|נקבר|נקברה/,ALIYA=/עולה|עולים|עלה|עלו|עלתה|מגיע|מגיעה|מגיעים|הגיע|הגיעו|היגר|היגרו/,ALIVE=/מפקד|רשום|רשומה|רשימת/;
  const genOf=(k,d=0)=>{const p=P[k];if(!p||d>6)return null;if(p.slot)return Math.floor(Math.log2(p.slot))+1;for(const c of kids[k]||[]){const g=genOf(c,d+1);if(g)return g+1}return null};
  const rows=[],miss=[];
@@ -546,7 +603,7 @@ function drawLives(){
  bindOpen($('#lvmiss'));
 }
 function bindLives(){[['#lvLine','line'],['#lvBirth','birth']].forEach(([id,m])=>$(id).addEventListener('click',()=>{lvMode=m;$('#lvLine').setAttribute('aria-pressed',m==='line');$('#lvBirth').setAttribute('aria-pressed',m==='birth');drawLives()}))}
-fetch('data.json').then(r=>r.json()).then(d=>{D=d;drawFan();drawDocs();drawTl();drawLives();bindLives();drawMap();drawStory();route()}).catch(e=>{document.querySelector('main').insertAdjacentHTML('afterbegin',`<p>הנתונים לא נטענו: ${esc(e.message)}</p>`)});
+fetch('data.json').then(r=>r.json()).then(d=>{D=d;fillMe();drawDocs();drawTl();drawLives();bindLives();drawMap();drawStory();route()}).catch(e=>{document.querySelector('main').insertAdjacentHTML('afterbegin',`<p>הנתונים לא נטענו: ${esc(e.message)}</p>`)});
 route();
 }
 </script>

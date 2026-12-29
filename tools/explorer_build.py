@@ -29,18 +29,32 @@ def conv(txt):
     txt=txt.replace('{family}','<span class="fam">מסורת משפחתית</span>')
     return '<p>'+txt.replace('\n','</p><p>')+'</p>'
 
-living={'yoav','gershon','rachel'}
+living={'yoav','gershon','rachel'}|{k for k,p in P.items() if p.get('living')}
 people={}
 for k,p in P.items():
     people[k]={"name":p.get('name'),"full":p.get('full'),"alt":p.get('alt'),"years":p.get('years'),"place":p.get('place'),
       "when":p.get('when'),"status":p.get('status') or ('living' if k in living else 'ok'),"father":p.get('father'),"mother":p.get('mother'),
       "uncertain":p.get('link')=='uncertain',"siblings":p.get('siblings'),"story":conv(p.get('text')),"living":k in living}
-people['yoav']['story']='<p>נקודת ההתחלה של העץ.</p>'
+people['yoav']['story']='<p>נקודת ההתחלה של העץ. נשוי לדורית, ולהם שישה ילדים: איתן, בנימין, ספיר, שהם, זיו ונעם. <span class="fam">מסורת משפחתית</span></p>'
+for k,p in P.items():
+    if p.get('sex'): people[k]['sex']=p['sex']
+    if p.get('spouse'): people[k]['spouse']=p['spouse']
+for k,p in list(people.items()):
+    for rel,sx in (('father','M'),('mother','F')):
+        q=p.get(rel)
+        if q in people and not people[q].get('sex'): people[q]['sex']=sx
 people['gershon']['story']='<p>נולד ב־30.5.1952. אחיו: מנחם מילר, רפאל מילר, דבורה הורן. <span class="fam">מסורת משפחתית</span></p>'
 people['rachel']['story']='<p>נולדה ב־19.5.1952 בספריה. אחיה ברוך אברהם וייס (1946–2025) חי רוב חייו בצפריה ונפטר ב־20.2.2025. <span class="fam">מסורת משפחתית</span></p>'
 
 slots={1:'yoav',2:'gershon',3:'rachel',4:'binyamin',5:'batsheva',6:'alexander',7:'tova',8:'naftali',9:'nechama',10:'gershon_r',11:'dvora',12:'avraham_weiss',13:'hena_handler',14:'bspiegel',15:'dspiegel',16:'raphael',17:'haya',18:'zussman',19:'chana',20:'mordechai',21:'liba',22:'alter_mm',23:'bracha',26:'moshe_handler',27:'lea_handler',28:'eliezer_spiegel',29:'ita_spiegel',30:'israel_mordechai_spiegel',31:'rachel_weisz',32:'nochem',33:'naomi',34:'israel_zalman',35:'esther_hanna',36:'moshe_zussman',37:'batya',38:'yosef_heyman',39:'miryam_heyman',40:'gershon_sofer',41:'batsheva_sofer',42:'moshe_yitzhak',62:'yehuda_weisz'}
 for n,k in slots.items(): people[k]['slot']=n
+def _line(n):
+    if n==2: return 'miller'
+    if n==3: return 'weiss'
+    if n<4: return None
+    g=n.bit_length()-1
+    return {4:'miller',5:'rokach',6:'weiss',7:'spiegel'}[n>>(g-2)]
+for n,k in slots.items(): people[k]['line']=_line(n)
 
 sources={k:{"title":v.get('title'),"url":v.get('url'),"kind":v.get('kind'),"basis":v.get('basis')} for k,v in S.items()}
 

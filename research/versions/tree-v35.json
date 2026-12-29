@@ -796,7 +796,9 @@
    "living": true,
    "father": "gershon",
    "mother": "rachel",
-   "text": "נקודת ההתחלה של העץ."
+   "text": "נקודת ההתחלה של העץ. נשוי לדורית, ולהם שישה ילדים {family}.",
+   "years": "1984",
+   "sex": "M"
   },
   "gershon": {
    "name": "גרשון מילר",
@@ -1303,6 +1305,73 @@
    "place": "Węgrów, פולין",
    "status": "strong",
    "text": "[המצבה של בנו: \"ר' ישראל זלמן ב\"ר אלכסנדר חייט מווינגראווע\"](MOO_ISRAELZALMAN). לא ידוע אם הגיע לארץ. \"חייט\" יכול להיות מקצוע או שם משפחה."
+  },
+  "dorit": {
+   "name": "דורית מילר",
+   "full": "דורית מילר, לבית טל (במקור ספטל)",
+   "alt": "Dorit Miller (Tal, Septel)",
+   "years": "1984",
+   "living": true,
+   "sex": "F",
+   "text": "אשתו של יואב. שם המשפחה שלה טל, ובמקור ספטל {family}.",
+   "spouse": "yoav"
+  },
+  "eitan": {
+   "name": "איתן מילר",
+   "alt": "Eitan Miller",
+   "years": "2008",
+   "living": true,
+   "father": "yoav",
+   "mother": "dorit",
+   "text": "הבן של יואב ודורית {family}.",
+   "sex": "M"
+  },
+  "binyamin_y": {
+   "name": "בנימין מילר",
+   "alt": "Binyamin Miller",
+   "years": "2010",
+   "living": true,
+   "father": "yoav",
+   "mother": "dorit",
+   "text": "הבן של יואב ודורית {family}.",
+   "sex": "M"
+  },
+  "sapir": {
+   "name": "ספיר מילר",
+   "alt": "Sapir Miller",
+   "years": "2012",
+   "living": true,
+   "father": "yoav",
+   "mother": "dorit",
+   "text": "הבת של יואב ודורית {family}.",
+   "sex": "F"
+  },
+  "shoham": {
+   "name": "שהם מילר",
+   "alt": "Shoham Miller",
+   "years": "2014",
+   "living": true,
+   "father": "yoav",
+   "mother": "dorit",
+   "text": "הילד של יואב ודורית {family}."
+  },
+  "ziv": {
+   "name": "זיו מילר",
+   "alt": "Ziv Miller",
+   "years": "2019",
+   "living": true,
+   "father": "yoav",
+   "mother": "dorit",
+   "text": "הילד של יואב ודורית {family}."
+  },
+  "noam": {
+   "name": "נעם מילר",
+   "alt": "Noam Miller",
+   "years": "2021",
+   "living": true,
+   "father": "yoav",
+   "mother": "dorit",
+   "text": "הילד של יואב ודורית {family}."
   }
  },
  "questions": [
