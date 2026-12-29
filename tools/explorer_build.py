@@ -37,7 +37,7 @@ for k,p in P.items():
       "uncertain":p.get('link')=='uncertain',"siblings":p.get('siblings'),"story":conv(p.get('text')),"living":k in living}
 people['yoav']['story']='<p>נקודת ההתחלה של העץ.</p>'
 people['gershon']['story']='<p>נולד ב־30.5.1952. אחיו: מנחם מילר, רפאל מילר, דבורה הורן. <span class="fam">מסורת משפחתית</span></p>'
-people['rachel']['story']='<p>נולדה ב־19.5.1952. אחיה ברוך אברהם וייס חי כל חייו בצפריה ונפטר בערך ב־2024. <span class="fam">מסורת משפחתית</span></p>'
+people['rachel']['story']='<p>נולדה ב־19.5.1952 בספריה. אחיה ברוך אברהם וייס (1946–2025) חי רוב חייו בצפריה ונפטר ב־20.2.2025. <span class="fam">מסורת משפחתית</span></p>'
 
 slots={1:'yoav',2:'gershon',3:'rachel',4:'binyamin',5:'batsheva',6:'alexander',7:'tova',8:'naftali',9:'nechama',10:'gershon_r',11:'dvora',12:'avraham_weiss',13:'hena_handler',14:'bspiegel',15:'dspiegel',16:'raphael',17:'haya',18:'zussman',19:'chana',20:'mordechai',21:'liba',22:'alter_mm',23:'bracha',26:'moshe_handler',27:'lea_handler',28:'eliezer_spiegel',29:'ita_spiegel',30:'israel_mordechai_spiegel',31:'rachel_weisz',32:'nochem',33:'naomi',34:'israel_zalman',35:'esther_hanna',36:'moshe_zussman',37:'batya',38:'yosef_heyman',39:'miryam_heyman',40:'gershon_sofer',41:'batsheva_sofer',42:'moshe_yitzhak',62:'yehuda_weisz'}
 for n,k in slots.items(): people[k]['slot']=n
@@ -114,9 +114,9 @@ docs=[
  dict(id='dova_naftali',img='img/dova_naftali.jpg',kind='תמונה משפחתית',date='שנות ה־60',title='דובה נחמה ונפתלי הרץ עם נכד',src=None,people=['nechama','naftali'],
   text='תמונה מהמחשב של יואב. מי הנער באמצע? עוד לא ידוע.',
   fields=[]),
- dict(id='tova',img='img/tova.jpg',kind='מצבה',date='1996',title='המצבה של סבתא טובה',src='BG_TOVA',people=['tova','bspiegel','dspiegel'],
+ dict(id='tova',img='img/tova.jpg',kind='מצבה',date='1997',title='המצבה של סבתא טובה',src='BG_TOVA',people=['tova','bspiegel','dspiegel'],
   text='בית העלמין האזורי עמק לוד, אחיעזר. על המצבה מונצחים הוריה, אחיה ובתה התינוקת.',
-  fields=[('נוסח','פ"נ אשה יראת אלהים / מאירת פנים וגומלת חסד / טובה שרה וייס / בת ר\' ברוך שפיגל ז"ל / נפ\' י"ב באייר תשנ"ו / לזכר הקדושים / הוריה ר\' ברוך ומרת דבורה / אחיה אליעזר, יהודה לייב ויצחק אייזיק / אחיותיה מינדל וייטו / שנספו בשואה הי"ד / לזכר בתה התינוקת חנה דבורה ז"ל')]),
+  fields=[('נוסח','פ"נ אשה יראת אלהים / מאירת פנים וגומלת חסד / טובה שרה וייס / בת ר\' ברוך שפיגל ז"ל / נפ\' י"ב באייר תשנ"ז / לזכר הקדושים / הוריה ר\' ברוך ומרת דבורה / אחיה אליעזר, יהודה לייב ויצחק אייזיק / אחיותיה מינדל וייטו / שנספו בשואה הי"ד / לזכר בתה התינוקת חנה דבורה ז"ל')]),
  dict(id='batsheva',img='img/batsheva.jpg',kind='מצבה',date='1993',title='המצבה של סבתא בת שבע',src='BG_BATSHEVA',people=['batsheva','gershon_r'],
   text='הר המנוחות, ירושלים.',fields=[('נוסח','בת שבע מילר / בת הקדוש / ר\' גרשון רוקח / נפטרה ביום הושענא רבא תשנ"ד')]),
  dict(id='binyamin',img='img/binyamin.jpg',kind='מצבה',date='2009',title='המצבה של סבא בנימין יצחק',src='BG_BINYAMIN',people=['binyamin','naftali','nechama'],
@@ -181,13 +181,16 @@ events=[
  (1939,'מרדכי ראובן רוקח נפטר','נקבר בהר הזיתים. כרטיס הקבר נותן את שם אביו, גרשון.',['mordechai'],'moo_mordechai','MOO_MORDECHAI','jerusalem'),
  (1940,'אלתר שטיינברג נפטר בירושלים','לפי מאגר הפטירות של ירושלים, 1939–1941. כנראה זה אלתר מנחם מנדל, אביה של דבורה רוקח.',['alter_mm'],None,'IGRA_DEATH_ALTER','jerusalem'),
  (1944,'השואה','אמו של סבא השל, חנה, ואחותו טובה נרצחו באושוויץ, ואחיו אביגדור נספה באוקראינה. הוריה של סבתא טובה, ברוך ודבורה שפיגל, נרצחו באושוויץ עם רוב ילדיהם.',['hena_handler','bspiegel','dspiegel','alexander','tova'],'yv_hena','YV_HENA','auschwitz'),
+ (1946,'ברוך וייס נולד','בקישאוילוק, בנם הבכור של הרשו ובלנקה, שהכירו אחרי המלחמה בסומוטור.',['alexander','tova'],None,'TZAFRIA_HERSHU',None),
  (1948,'גרשון רוקח נהרג','ב־9 ביולי, מאש ירדנית, בדרכו לקבור הרוג. חצי שנה קודם, בינואר, נפטרה אמו ליבע.',['gershon_r','liba'],'gershon_rokach','LAAD_GERSHON','jerusalem'),
+ (1949,'משפחת וייס עולה לארץ','הרשו, בלנקה וברוך עולים מצ\'כוסלובקיה ומתיישבים בבית נטוש בספריה. באותה שנה נולדת חנה דבורה, ש"נעלמה מוויצו" כתינוקת.',['alexander','tova'],None,'TZAFRIA_HERSHU','tzafria'),
  (1952,'גרשון מילר ורחל וייס נולדים','ההורים של יואב: גרשון, נכדם של משפחות מילר ורוקח, ורחל, בתם של השל וטובה וייס.',['gershon','rachel'],None,None,None),
  (1955,'מרדכי שפיגל ממלא דף עד','ביפו, על אביו ברוך. משם עולים שמות ההורים, אליעזר ואיטה.',['bspiegel','tova'],'yv_baruch','YV_BARUCH','telaviv'),
  (1968,'נפתלי הרץ נפטר','בשבת, י"ב בטבת תשכ"ח.',['naftali'],'naftali','BG_NAFTALI','jerusalem'),
  (1993,'בת שבע נפטרה','בהושענא רבה.',['batsheva'],'batsheva','BG_BATSHEVA','jerusalem'),
  (1993,'מרדכי שפיגל ממלא שוב דפי עד','בתל אביב, על אחיו ואחיותיו, על סבתו רחל ועל דודו זכריה. כך נודעו ההורים של דבורה.',['dspiegel','rachel_weisz','israel_mordechai_spiegel'],'yv_rachel','YV_RACHEL_SP','telaviv'),
- (1996,'טובה ויהושע השל וייס נפטרים','בהפרש של שלושה חודשים. שניהם קבורים באחיעזר.',['tova','alexander'],'tova','BG_TOVA','tzafria'),
+ (1996,'יהושע השל וייס נפטר','ב־12 ביולי. קבור באחיעזר.',['alexander'],'heshel','BG_HESHEL','tzafria'),
+ (1997,'טובה וייס נפטרת','ב־19 במאי, כעשרה חודשים אחרי בעלה. קבורה לידו באחיעזר.',['tova'],'tova','BG_TOVA','tzafria'),
  (2009,'בנימין יצחק מילר נפטר','שליח ציבור וקורא בתורה.',['binyamin'],'binyamin','BG_BINYAMIN','jerusalem'),
 ]
 events=[dict(y=y,title=a,text=b,people=c,doc=d,src=e,place=f) for (y,a,b,c,d,e,f) in events]
