@@ -802,12 +802,13 @@
 1 NOTE המצבה בבית העלמין רחובות מזרח: "שרה ספטל (בורדוביץ)", "מפעילי החינוך התורני בבואנוס איירס ארגנטינה", "נפ' כ' כסלו תשכ"ד" (6.12.1963), "הובאה ארצה ע"י משפחתה" בכ' בתמוז תשד"מ (1984). לפי המשפחה, נפטרה במהלך השיט לארץ, כשעלתה עם בנה חיים, אז 
 2 CONC בן 12 בערך (זיכרון משפחתי). איפה נקברה עד 1984 לא ידוע; ב־1984 המשפחה העבירה אותה לרחובות. את ראש המצבה, עם שם האב, לא ראיתי. ב־Geni: נולדה ב־4.1.1915, בת אברהם בורדוביץ' ואיטה בתיה ספטל. שם המשפחה של האם, ספטל, אומר אולי ששרה ולאון היו קרו
 2 CONC בים. ב־Geni תאריך הפטירה 12.6.1963, כנראה היום והחודש התחלפו (6.12). ב־JOWBR היא רשומה פעמיים: בבית הקברות של הקהילה בלה טבלדה, בואנוס איירס, עם תאריך פטירה 6.12.1963, וברחובות, ב־19.7.1984. זה מאשר שנקברה קודם בבואנוס איירס והועברה ב־1984.
-2 CONC  אם נפטרה באונייה, כפי שהמשפחה זוכרת, כנראה זה היה זמן קצר אחרי היציאה מהנמל, וגופתה הוחזרה לקבורה בבואנוס איירס. אפשרות אחרת: נפטרה רגע לפני ההפלגה. לפי יואב, בני הדודים של חיים הם דוד ונחמן בורדוביץ (זיכרון משפחתי): כנראה בנים של אח של שר
-2 CONC ה, שלא רשום ב־Geni.
+2 CONC  אם נפטרה באונייה, כפי שהמשפחה זוכרת, כנראה זה היה זמן קצר אחרי היציאה מהנמל, וגופתה הוחזרה לקבורה בבואנוס איירס. אפשרות אחרת: נפטרה רגע לפני ההפלגה. בבית העלמין רחובות מזרח יש עוד כמה מצבות של בני בורדוביץ' שאביהם "אברהם", כנראה אחיה ואחיו
+2 CONC תיה של שרה (ראו "אחים"). כמו שרה, גם חנה יהודית, אשת אחיה ברוך, "נפטרה בבואנוס איירס" והובאה לרחובות .
 1 SOUR @S127@
 1 SOUR @S126@
 1 SOUR @S135@
 1 SOUR @S136@
+1 SOUR @S140@
 1 FAMS @F22@
 0 @I48@ INDI
 1 NAME אהרן /ספטל/
@@ -1154,6 +1155,39 @@
 2 DATE 2026
 1 FAMC @F22@
 0 @X41@ INDI
+1 NAME ברוך יהודה אריה /בורדוביץ'/
+1 SEX U
+1 DEAT
+2 DATE 1988
+1 NOTE "ב"ר אברהם", נפטר בא' בניסן תשמ"ח (19.3.1988); אשתו חנה יהודית לבית ספר נפטרה בבואנוס איירס ב־1981 וקבורה איתו. בנם נחמן משה, "נולד בבואנוס איירס" ב־31.5.1946, נפטר בשמיני עצרת תשע"ד (2013) בקרני שומרון . לפי יואב, נחמן הוא בן דוד של חיים (
+2 CONC זיכרון משפחתי), ולכן ברוך הוא אחיה של שרה.
+1 SOUR @S140@
+1 SOUR @S139@
+1 SOUR @S144@
+0 @X42@ INDI
+1 NAME נחמה רוטברגר מירקוס, לבית /בורדוביץ'/
+1 SEX U
+1 BIRT
+2 DATE 1918
+1 DEAT
+2 DATE 1992
+1 NOTE בת אברהם בורדוביץ, נפטרה בי' באייר תשנ"ב. כנראה אחות.
+1 SOUR @S141@
+0 @X43@ INDI
+1 NAME יצחק שמחה /בורדוביץ'/
+1 SEX U
+1 DEAT
+2 DATE 2005
+1 NOTE בן אברהם בורדוביץ, נפטר בט' בכסלו תשס"ו (10.12.2005). כנראה אח; אולי אביו של דוד בורדוביץ, בן הדוד השני של חיים.
+1 SOUR @S142@
+0 @X44@ INDI
+1 NAME שלום מאיר /בורדוביץ'/
+1 SEX U
+1 DEAT
+2 DATE 2009
+1 NOTE נפטר ב־28.11.2009, קבור עם חוה רבקה (נפטרה 2012); ברשומה מופיעים האבות אברהם וברוך. אולי אח, נשוי לחוה רבקה בת ברוך; לא ברור.
+1 SOUR @S143@
+0 @X45@ INDI
 1 NAME הרב אברהם /שדמי/
 1 SEX U
 1 BIRT
@@ -1163,7 +1197,7 @@
 1 NOTE ראש ישיבת בית זבול בירושלים, נולד במינסק לרב אריה לייב שדמי ולבתיה לאה; חתנו של הרב יעקב משה חרל"פ.
 1 SOUR @S132@
 1 FAMC @F25@
-0 @X42@ INDI
+0 @X46@ INDI
 1 NAME ר' ישראל /שדמי/
 1 SEX U
 1 DEAT
@@ -1171,15 +1205,15 @@
 1 NOTE קבור בהר הזיתים, "ב"ר אריה לייב שדמי", "פעל רבות להצלת ילדי ישראל לתורה".
 1 SOUR @S133@
 1 FAMC @F25@
-0 @X43@ INDI
+0 @X47@ INDI
 1 NAME משה /שדמי/
 1 SEX U
 1 FAMC @F25@
-0 @X44@ INDI
+0 @X48@ INDI
 1 NAME ברטה ביילה /הרטמן/
 1 SEX U
 1 FAMC @F25@
-0 @X45@ INDI
+0 @X49@ INDI
 1 NAME חנה /דרומי/
 1 SEX U
 1 FAMC @F25@
@@ -1321,15 +1355,20 @@
 1 HUSB @I51@
 1 WIFE @I52@
 1 CHIL @I49@
-1 CHIL @X41@
-1 CHIL @X42@
-1 CHIL @X43@
-1 CHIL @X44@
 1 CHIL @X45@
+1 CHIL @X46@
+1 CHIL @X47@
+1 CHIL @X48@
+1 CHIL @X49@
 0 @S131@ SOUR
 1 ABBR BG_AHARON_SHADMI
 1 TITL BillionGraves: אהרן שדמי, בית העלמין רחובות מזרח (נפטר כ״ד בתשרי תשס״ט, 23.10.2008; אביו אריה לייב)
 1 PUBL https://billiongraves.com/grave/x/20306286
+1 NOTE מצבה
+0 @S140@ SOUR
+1 ABBR BG_BARUCH_BORD
+1 TITL BillionGraves, רחובות מזרח: ברוך יהודה אריה בורדוביץ ב"ר אברהם (נפטר א' בניסן תשמ"ח, 19.3.1988) וחנה יהודית לבית ספר (נפטרה בבואנוס איירס, ה' בכסלו תשמ"ב, 1.12.1981)
+1 PUBL https://billiongraves.com/grave/x/21401264
 1 NOTE מצבה
 0 @S27@ SOUR
 1 ABBR BG_BATSHEVA
@@ -1351,20 +1390,40 @@
 1 TITL BillionGraves: יהושע השל וייס, בית העלמין האזורי עמק לוד (1996)
 1 PUBL https://billiongraves.com/grave/x/22098746?referrer=myheritage
 1 NOTE מצבה
+0 @S139@ SOUR
+1 ABBR BG_NACHMAN_BORD
+1 TITL BillionGraves, רחובות מזרח: נחמן משה בורדוביץ' (1946–2013), בן ברוך יהודה אריה וחנה יהודית
+1 PUBL https://billiongraves.com/grave/x/20424152
+1 NOTE מצבה
 0 @S25@ SOUR
 1 ABBR BG_NAFTALI
 1 TITL BillionGraves: נפתלי הרץ מילר, הר המנוחות (1968)
 1 PUBL https://billiongraves.com/grave/x/20863809?referrer=myheritage
+1 NOTE מצבה
+0 @S141@ SOUR
+1 ABBR BG_NECHAMA_BORD
+1 TITL BillionGraves, רחובות מזרח: נחמה רוטברגר מירקוס (בורדוביץ) בת אברהם (1918–1992)
+1 PUBL https://billiongraves.com/grave/x/20405902
 1 NOTE מצבה
 0 @S127@ SOUR
 1 ABBR BG_SARA_SEFTEL
 1 TITL BillionGraves: שרה ספטל (בורדוביץ), בית העלמין רחובות מזרח (נפטרה כ׳ בכסלו תשכ״ד, 6.12.1963)
 1 PUBL https://billiongraves.com/grave/x/20661245
 1 NOTE מצבה
+0 @S143@ SOUR
+1 ABBR BG_SHALOM_BORD
+1 TITL BillionGraves, רחובות מזרח: שלום מאיר בורדוביץ (נפטר 28.11.2009) וחוה רבקה בורדוביץ (נפטרה 17.1.2012); האבות ברשומה: אברהם וברוך
+1 PUBL https://billiongraves.com/grave/x/20344017
+1 NOTE מצבה
 0 @S29@ SOUR
 1 ABBR BG_TOVA
 1 TITL BillionGraves: טובה שרה וייס (שפיגל), בית העלמין האזורי עמק לוד (1997; בתמלול באתר: 1996)
 1 PUBL https://billiongraves.com/grave/x/22151544?referrer=myheritage
+1 NOTE מצבה
+0 @S142@ SOUR
+1 ABBR BG_YITZHAK_BORD
+1 TITL BillionGraves, רחובות מזרח: יצחק שמחה בורדוביץ בן אברהם (נפטר ט' בכסלו תשס"ו, 10.12.2005)
+1 PUBL https://billiongraves.com/grave/x/20561515
 1 NOTE מצבה
 0 @S94@ SOUR
 1 ABBR CA1916_FREEDMAN
@@ -1791,6 +1850,11 @@
 1 TITL Montefiore censuses, all years, place of birth Vabalninkas (also וואבאלניק, וואבלניק): only two households, both Jerusalem 1875, Kolel Samit-Courland: ID 3598 Abraham Leib HaCohen, 41, arrived 1873; ID 3729 Shimon Cohen, 41, arrived 1863. N
 1 PUBL https://www.montefioreendowment.org.uk/census-search/
 1 NOTE אינדקס / תמליל
+0 @S144@ SOUR
+1 ABBR MH_NACHMAN_BORD
+1 TITL MyHeritage: Nachman Moshe Bordowicz (1946–2013), עץ Bordowicz בניהול Iosi Bordowicz (תקציר בלבד)
+1 PUBL https://www.myheritage.co.il/research/collection/myheritage-family-trees/colid-1?perm_id=T_0fih72f26dbqa2s7_f2n2ajb27dfb670b
+1 NOTE online
 0 @S52@ SOUR
 1 ABBR MOO_GNHERTZ
 1 TITL Mount of Olives grave card 64159: הרב גרשון נפתלי הערץ בן ר' יעקב מקאלוואריע, founder of "חברה דרך החיים" and of the beit midrash "אור החיים"; Perushim burial society; died Adar II, year illegible
