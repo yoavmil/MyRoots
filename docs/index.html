@@ -434,21 +434,21 @@ function drawTl(){
 
 /* ---------- map ---------- */
 let curPlace='jerusalem',mapEU=true,mapV='eu';
-const LAB={kovno:[-12,5,'end'],bykhaw:[12,5,'start'],vabolnik:[-12,5,'end'],vilna:[0,-14,'middle'],vishnyeva:[12,10,'start'],iasi:[12,5,'start'],wegrow:[-12,5,'end'],auschwitz:[-12,5,'end'],homonna:[-12,0,'end'],kisujlak:[-12,16,'end'],dobrony:[14,6,'start'],jerusalem:[12,12,'start'],tzafria:[-12,-4,'end']};
-const LABIL={jerusalem:[8,4,'start'],tzafria:[8,12,'start'],telaviv:[-8,-6,'end']};
+const LAB={kovno:[-12,5,'end'],bykhaw:[12,5,'start'],vabolnik:[-12,5,'end'],vilna:[0,-14,'middle'],vishnyeva:[-10,14,'end'],iasi:[12,5,'start'],wegrow:[-12,5,'end'],auschwitz:[-12,5,'end'],homonna:[-12,0,'end'],kisujlak:[-12,16,'end'],dobrony:[14,6,'start'],jerusalem:[12,12,'start'],tzafria:[-12,-4,'end'],buenosaires:[10,-8,'start'],ternopil:[12,5,'start'],minsk:[12,10,'start'],kedainiai:[0,-12,'middle'],filipow:[-12,0,'end'],ciechanowiec:[12,-4,'start']};
+const LABIL={jerusalem:[8,4,'start'],tzafria:[8,12,'start'],telaviv:[-8,-6,'end'],rehovot:[-8,10,'end']};
 const LABZM={homonna:[0,-12,'middle'],kisujlak:[-10,-10,'end'],somotor:[-4,20,'middle'],biel:[8,-10,'start'],dobrony:[0,-14,'middle'],lucky:[10,16,'start']};
-const EUHIDE=new Set(['somotor','biel','lucky','telaviv']);
+const EUHIDE=new Set(['somotor','biel','lucky','telaviv','rehovot']);
 const VB={eu:null,il:'655 960 120 75',zm:'343 368 40 36'},KK={eu:1,il:6,zm:13};
 function drawMap(){
  const m=D.map,svg=$('#map'),k=KK[mapV];mapEU=mapV==='eu';
  svg.setAttribute('viewBox',VB[mapV]||`0 0 ${m.W} ${m.H}`);svg.setAttribute('direction','ltr');
  const curve=(a,b)=>{const[x1,y1]=m.pts[a],[x2,y2]=m.pts[b];const mx=(x1+x2)/2+(y2-y1)*.12,my=(y1+y2)/2-(x2-x1)*.12;return `M${x1},${y1}Q${mx},${my} ${x2},${y2}`};
- const C=['#a24a2a','#1f6b5e','#4a4f8c','#a07a1c'];
+ const C=['#a24a2a','#1f6b5e','#4a4f8c','#a07a1c','#7a3f7a','#2f6f93'];
  let s=`<defs>${C.map((c,i)=>`<marker id="ar${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="${c}"/></marker>`).join('')}</defs>
  <path class="land" d="${m.land}" style="stroke-width:${.8/k}"/><path class="brd" d="${m.borders}" style="stroke-width:${.6/k};stroke-dasharray:${3/k} ${3/k}"/>`;
  for(const [a,b,c] of D.moves){s+=`<path d="${curve(a,b)}" fill="none" stroke="${c}" stroke-width="${3/k}" stroke-opacity=".85" marker-end="url(#ar${C.indexOf(c)})"/>`}
  for(const [id,p] of Object.entries(D.places)){const [x,y]=m.pts[id];const n=p.people.length;const on=id===curPlace;const r=(5+Math.sqrt(n)*2.5)/k;
-  const L=(mapV==='eu'?LAB:mapV==='il'?LABIL:LABZM)[id]||[12,5,'start'];const showL=mapV==='eu'?!EUHIDE.has(id):mapV==='il'?(id==='jerusalem'||id==='tzafria'||id==='telaviv'):(id in LABZM);
+  const L=(mapV==='eu'?LAB:mapV==='il'?LABIL:LABZM)[id]||[12,5,'start'];const showL=mapV==='eu'?!EUHIDE.has(id):mapV==='il'?(id==='jerusalem'||id==='tzafria'||id==='telaviv'||id==='rehovot'):(id in LABZM);
   s+=`<g class="pt" data-p="${id}" tabindex="0" role="button" aria-label="${esc(p.name)}"><circle cx="${x}" cy="${y}" r="${r}" fill="${on?'var(--acc)':'var(--band)'}" stroke="#fff" stroke-width="${2/k}"/>${showL?`<text x="${x+L[0]/k}" y="${y+L[1]/k}" text-anchor="${L[2]}" font-size="${16/k}" style="stroke-width:${4/k}px">${esc(p.name)}</text>`:''}</g>`}
  svg.innerHTML=s;
  svg.querySelectorAll('[data-p]').forEach(g=>{g.addEventListener('click',()=>{curPlace=g.dataset.p;drawMap()});g.addEventListener('keydown',e=>{if(e.key==='Enter'){curPlace=g.dataset.p;drawMap()}})});

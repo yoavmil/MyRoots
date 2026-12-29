@@ -209,11 +209,21 @@ events=[
  (1997,'טובה וייס נפטרת','ב־19 במאי, כעשרה חודשים אחרי בעלה. קבורה לידו באחיעזר.',['tova'],'tova','BG_TOVA','tzafria'),
  (2009,'בנימין יצחק מילר נפטר','שליח ציבור וקורא בתורה.',['binyamin'],'binyamin','BG_BINYAMIN','jerusalem'),
 ]
+events+=[
+ (1901,'לאון ספטל נולד','בטרנופול, לפי Geni.',['leon_seftel'],None,'GENI_SEFTEL','ternopil'),
+ (1918,'אהרן שדמי נולד','במינסק, בן אריה לייב ובתיה לאה פשדמייסקי.',['aharon_shadmi','aryeh_shadmi','batya_leah_shadmi'],None,'GENI_AHARON_SHADMI','minsk'),
+ (1954,'חיה שדמי נולדת','ברחובות, ב־2 במרץ.',['chaya_tal','aharon_shadmi','miriam_shadmi'],None,'GENI_CHAYA_TAL','rehovot'),
+ (1963,'שרה ספטל נפטרת; חיים עולה','ב־6 בדצמבר. לפי המשפחה, נפטרה בדרך לארץ, באונייה, כשעלתה עם חיים בן ה־12. נקברה בלה טבלדה שבבואנוס איירס.',['sara_seftel','chaim_tal'],None,'JOWBR_SARA_TABLADA','buenosaires'),
+ (1968,'לאון ספטל נפטר','בירושלים, לפי Geni.',['leon_seftel'],None,'GENI_SEFTEL','jerusalem'),
+ (1984,'שרה ספטל מובאת לקבורה ברחובות','"הובאה ארצה ע"י משפחתה", בכ\' בתמוז תשד"מ.',['sara_seftel'],None,'BG_SARA_SEFTEL','rehovot'),
+ (2008,'אהרן שדמי נפטר','ב־23 באוקטובר. קבור ברחובות מזרח.',['aharon_shadmi'],None,'BG_AHARON_SHADMI','rehovot'),
+ (2026,'חיה טל נפטרת','ב־8 בספטמבר. קבורה ברחובות.',['chaya_tal'],None,'GENI_CHAYA_TAL','rehovot'),
+]
 events=[dict(y=y,title=a,text=b,people=c,doc=d,src=e,place=f) for (y,a,b,c,d,e,f) in events]
 events.sort(key=lambda x:x['y'])
 
 places={
- 'jerusalem':dict(name='ירושלים',sub='מאה שערים, הר הזיתים, הר המנוחות',people=['gershon_sofer','mordechai','gershon_r','batsheva','naftali','binyamin','raphael','haya','zussman','liba','gershon']),
+ 'jerusalem':dict(name='ירושלים',sub='מאה שערים, הר הזיתים, הר המנוחות',people=['gershon_sofer','mordechai','gershon_r','batsheva','naftali','binyamin','raphael','haya','zussman','liba','gershon','aryeh_shadmi','batya_leah_shadmi','leon_seftel']),
  'tzafria':dict(name='צפריה ואחיעזר',sub='המושב, ובית העלמין האזורי עמק לוד',people=['alexander','tova','rachel']),
  'iasi':dict(name='יאשי (Iași)',sub='רומניה. מכאן עלה ב־1866 גרשון "סופר", אחד משני המועמדים לאביו של מרדכי ראובן',people=['gershon_sofer','batsheva_sofer']),
  'bykhaw':dict(name='ביחוב (Bykhaw)',sub='בלארוס. מכאן עלה ב־1865 גרשון ב"ר מרדכי, סופר סת"ם בכולל חב"ד: המועמד השני',people=['gershon_sofer']),
@@ -228,10 +238,18 @@ places={
  'biel':dict(name='Biel',sub='Bél שבזמפלין. כאן גרה משפחת ברוך שפיגל מ־1926, ונולדו רוב הילדים',people=['bspiegel','dspiegel','tova']),
  'somotor':dict(name='סומוטור',sub='Somotor, זמפלין. כאן גרו זכריה שפיגל (מ־1922) ואמו רחל',people=['rachel_weisz']),
  'lucky':dict(name='Velike Lučky',sub="ליד מונקאץ'. ביתם של ישראל מרדכי ורחל שפיגל",people=['israel_mordechai_spiegel','rachel_weisz']),
+ 'rehovot':dict(name='רחובות',sub='כאן גרו חיים וחיה טל, הוריה של דורית. בבית העלמין רחובות מזרח קבורים שרה ספטל (הועברה מבואנוס איירס ב־1984), אהרן ומרים מינדל שדמי, וחיה טל',people=['chaim_tal','chaya_tal','dorit','sara_seftel','aharon_shadmi','miriam_shadmi']),
+ 'ternopil':dict(name='טרנופול',sub='גליציה, היום באוקראינה. לפי Geni, כאן נולד לאון ספטל ב־1901; ב־JRI-Poland יש 234 רשומות ספטל מהמחוז',people=['aron_seftel','leon_seftel']),
+ 'buenosaires':dict(name="בואנוס איירס (מחוץ למפה) ←",sub='ארגנטינה (מחוץ למפה). כאן גרה משפחת ספטל; שרה הייתה "מפעילי החינוך התורני", ונקברה ב־1963 בלה טבלדה. משם עלו לארץ, כנראה באוניית צים "תיאודור הרצל"',people=['leon_seftel','sara_seftel','chaim_tal']),
+ 'minsk':dict(name='מינסק',sub='בלארוס. כאן נולדו אהרן שדמי (1918) ואחיו הרב אברהם (1910), ילדי אריה לייב ובתיה לאה פשדמייסקי',people=['aryeh_shadmi','batya_leah_shadmi','aharon_shadmi']),
+ 'filipow':dict(name='פיליפוב',sub='מחוז סובאלק, פולין. לפי Geni, כאן נולד אריה לייב פשדמייסקי ב־1879',people=['aryeh_shadmi']),
+ 'kedainiai':dict(name='קדאינייאי (קיידאן)',sub='ליטא. לפי Geni, כאן נולדה בתיה לאה בנימינוביץ ב־1882',people=['batya_leah_shadmi']),
+ 'ciechanowiec':dict(name='צ\'כנוביץ (Ciechanowiec)',sub='ליד ביאליסטוק. לפי Geni, מכאן ברוך גוטרמן, אביה של מרים מינדל',people=['miriam_shadmi']),
  'auschwitz':dict(name='אושוויץ',sub='כאן נרצחו בני משפחות וייס ושפיגל, 1944',people=['hena_handler','bspiegel','dspiegel']),
 }
-moves=[('iasi','jerusalem','#a24a2a','1866?'),('bykhaw','jerusalem','#a24a2a','1865?'),('vabolnik','jerusalem','#1f6b5e','1874–1881'),('vilna','jerusalem','#1f6b5e',''),('vishnyeva','jerusalem','#1f6b5e',''),('kisujlak','tzafria','#4a4f8c',''),('dobrony','tzafria','#a07a1c',''),('biel','dobrony','#a07a1c','')]
+moves=[('iasi','jerusalem','#a24a2a','1866?'),('bykhaw','jerusalem','#a24a2a','1865?'),('vabolnik','jerusalem','#1f6b5e','1874–1881'),('vilna','jerusalem','#1f6b5e',''),('vishnyeva','jerusalem','#1f6b5e',''),('kisujlak','tzafria','#4a4f8c',''),('dobrony','tzafria','#a07a1c',''),('biel','dobrony','#a07a1c',''),('ternopil','buenosaires','#7a3f7a',''),('buenosaires','rehovot','#7a3f7a','1963'),('filipow','minsk','#2f6f93',''),('kedainiai','minsk','#2f6f93',''),('minsk','jerusalem','#2f6f93','')]
 m=json.load(open(os.path.join(ROOT,'research/map.json')))
+m['pts'].update({"rehovot": [718.7, 1005.9], "ternopil": [460.6, 348.8], "minsk": [515.9, 152.6], "filipow": [379.0, 139.3], "kedainiai": [415.2, 85.7], "ciechanowiec": [374.0, 209.6], "buenosaires": [14.0, 1088.0]})
 data=dict(people=people,sources=sources,docs=docs,events=events,places=places,moves=moves,map=m,basis_labels=t.get('basis_labels',{}),hypotheses=t.get('hypotheses',[]),ruled_out=t.get('ruled_out',[]))
 links={}
 for l in t.get('links',[]):
