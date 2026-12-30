@@ -53,6 +53,15 @@ section.view{display:none}section.view.on{display:block}
 
 <style>
 .treewrap{overflow-x:auto}
+.zhost{position:relative}
+.zctl{position:absolute;top:8px;left:8px;display:flex;flex-direction:column;gap:6px;z-index:2}
+.zctl button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 20px/1 Assistant,Arial,sans-serif;cursor:pointer;box-shadow:0 1px 3px #0002}
+.zctl button:hover{border-color:var(--acc)}
+svg.zoomable{touch-action:pan-y;cursor:grab;user-select:none}
+svg.zoomable.zin{touch-action:none}
+svg.zoomable.dragging{cursor:grabbing}
+.zhint{font-size:13px;color:var(--mute);margin:4px 0 0}
+
 #fan{width:100%;min-width:760px;height:auto;display:block}
 #fan .seg{cursor:pointer;transition:opacity .15s}
 #fan .seg:hover{opacity:.8}
@@ -280,6 +289,32 @@ function route(){const h=(location.hash||'#tree').slice(1);const v=VIEWS.include
  if(v!=='tree'&&typeof closePerson==='function')closePerson();}
 addEventListener('hashchange',route);
 
+
+/* ---------- zoom & pan ---------- */
+function makeZoom(svg,getBase,apply){
+ const host=document.createElement('div');host.className='zhost';svg.parentNode.insertBefore(host,svg);host.appendChild(svg);
+ const ctl=document.createElement('div');ctl.className='zctl';ctl.innerHTML='<button type="button" aria-label="הגדלה">+</button><button type="button" aria-label="הקטנה">−</button><button type="button" aria-label="איפוס" style="font-size:16px">⟲</button>';host.appendChild(ctl);
+ svg.classList.add('zoomable');
+ let vb=null;const base=()=>getBase();
+ const cur=()=>vb||base();
+ const clamp=v=>{const b=base();let w=Math.min(b[2],Math.max(b[2]/12,v[2]));let h=w*b[3]/b[2];let x=Math.min(b[0]+b[2]-w,Math.max(b[0],v[0]));let y=Math.min(b[1]+b[3]-h,Math.max(b[1],v[1]));return [x,y,w,h]};
+ const set=v=>{v=clamp(v);const b=base();vb=(Math.abs(v[2]-b[2])<1e-6)?null:v;svg.classList.toggle('zin',!!vb);apply(cur(),b[2]/cur()[2])};
+ const toUser=(cx,cy)=>{const r=svg.getBoundingClientRect();const v=cur();const sc=Math.min(r.width/v[2],r.height/v[3]);const ox=(r.width-v[2]*sc)/2,oy=(r.height-v[3]*sc)/2;return [v[0]+(cx-r.left-ox)/sc,v[1]+(cy-r.top-oy)/sc,sc]};
+ const zoomAt=(f,cx,cy)=>{const v=cur();let ux,uy;if(cx==null){ux=v[0]+v[2]/2;uy=v[1]+v[3]/2}else[ux,uy]=toUser(cx,cy);const w=v[2]/f,h=v[3]/f;set([ux-(ux-v[0])/f,uy-(uy-v[1])/f,w,h])};
+ ctl.children[0].onclick=()=>zoomAt(1.6);ctl.children[1].onclick=()=>zoomAt(1/1.6);ctl.children[2].onclick=()=>set(base());
+ svg.addEventListener('wheel',e=>{if(!vb&&e.deltaY>0)return;e.preventDefault();zoomAt(Math.exp(-e.deltaY*0.0018),e.clientX,e.clientY)},{passive:false});
+ svg.addEventListener('dblclick',e=>{e.preventDefault();zoomAt(2,e.clientX,e.clientY)});
+ const ptrs=new Map();let moved=0,startD=0,startV=null,startMid=null,last=null;
+ svg.addEventListener('pointerdown',e=>{ptrs.set(e.pointerId,[e.clientX,e.clientY]);moved=0;last=[e.clientX,e.clientY];if(ptrs.size===2){const p=[...ptrs.values()];startD=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]);startV=cur();startMid=[(p[0][0]+p[1][0])/2,(p[0][1]+p[1][1])/2]}});
+ svg.addEventListener('pointermove',e=>{if(!ptrs.has(e.pointerId))return;ptrs.set(e.pointerId,[e.clientX,e.clientY]);
+  if(ptrs.size===2&&startD){const p=[...ptrs.values()];const d=Math.hypot(p[0][0]-p[1][0],p[0][1]-p[1][1]);const f=d/startD;const keep=vb;vb=startV;const [ux,uy]=toUser(startMid[0],startMid[1]);vb=keep;const w=startV[2]/f,h=startV[3]/f;set([ux-(ux-startV[0])/f,uy-(uy-startV[1])/f,w,h]);moved=99;e.preventDefault();return}
+  if(ptrs.size===1&&vb){const dx=e.clientX-last[0],dy=e.clientY-last[1];moved+=Math.abs(dx)+Math.abs(dy);if(moved>4){if(!svg.hasPointerCapture(e.pointerId))svg.setPointerCapture(e.pointerId);svg.classList.add('dragging');const sc=toUser(0,0)[2];const v=cur();set([v[0]-dx/sc,v[1]-dy/sc,v[2],v[3]])}last=[e.clientX,e.clientY]}});
+ const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)startD=0;svg.classList.remove('dragging')};
+ svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+ svg.addEventListener('click',e=>{if(moved>4){e.stopPropagation();e.preventDefault();moved=0}},true);
+ return {reset:()=>{vb=null;svg.classList.remove('zin')},get:()=>vb};
+}
+let fanZoom=null,mapZoom=null;
 /* ---------- who am I ---------- */
 const DEF='yoav';let ME=DEF;
 try{const u=new URLSearchParams(location.search).get('me');ME=u||localStorage.getItem('me')||DEF}catch(e){}
@@ -313,7 +348,7 @@ function kin(e,k){
  const ks=spouseOf(k);if(ks){const r3=blood(e,ks);if(r3&&r3.pu)return{label:G(k,'בעלה','אשתו','בן/בת הזוג')+' של '+nm1(ks)+` (${kin(e,ks).label})`,path:''}}
  return{label:'לא נמצא קשר בעץ',path:''}}
 function ahn(e){const m={};const go=(k,n)=>{if(!k||!D.people[k]||n>=128)return;m[n]=k;const p=D.people[k];go(p.father,2*n);go(p.mother,2*n+1)};go(e,1);return m}
-function setMe(k,push=true){if(!D.people[k])k=D.people[DEF]?DEF:'yoav';ME=k;try{localStorage.setItem('me',k)}catch(e){}
+function setMe(k,push=true){if(fanZoom)fanZoom.reset();if(!D.people[k])k=D.people[DEF]?DEF:'yoav';ME=k;try{localStorage.setItem('me',k)}catch(e){}
  if(push){try{const u=new URL(location.href);if(k===DEF)u.searchParams.delete('me');else u.searchParams.set('me',k);history.replaceState(null,'',u)}catch(e){}}
  const sel=$('#mesel');if(sel)sel.value=k;$('#meback').hidden=k===DEF;
  const anc=Object.keys(ahn(k)).length-1;$('#mecap').textContent=anc?`${anc} אבות ואמהות בעץ`:'אין בעץ הורים של '+nm1(k)+' עדיין';
@@ -356,6 +391,8 @@ function drawFan(){
  const yo=D.people[ME];
  out+=`<path class="seg" data-k="${ME}" tabindex="0" role="button" aria-label="${esc(yo.name)}" d="M${cx-78},${cy}A78,78 0 0 1 ${cx+78},${cy}Z" fill="var(--acc)"/><text x="${cx}" y="${cy-28}" text-anchor="middle" font-size="${Math.min(22,130/(nm1(ME).length*.6))}" font-weight="700" style="fill:#fff">${esc(nm1(ME))}</text>`;
  svg.innerHTML=out;fixBidi(svg);
+ if(!fanZoom)fanZoom=makeZoom(svg,()=>[0,0,1160,610],v=>svg.setAttribute('viewBox',v.join(' ')));
+ svg.setAttribute('viewBox',(fanZoom.get()||[0,0,1160,610]).join(' '));
  svg.setAttribute('aria-label',`תרשים מניפה: האבות והאמהות של ${yo.name}`);
  svg.querySelectorAll('[data-k]').forEach(el=>{el.addEventListener('click',()=>openPerson(el.dataset.k));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPerson(el.dataset.k)}})});
  $('#legend').innerHTML=Object.entries(BRN).map(([b,n])=>`<span class="chip"><i style="background:${col(b)}"></i>קו ${n}</span>`).join('');
@@ -440,15 +477,17 @@ const LABZM={homonna:[0,-12,'middle'],kisujlak:[-10,-10,'end'],somotor:[-4,20,'m
 const EUHIDE=new Set(['somotor','biel','lucky','telaviv','rehovot']);
 const VB={eu:null,il:'655 960 120 75',zm:'343 368 40 36'},KK={eu:1,il:6,zm:13};
 function drawMap(){
- const m=D.map,svg=$('#map'),k=KK[mapV];mapEU=mapV==='eu';
- svg.setAttribute('viewBox',VB[mapV]||`0 0 ${m.W} ${m.H}`);svg.setAttribute('direction','ltr');
+ const m=D.map,svg=$('#map');const baseVB=()=>(VB[mapV]||`0 0 ${m.W} ${m.H}`).split(' ').map(Number);
+ if(!mapZoom)mapZoom=makeZoom(svg,baseVB,()=>drawMap());
+ const zv=mapZoom.get(),bv=baseVB(),zf=zv?bv[2]/zv[2]:1,k=KK[mapV]*zf;mapEU=mapV==='eu';
+ svg.setAttribute('viewBox',(zv||bv).join(' '));svg.setAttribute('direction','ltr');
  const curve=(a,b)=>{const[x1,y1]=m.pts[a],[x2,y2]=m.pts[b];const mx=(x1+x2)/2+(y2-y1)*.12,my=(y1+y2)/2-(x2-x1)*.12;return `M${x1},${y1}Q${mx},${my} ${x2},${y2}`};
  const C=['#a24a2a','#1f6b5e','#4a4f8c','#a07a1c','#7a3f7a','#2f6f93'];
  let s=`<defs>${C.map((c,i)=>`<marker id="ar${i}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0L10,5L0,10z" fill="${c}"/></marker>`).join('')}</defs>
  <path class="land" d="${m.land}" style="stroke-width:${.8/k}"/><path class="brd" d="${m.borders}" style="stroke-width:${.6/k};stroke-dasharray:${3/k} ${3/k}"/>`;
  for(const [a,b,c] of D.moves){s+=`<path d="${curve(a,b)}" fill="none" stroke="${c}" stroke-width="${3/k}" stroke-opacity=".85" marker-end="url(#ar${C.indexOf(c)})"/>`}
  for(const [id,p] of Object.entries(D.places)){const [x,y]=m.pts[id];const n=p.people.length;const on=id===curPlace;const r=(5+Math.sqrt(n)*2.5)/k;
-  const L=(mapV==='eu'?LAB:mapV==='il'?LABIL:LABZM)[id]||[12,5,'start'];const showL=mapV==='eu'?!EUHIDE.has(id):mapV==='il'?(id==='jerusalem'||id==='tzafria'||id==='telaviv'||id==='rehovot'):(id in LABZM);
+  const L=(mapV==='eu'?LAB:mapV==='il'?LABIL:LABZM)[id]||[12,5,'start'];const showL=zf>=2.5?true:mapV==='eu'?!EUHIDE.has(id):mapV==='il'?(id==='jerusalem'||id==='tzafria'||id==='telaviv'||id==='rehovot'):(id in LABZM);
   s+=`<g class="pt" data-p="${id}" tabindex="0" role="button" aria-label="${esc(p.name)}"><circle cx="${x}" cy="${y}" r="${r}" fill="${on?'var(--acc)':'var(--band)'}" stroke="#fff" stroke-width="${2/k}"/>${showL?`<text x="${x+L[0]/k}" y="${y+L[1]/k}" text-anchor="${L[2]}" font-size="${16/k}" style="stroke-width:${4/k}px">${esc(p.name)}</text>`:''}</g>`}
  svg.innerHTML=s;
  svg.querySelectorAll('[data-p]').forEach(g=>{g.addEventListener('click',()=>{curPlace=g.dataset.p;drawMap()});g.addEventListener('keydown',e=>{if(e.key==='Enter'){curPlace=g.dataset.p;drawMap()}})});
@@ -458,7 +497,7 @@ function drawMap(){
  fixBidi($('#placebox'));bindOpen($('#placebox'));
  $('#placebox').querySelectorAll('[data-y]').forEach(b=>b.addEventListener('click',()=>{location.hash='#timeline'}));
 }
-$('#zEu').addEventListener('click',()=>{mapV='eu';drawMap()});$('#zIl').addEventListener('click',()=>{mapV='il';curPlace='tzafria';drawMap()});$('#zZm').addEventListener('click',()=>{mapV='zm';curPlace='biel';drawMap()});
+$('#zEu').addEventListener('click',()=>{mapV='eu';mapZoom&&mapZoom.reset();drawMap()});$('#zIl').addEventListener('click',()=>{mapV='il';mapZoom&&mapZoom.reset();curPlace='tzafria';drawMap()});$('#zZm').addEventListener('click',()=>{mapV='zm';mapZoom&&mapZoom.reset();curPlace='biel';drawMap()});
 
 const bt=b=>b?`<span class="bt bt-${b}">${esc((D.basis_labels||{})[b]||b)}</span>`:'';
 /* ---------- story ---------- */
