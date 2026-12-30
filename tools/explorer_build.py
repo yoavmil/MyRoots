@@ -211,7 +211,13 @@ events=[
 ]
 events+=[
  (1901,'לאון ספטל נולד','בטרנופול, לפי Geni.',['leon_seftel'],None,'GENI_SEFTEL','ternopil'),
+ (1852,'משה אהרן פשדמייסקי נולד','בפיליפוב, מחוז סובאלק (לפי Geni).',['moshe_aharon_psh'],None,'GENI_SHADMI_TREE','filipow'),
+ (1879,'אריה לייב פשדמייסקי נולד','בפיליפוב (לפי Geni).',['aryeh_shadmi','moshe_aharon_psh'],None,'GENI_AHARON_SHADMI','filipow'),
+ (1882,'בתיה לאה בנימינוביץ נולדת','בקדאינייאי, ב־30 בדצמבר (לפי Geni).',['batya_leah_shadmi','israel_binyaminowitz','sarah_esther_lipman'],None,'GENI_AHARON_SHADMI','kedainiai'),
+ (1910,'משפחת פשדמייסקי עוברת למינסק','משה, הבכור, נולד ב־1909 בקדאינייאי; האחים הבאים כבר במינסק (לפי Geni והמכלול).',['aryeh_shadmi','batya_leah_shadmi'],None,'HAMICHLOL_AVRAHAM_SHADMI','minsk'),
  (1918,'אהרן שדמי נולד','במינסק, בן אריה לייב ובתיה לאה פשדמייסקי.',['aharon_shadmi','aryeh_shadmi','batya_leah_shadmi'],None,'GENI_AHARON_SHADMI','minsk'),
+ (1972,'אריה לייב שדמי נפטר','בד\' בניסן תשל"ב; קבור בחלקה המשפחתית בהר הזיתים (לפי Geni).',['aryeh_shadmi'],None,'GENI_AHARON_SHADMI','jerusalem'),
+ (1974,'בתיה לאה שדמי נפטרת','בי"א בשבט תשל"ד; קבורה לצד בעלה בהר הזיתים (לפי Geni).',['batya_leah_shadmi'],None,'GENI_AHARON_SHADMI','jerusalem'),
  (1954,'חיה שדמי נולדת','ברחובות, ב־2 במרץ.',['chaya_tal','aharon_shadmi','miriam_shadmi'],None,'GENI_CHAYA_TAL','rehovot'),
  (1963,'שרה ספטל נפטרת; חיים עולה','ב־6 בדצמבר. לפי המשפחה, נפטרה בדרך לארץ, באונייה, כשעלתה עם חיים בן ה־12. נקברה בלה טבלדה שבבואנוס איירס.',['sara_seftel','chaim_tal'],None,'JOWBR_SARA_TABLADA','buenosaires'),
  (1968,'לאון ספטל נפטר','בירושלים, לפי Geni.',['leon_seftel'],None,'GENI_SEFTEL','jerusalem'),
@@ -242,14 +248,16 @@ places={
  'ternopil':dict(name='טרנופול',sub='גליציה, היום באוקראינה. לפי Geni, כאן נולד לאון ספטל ב־1901; ב־JRI-Poland יש 234 רשומות ספטל מהמחוז',people=['aron_seftel','leon_seftel']),
  'buenosaires':dict(name="בואנוס איירס (מחוץ למפה) ←",sub='ארגנטינה (מחוץ למפה). כאן גרה משפחת ספטל; שרה הייתה "מפעילי החינוך התורני", ונקברה ב־1963 בלה טבלדה. משם עלו לארץ, כנראה באוניית צים "תיאודור הרצל"',people=['leon_seftel','sara_seftel','chaim_tal']),
  'minsk':dict(name='מינסק',sub='בלארוס. כאן נולדו אהרן שדמי (1918) ואחיו הרב אברהם (1910), ילדי אריה לייב ובתיה לאה פשדמייסקי',people=['aryeh_shadmi','batya_leah_shadmi','aharon_shadmi','israel_binyaminowitz']),
+ 'seta':dict(name='שטה (Šėta)',sub='ליטא, ליד קדאינייאי. לפי Geni, כאן נולד ישראל הכהן בנימינוביץ ב־1851, אביה של בתיה לאה שדמי; הוא נפטר במינסק ב־1923',people=['israel_binyaminowitz','michel_binyaminowitz']),
+ 'boston':dict(name="בוסטון (מחוץ למפה) ←",sub='ארצות הברית. לפי Geni, כאן נפטרה ב־1949 שרה אסתר בנימינוביץ לבית ליפמן מקדאינייאי, אמה של בתיה לאה שדמי',people=['sarah_esther_lipman']),
  'filipow':dict(name='פיליפוב',sub='מחוז סובאלק, פולין. לפי Geni, כאן נולד אריה לייב פשדמייסקי ב־1879',people=['aryeh_shadmi','moshe_aharon_psh','avraham_psh']),
  'kedainiai':dict(name='קדאינייאי (קיידאן)',sub='ליטא. לפי Geni, כאן נולדה בתיה לאה בנימינוביץ ב־1882',people=['batya_leah_shadmi','sarah_esther_lipman','yehuda_leib_lipman','beyla_salzberg','israel_binyaminowitz']),
  'ciechanowiec':dict(name='צ\'כנוביץ (Ciechanowiec)',sub='ליד ביאליסטוק. לפי Geni, מכאן ברוך גוטרמן, אביה של מרים מינדל',people=['miriam_shadmi','baruch_gutterman','batya_gutterman']),
  'auschwitz':dict(name='אושוויץ',sub='כאן נרצחו בני משפחות וייס ושפיגל, 1944',people=['hena_handler','bspiegel','dspiegel']),
 }
-moves=[('iasi','jerusalem','#a24a2a','1866?'),('bykhaw','jerusalem','#a24a2a','1865?'),('vabolnik','jerusalem','#1f6b5e','1874–1881'),('vilna','jerusalem','#1f6b5e',''),('vishnyeva','jerusalem','#1f6b5e',''),('kisujlak','tzafria','#4a4f8c',''),('dobrony','tzafria','#a07a1c',''),('biel','dobrony','#a07a1c',''),('ternopil','buenosaires','#7a3f7a',''),('buenosaires','rehovot','#7a3f7a','1963'),('filipow','minsk','#2f6f93',''),('kedainiai','minsk','#2f6f93',''),('minsk','jerusalem','#2f6f93','')]
+moves=[('iasi','jerusalem','#a24a2a','1866?'),('bykhaw','jerusalem','#a24a2a','1865?'),('vabolnik','jerusalem','#1f6b5e','1874–1881'),('vilna','jerusalem','#1f6b5e',''),('vishnyeva','jerusalem','#1f6b5e',''),('kisujlak','tzafria','#4a4f8c',''),('dobrony','tzafria','#a07a1c',''),('biel','dobrony','#a07a1c',''),('ternopil','buenosaires','#7a3f7a',''),('buenosaires','rehovot','#7a3f7a','1963'),('filipow','minsk','#2f6f93',''),('kedainiai','minsk','#2f6f93',''),('minsk','jerusalem','#2f6f93',''),('seta','minsk','#2f6f93',''),('kedainiai','boston','#2f6f93','')]
 m=json.load(open(os.path.join(ROOT,'research/map.json')))
-m['pts'].update({"rehovot": [718.7, 1005.9], "ternopil": [460.6, 348.8], "minsk": [515.9, 152.6], "filipow": [379.0, 139.3], "kedainiai": [415.2, 85.7], "ciechanowiec": [374.0, 209.6], "buenosaires": [14.0, 1088.0]})
+m['pts'].update({"rehovot": [718.7, 1005.9], "ternopil": [460.6, 348.8], "minsk": [515.9, 152.6], "filipow": [379.0, 139.3], "kedainiai": [415.2, 85.7], "ciechanowiec": [374.0, 209.6], "buenosaires": [14.0, 1088.0], "seta": [423.8, 86.1], "boston": [14.0, 40.0]})
 data=dict(people=people,sources=sources,docs=docs,events=events,places=places,moves=moves,map=m,basis_labels=t.get('basis_labels',{}),hypotheses=t.get('hypotheses',[]),ruled_out=t.get('ruled_out',[]))
 links={}
 for l in t.get('links',[]):
