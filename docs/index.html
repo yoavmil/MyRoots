@@ -78,7 +78,7 @@ svg.zoomable.dragging{cursor:grabbing}
 </style>
 <section class="view" id="v-tree">
 <div class="mebar"><label for="mesel">מי את/ה?</label><select id="mesel"></select><button id="meback" class="chip" hidden>חזרה ליואב</button><span id="mecap"></span></div>
-<p class="lede" id="melede">לחצו על אדם כדי לפתוח את הסיפור שלו, את המשפחה ואת המקורות. במרכז מי שבחרתם, ומשם אחורה: הורים, סבים וסבי־סבים. בכל אדם כתוב מה הוא בשבילכם.</p>
+<p class="lede" id="melede">לחצו על אדם כדי לפתוח את הסיפור שלו, את המשפחה ואת המקורות. במרכז מי שבחרתם: למעלה האבות (הורים, סבים וסבי־סבים), ולמטה הצאצאים (ילדים, נכדים ונינים). בכל אדם כתוב מה הוא בשבילכם.</p>
 <div class="treewrap"><svg id="fan" viewBox="0 0 1160 610" role="img" aria-label="תרשים מניפה של שישה דורות"></svg></div>
 <div class="legend" id="legend"></div>
 <div class="keyrow"><span><b style="background:var(--miller)"></b>מאושר במסמך</span><span><b style="background:var(--miller);opacity:.6"></b>חזק: כמה מקורות מתאימים</span><span><b style="border:2px dashed var(--miller);background:transparent"></b>רמז: עץ מקוון בלבד</span><span><b style="background:var(--soft);border:1px solid var(--line)"></b>לא ידוע עדיין</span></div>
@@ -388,12 +388,32 @@ function drawFan(){
   else{let rot=-deg;if(deg>90)rot=180-deg;const room=ring-10;const thick=rm*span;const fs=Math.min(g===3?14:g===4?13:12.5,room/(p.name.length*.56),thick*.8);
    out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="${g>=5?0:-3}">${nm}</text>${g<5&&yr?`<text text-anchor="middle" font-size="11" y="11" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
  }
+ /* descendants: the lower half */
+ const kidsOf=k=>Object.keys(D.people).filter(c=>D.people[c].father===k||D.people[c].mother===k).sort((a,b)=>(parseInt(D.people[a].years)||9999)-(parseInt(D.people[b].years)||9999));
+ const DMAX=4,leaves=(k,d)=>{const ks=d<DMAX?kidsOf(k):[];return ks.length?ks.reduce((t,c)=>t+leaves(c,d+1),0):1};
+ let dDepth=0;const RD=g=>78+92*g;
+ const drawDesc=(k,d,a0,a1)=>{const ks=d<DMAX?kidsOf(k):[];if(!ks.length)return;const tot=ks.reduce((t,c)=>t+leaves(c,d+1),0);let a=a0;
+  for(const c of ks){const w=(a1-a0)*leaves(c,d+1)/tot,b=a+w,g=d+1;dDepth=Math.max(dDepth,g);const r0=RD(g-1),r1=RD(g),p=D.people[c];
+   const [x0,y0]=pol(r1,a),[x1,y1]=pol(r1,b),[x2,y2]=pol(r0,b),[x3,y3]=pol(r0,a);
+   const big=(b-a)>Math.PI?1:0;
+   const dd=`M${x0},${y0}A${r1},${r1} 0 ${big} 0 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 ${big} 1 ${x3},${y3}Z`;
+   const b0=p.line||null;let fill=b0?col(b0):'var(--band)',op=p.living?.3:.85;
+   const rel=kin(ME,c).label;
+   out+=`<path class="seg" d="${dd}" fill="${fill}" fill-opacity="${op}" stroke="var(--bg)" stroke-width="2" data-k="${c}" tabindex="0" role="button" aria-label="${esc(p.name+', '+rel)}"><title>${esc(p.name+' · '+rel)}</title></path>`;
+   const am=(a+b)/2,rm=(r0+r1)/2,[tx,ty]=pol(rm,am),deg=am*180/Math.PI,arc=rm*(b-a),ring=r1-r0,fc=op>.5?'#fff':'var(--ink)';
+   const nm=esc(nm1(c)),yr=esc(p.years||'');
+   if(arc>=ring*.9){const rot=270-deg;const fs=Math.min(17,arc/(nm1(c).length*.6),ring*.3);out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="-2">${nm}</text>${yr?`<text text-anchor="middle" font-size="${Math.min(12,fs*.8)}" y="${fs*.9}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
+   else{let rot=-deg;if(deg>270)rot=360-deg;else rot=180-deg;const fs=Math.min(14,(ring-10)/(nm1(c).length*.56),arc*.75);out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" dominant-baseline="middle" font-size="${fs}" font-weight="700" style="fill:${fc}">${nm}</text></g>`}
+   drawDesc(c,g,a,b);a=b}};
+ drawDesc(ME,0,Math.PI,2*Math.PI);
  const yo=D.people[ME];
- out+=`<path class="seg" data-k="${ME}" tabindex="0" role="button" aria-label="${esc(yo.name)}" d="M${cx-78},${cy}A78,78 0 0 1 ${cx+78},${cy}Z" fill="var(--acc)"/><text x="${cx}" y="${cy-28}" text-anchor="middle" font-size="${Math.min(22,130/(nm1(ME).length*.6))}" font-weight="700" style="fill:#fff">${esc(nm1(ME))}</text>`;
+ out+=`<path class="seg" data-k="${ME}" tabindex="0" role="button" aria-label="${esc(yo.name)}" d="${dDepth?`M${cx-78},${cy}A78,78 0 1 1 ${cx+78},${cy}A78,78 0 1 1 ${cx-78},${cy}Z`:`M${cx-78},${cy}A78,78 0 0 1 ${cx+78},${cy}Z`}" fill="var(--acc)"/><text x="${cx}" y="${dDepth?cy+7:cy-28}" text-anchor="middle" font-size="${Math.min(22,130/(nm1(ME).length*.6))}" font-weight="700" style="fill:#fff">${esc(nm1(ME))}</text>`;
+ if(dDepth)out+=`<text x="1150" y="${cy+26}" text-anchor="start" font-size="16" style="fill:var(--mute)">למעלה: אבות ↑</text><text x="1150" y="${cy+48}" text-anchor="start" font-size="16" style="fill:var(--mute)">למטה: צאצאים ↓</text>`;
  svg.innerHTML=out;fixBidi(svg);
- if(!fanZoom)fanZoom=makeZoom(svg,()=>[0,0,1160,610],v=>svg.setAttribute('viewBox',v.join(' ')));
- svg.setAttribute('viewBox',(fanZoom.get()||[0,0,1160,610]).join(' '));
- svg.setAttribute('aria-label',`תרשים מניפה: האבות והאמהות של ${yo.name}`);
+ window.fanBase=[0,0,1160,dDepth?Math.max(610,cy+RD(dDepth)+12):610];
+ if(!fanZoom)fanZoom=makeZoom(svg,()=>window.fanBase,v=>svg.setAttribute('viewBox',v.join(' ')));
+ fanZoom.reset();svg.setAttribute('viewBox',window.fanBase.join(' '));
+ svg.setAttribute('aria-label',`אילן יוחסין: האבות והאמהות של ${yo.name} למעלה, והצאצאים למטה`);
  svg.querySelectorAll('[data-k]').forEach(el=>{el.addEventListener('click',()=>openPerson(el.dataset.k));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPerson(el.dataset.k)}})});
  $('#legend').innerHTML=Object.entries(BRN).map(([b,n])=>`<span class="chip"><i style="background:${col(b)}"></i>קו ${n}</span>`).join('');
 }
