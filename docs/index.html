@@ -367,7 +367,9 @@ function fillMe(){const P=D.people,sel=$('#mesel');
 function drawFan(){
  const svg=$('#fan'),cx=580,cy=592;
  const bySlot=ahn(ME);const maxN=Math.max(...Object.keys(bySlot).map(Number));const maxG=Math.min(6,Math.max(3,Math.floor(Math.log2(maxN))));
- const R=[0,78];for(let g=2;g<=maxG+1;g++)R.push(78+(575-78)*(g-1)/maxG);
+ const _kids=k=>Object.keys(D.people).filter(c=>D.people[c].father===k||D.people[c].mother===k),_dep=(k,d)=>d>=4?d:Math.max(d,..._kids(k).map(c=>_dep(c,d+1)));
+ const RW=(575-78)/Math.max(maxG,_dep(ME,0));
+ const R=[0,78];for(let g=2;g<=maxG+1;g++)R.push(78+RW*(g-1));
  const pol=(r,a)=>[cx+r*Math.cos(a),cy-r*Math.sin(a)];
  let out='';
  for(let n=2;n<2**(maxG+1);n++){
@@ -392,26 +394,27 @@ function drawFan(){
  /* descendants: the lower half */
  const kidsOf=k=>Object.keys(D.people).filter(c=>D.people[c].father===k||D.people[c].mother===k).sort((a,b)=>SK(a)-SK(b));
  const DMAX=4,leaves=(k,d)=>{const ks=d<DMAX?kidsOf(k):[];return ks.length?ks.reduce((t,c)=>t+leaves(c,d+1),0):1};
- let dDepth=0;const RD=g=>78+92*g;
- const drawDesc=(k,d,a0,a1)=>{const ks=d<DMAX?kidsOf(k):[];if(!ks.length)return;const tot=ks.reduce((t,c)=>t+leaves(c,d+1),0);let a=a0;
-  for(const c of ks){const w=(a1-a0)*leaves(c,d+1)/tot,b=a+w,g=d+1;dDepth=Math.max(dDepth,g);const r0=RD(g-1),r1=RD(g),p=D.people[c];
+ let dDepth=0;const RD=g=>78+RW*g;
+ const DPAL=['#c0395f','#5f8f22','#e58a1c','#1aa0c8','#b347c4','#7b5a45'];
+ const drawDesc=(k,d,a0,a1,br)=>{const ks=d<DMAX?kidsOf(k):[];if(!ks.length)return;const tot=ks.reduce((t,c)=>t+leaves(c,d+1),0);let a=a0;
+  let bi=0;for(const c of ks){const bc=d===0?DPAL[bi++%DPAL.length]:br;const w=(a1-a0)*leaves(c,d+1)/tot,b=a+w,g=d+1;dDepth=Math.max(dDepth,g);const r0=RD(g-1),r1=RD(g),p=D.people[c];
    const [x0,y0]=pol(r1,a),[x1,y1]=pol(r1,b),[x2,y2]=pol(r0,b),[x3,y3]=pol(r0,a);
    const big=(b-a)>Math.PI?1:0;
    const dd=`M${x0},${y0}A${r1},${r1} 0 ${big} 0 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 ${big} 1 ${x3},${y3}Z`;
-   const b0=p.line||null;let fill=b0?col(b0):'var(--band)',op=p.living?.3:.85;
+   let fill=bc,op=[.9,.62,.42,.3][g-1]||.3;
    const rel=kin(ME,c).label;
    out+=`<path class="seg" d="${dd}" fill="${fill}" fill-opacity="${op}" stroke="var(--bg)" stroke-width="2" data-k="${c}" tabindex="0" role="button" aria-label="${esc(p.name+', '+rel)}"><title>${esc(p.name+' · '+rel)}</title></path>`;
    const am=(a+b)/2,rm=(r0+r1)/2,[tx,ty]=pol(rm,am),deg=am*180/Math.PI,arc=rm*(b-a),ring=r1-r0,fc=op>.5?'#fff':'var(--ink)';
    const nm=esc(nm1(c)),yr=esc(p.years||'');
    if(arc>=ring*.9){const rot=270-deg;const fs=Math.min(17,arc/(nm1(c).length*.6),ring*.3);out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="-2">${nm}</text>${yr?`<text text-anchor="middle" font-size="${Math.min(12,fs*.8)}" y="${fs*.9}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
    else{let rot=-deg;if(deg>270)rot=360-deg;else rot=180-deg;const fs=Math.min(14,(ring-10)/(nm1(c).length*.56),arc*.75);out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" dominant-baseline="middle" font-size="${fs}" font-weight="700" style="fill:${fc}">${nm}</text></g>`}
-   drawDesc(c,g,a,b);a=b}};
+   drawDesc(c,g,a,b,bc);a=b}};
  drawDesc(ME,0,Math.PI,2*Math.PI);
  const yo=D.people[ME];
+ if(dDepth)out+=`<line x1="6" y1="${cy}" x2="1154" y2="${cy}" stroke="#111" stroke-width="6" stroke-linecap="round"/>`;
  out+=`<path class="seg" data-k="${ME}" tabindex="0" role="button" aria-label="${esc(yo.name)}" d="${dDepth?`M${cx-78},${cy}A78,78 0 1 1 ${cx+78},${cy}A78,78 0 1 1 ${cx-78},${cy}Z`:`M${cx-78},${cy}A78,78 0 0 1 ${cx+78},${cy}Z`}" fill="var(--acc)"/><text x="${cx}" y="${dDepth?cy+7:cy-28}" text-anchor="middle" font-size="${Math.min(22,130/(nm1(ME).length*.6))}" font-weight="700" style="fill:#fff">${esc(nm1(ME))}</text>`;
- if(dDepth)out+=`<text x="1150" y="${cy+26}" text-anchor="start" font-size="16" style="fill:var(--mute)">למעלה: אבות ↑</text><text x="1150" y="${cy+48}" text-anchor="start" font-size="16" style="fill:var(--mute)">למטה: צאצאים ↓</text>`;
  svg.innerHTML=out;fixBidi(svg);
- window.fanBase=[0,0,1160,dDepth?Math.max(610,cy+RD(dDepth)+12):610];
+ window.fanBase=(()=>{const top=Math.max(0,cy-R[maxG+1]-12),bot=dDepth?Math.max(cy+40,cy+RD(dDepth)+12):610;return[0,top,1160,bot-top]})();
  if(!fanZoom)fanZoom=makeZoom(svg,()=>window.fanBase,v=>svg.setAttribute('viewBox',v.join(' ')));
  fanZoom.reset();svg.setAttribute('viewBox',window.fanBase.join(' '));
  svg.setAttribute('aria-label',`אילן יוחסין: האבות והאמהות של ${yo.name} למעלה, והצאצאים למטה`);
