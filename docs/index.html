@@ -319,6 +319,7 @@ let fanZoom=null,mapZoom=null;
 const DEF='yoav';let ME=DEF;
 try{const u=new URLSearchParams(location.search).get('me');ME=u||localStorage.getItem('me')||DEF}catch(e){}
 const nm1=k=>{const p=D.people[k];if(!p)return'';const w=p.name.split(' ');return w.length>1?w.slice(0,-1).join(' '):w[0]};
+const SK=k=>{const p=D.people[k];return p.ord!=null?p.ord:(parseInt(p.years)||9999)};
 const G=(k,m,f,n)=>{const x=D.people[k]&&D.people[k].sex;return x==='M'?m:x==='F'?f:n};
 function ancMap(k){const out=new Map([[k,{d:0,via:[k]}]]);const q=[k];while(q.length){const c=q.shift(),o=out.get(c),p=D.people[c];if(!p||o.d>12)continue;for(const r of['father','mother']){const a=p[r];if(a&&D.people[a]&&!out.has(a)){out.set(a,{d:o.d+1,via:[...o.via,a]});q.push(a)}}}return out}
 function spouseOf(k){const p=D.people[k];if(!p)return null;if(p.spouse)return p.spouse;for(const q of Object.values(D.people)){if(q.spouse===k)return Object.keys(D.people).find(x=>D.people[x]===q)}
@@ -389,7 +390,7 @@ function drawFan(){
    out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="${g>=5?0:-3}">${nm}</text>${g<5&&yr?`<text text-anchor="middle" font-size="11" y="11" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
  }
  /* descendants: the lower half */
- const kidsOf=k=>Object.keys(D.people).filter(c=>D.people[c].father===k||D.people[c].mother===k).sort((a,b)=>(parseInt(D.people[a].years)||9999)-(parseInt(D.people[b].years)||9999));
+ const kidsOf=k=>Object.keys(D.people).filter(c=>D.people[c].father===k||D.people[c].mother===k).sort((a,b)=>SK(a)-SK(b));
  const DMAX=4,leaves=(k,d)=>{const ks=d<DMAX?kidsOf(k):[];return ks.length?ks.reduce((t,c)=>t+leaves(c,d+1),0):1};
  let dDepth=0;const RD=g=>78+92*g;
  const drawDesc=(k,d,a0,a1)=>{const ks=d<DMAX?kidsOf(k):[];if(!ks.length)return;const tot=ks.reduce((t,c)=>t+leaves(c,d+1),0);let a=a0;
@@ -427,7 +428,8 @@ function plink(k,rel,q){const L=((D.links||{})[k]||{})[rel];const g=L&&LG[L.grad
 function bindOpen(root){root.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>{closeViewer();location.hash='#tree';openPerson(b.dataset.open)}))}
 function openPerson(k,tab='story'){
  const p=D.people[k];if(!p)return;const b=p.line||null;const st=STAT[p.living?'living':p.status]||STAT.ok;
- const kids=Object.entries(D.people).filter(([,q])=>q.father===k||q.mother===k).map(([kk])=>kk);
+ const kids=Object.entries(D.people).filter(([,q])=>q.father===k||q.mother===k).map(([kk])=>kk).sort((a,b)=>SK(a)-SK(b));
+ const sibs=Object.entries(D.people).filter(([kk,q])=>kk!==k&&((p.father&&q.father===p.father)||(p.mother&&q.mother===p.mother))).map(([kk])=>kk).sort((a,b)=>SK(a)-SK(b));
  const srcKeys=[...new Set([...(p.story||'').matchAll(/data-src="([A-Z0-9_]+)"/g)].map(m=>m[1]))];
  const docs=D.docs.filter(d=>d.people.includes(k));
  const tabs={story:'סיפור',family:'משפחה',sources:`מקורות (${srcKeys.length})`,docs:`מסמכים (${docs.length})`};
@@ -435,7 +437,7 @@ function openPerson(k,tab='story'){
  if(tab==='story'){body=`<dl class="facts">${p.full?`<dt>שם מלא</dt><dd>${esc(p.full)}</dd>`:''}${p.years?`<dt>שנים</dt><dd>${esc(p.years)}</dd>`:''}${p.place?`<dt>מקום</dt><dd>${esc(p.place)}</dd>`:''}${p.when?`<dt>פרטים</dt><dd>${esc(p.when)}</dd>`:''}</dl>${p.story||''}${p.uncertain?'<p><b>שימו לב:</b> הקשר להורים כאן עוד לא מוכח.</p>':''}`}
  if(tab==='family'){body=`<h3>הורים</h3><div class="plinks">${[['father',p.father],['mother',p.mother]].filter(x=>x[1]).map(([r,q])=>plink(k,r,q)).join('')||'<span>לא ידועים עדיין</span>'}</div>
  ${spouseOf(k)?`<h3>בן/בת זוג</h3><div class="plist">${pchip(spouseOf(k))}</div>`:''}<h3>ילדים בעץ</h3><div class="plist">${kids.map(pchip).join('')||'<span>—</span>'}</div>
- ${p.siblings?`<h3>אחים ואחיות</h3><ul>${p.siblings.map(s=>`<li>${esc(s.name)}${s.years?` · ${esc(s.years)}`:''}${s.note?` · <small>${esc(s.note)}</small>`:''}</li>`).join('')}</ul>`:''}`}
+ ${sibs.length?`<h3>אחים ואחיות בעץ</h3><div class="plist">${sibs.map(pchip).join('')}</div>`:''}${p.siblings?`<h3>אחים ואחיות</h3><ul>${p.siblings.map(s=>`<li>${esc(s.name)}${s.years?` · ${esc(s.years)}`:''}${s.note?` · <small>${esc(s.note)}</small>`:''}</li>`).join('')}</ul>`:''}`}
  if(tab==='sources'){body=srcKeys.length?`<ol class="srcs">${srcKeys.map(s=>{const o=D.sources[s];return o?`<li><a href="${esc(o.url)}" target="_blank" rel="noopener">${esc(o.title)}</a>${bt(o.basis)}<br><small>${esc(o.kind||'')}</small></li>`:''}).join('')}</ol>`:'<p>אין עדיין מקור כתוב. מה שידוע בא מהמשפחה.</p>'}
  if(tab==='docs'){body=docs.length?`<div class="dthumbs">${docs.map(d=>`<button data-doc="${d.id}" title="${esc(d.title)}">${d.img?`<img src="${d.img}" alt="${esc(d.title)}">`:`<span style="padding:8px;font-size:13px">${esc(d.title)}</span>`}</button>`).join('')}</div>`:'<p>אין עדיין מסמכים מקושרים.</p>'}
  const dr=$('#drawer');

@@ -950,19 +950,7 @@
    "years": "1984",
    "sex": "M",
    "when": "נולד ב־13.6.1984",
-   "siblings": [
-    {
-     "name": "אורי יחזקאל מילר",
-     "note": "יחזקאל על שם אחד הדודים של רחל, אמו"
-    },
-    {
-     "name": "דן מילר"
-    },
-    {
-     "name": "תמר מילר ציון"
-    }
-   ],
-   "siblings_note": "לפי יואב."
+   "ord": 3
   },
   "gershon": {
    "name": "גרשון מילר",
@@ -1482,20 +1470,7 @@
    "when": "נולדה ב־20.6.1984",
    "father": "chaim_tal",
    "mother": "chaya_tal",
-   "siblings": [
-    {
-     "name": "שרה בלזם",
-     "note": "לבית טל"
-    },
-    {
-     "name": "איל (אברהם יהודה לייב) טל",
-     "note": "נקרא על שם סבו אברהם יהודה לייב (\"לאון\") ספטל; אי\"ל ראשי תיבות של אברהם יהודה ליב"
-    },
-    {
-     "name": "נתנאל יאיר טל"
-    }
-   ],
-   "siblings_note": "לפי יואב."
+   "ord": 3
   },
   "eitan": {
    "name": "איתן מילר",
@@ -1871,6 +1846,293 @@
    "text": "[ב־Geni: בת משה דוד מילר (נפטר 1944)](GENI_MIRIAM_SHADMI). משפחת מילר הזו כנראה אינה קשורה למילר של יואב.",
    "status": "lead",
    "line": "shadmi"
+  },
+  "uri_miller": {
+   "name": "אורי יחזקאל מילר",
+   "living": true,
+   "text": "אחיו של יואב. יחזקאל על שם אחד הדודים של רחל, אמו; יואב לא זוכר בדיוק מי. {family}",
+   "father": "gershon",
+   "mother": "rachel",
+   "sex": "M",
+   "ord": 1
+  },
+  "dan_miller": {
+   "name": "דן מילר",
+   "living": true,
+   "text": "אחיו של יואב. {family}",
+   "father": "gershon",
+   "mother": "rachel",
+   "sex": "M",
+   "ord": 2
+  },
+  "tamar_zion": {
+   "name": "תמר מילר ציון",
+   "living": true,
+   "text": "אחותו של יואב. {family}",
+   "father": "gershon",
+   "mother": "rachel",
+   "sex": "F",
+   "ord": 4
+  },
+  "dan_k1": {
+   "name": "נתנאל מילר",
+   "living": true,
+   "text": "ילד של דן מילר. {family}",
+   "father": "dan_miller",
+   "sex": "M",
+   "ord": 1
+  },
+  "dan_k2": {
+   "name": "תאיר מילר",
+   "living": true,
+   "text": "ילד של דן מילר. {family}",
+   "father": "dan_miller",
+   "sex": "F",
+   "ord": 2
+  },
+  "dan_k3": {
+   "name": "עידו מילר",
+   "living": true,
+   "text": "ילד של דן מילר. {family}",
+   "father": "dan_miller",
+   "sex": "M",
+   "ord": 3
+  },
+  "dan_k4": {
+   "name": "נגה מילר",
+   "living": true,
+   "text": "ילד של דן מילר. {family}",
+   "father": "dan_miller",
+   "sex": "F",
+   "ord": 4
+  },
+  "dan_k5": {
+   "name": "איל מילר",
+   "living": true,
+   "text": "ילד של דן מילר. {family}",
+   "father": "dan_miller",
+   "sex": "M",
+   "ord": 5
+  },
+  "uri_k1": {
+   "name": "אופיר מילר",
+   "living": true,
+   "text": "ילד של אורי מילר. {family}",
+   "father": "uri_miller",
+   "ord": 1
+  },
+  "uri_k2": {
+   "name": "יועד מילר",
+   "living": true,
+   "text": "ילד של אורי מילר. {family}",
+   "father": "uri_miller",
+   "sex": "M",
+   "ord": 2
+  },
+  "uri_k3": {
+   "name": "ענבר מילר",
+   "living": true,
+   "text": "ילד של אורי מילר. {family}",
+   "father": "uri_miller",
+   "sex": "F",
+   "ord": 3
+  },
+  "uri_k4": {
+   "name": "לוטם מילר",
+   "living": true,
+   "text": "ילד של אורי מילר. {family}",
+   "father": "uri_miller",
+   "ord": 4
+  },
+  "tamar_k1": {
+   "name": "אשל ציון",
+   "living": true,
+   "text": "ילד של תמר מילר ציון. {family}",
+   "mother": "tamar_zion",
+   "sex": "M",
+   "ord": 1
+  },
+  "tamar_k2": {
+   "name": "ליבי ציון",
+   "living": true,
+   "text": "ילד של תמר מילר ציון. {family}",
+   "mother": "tamar_zion",
+   "sex": "F",
+   "ord": 2
+  },
+  "tamar_k3": {
+   "name": "ירדן ציון",
+   "living": true,
+   "text": "ילד של תמר מילר ציון. {family}",
+   "mother": "tamar_zion",
+   "ord": 3
+  },
+  "sara_balzam": {
+   "name": "שרה בלזם",
+   "living": true,
+   "text": "אחותה של דורית, לבית טל. {family}",
+   "father": "chaim_tal",
+   "mother": "chaya_tal",
+   "sex": "F",
+   "ord": 1
+  },
+  "eyal_tal": {
+   "name": "איל (אברהם יהודה לייב) טל",
+   "living": true,
+   "text": "אחיה של דורית. נקרא על שם סבו אברהם יהודה לייב (\"לאון\") ספטל; אי\"ל ראשי תיבות של אברהם יהודה לייב. {family}",
+   "father": "chaim_tal",
+   "mother": "chaya_tal",
+   "sex": "M",
+   "ord": 2
+  },
+  "netanel_tal": {
+   "name": "נתנאל יאיר טל",
+   "living": true,
+   "text": "אחיה של דורית. {family}",
+   "father": "chaim_tal",
+   "mother": "chaya_tal",
+   "sex": "M",
+   "ord": 4
+  },
+  "balzam_uriya": {
+   "name": "אוריה בלזם",
+   "living": true,
+   "text": "ילד של שרה בלזם. {family}",
+   "mother": "sara_balzam",
+   "ord": 1
+  },
+  "balzam_yael": {
+   "name": "יעל כהן (בלזם)",
+   "living": true,
+   "text": "בתה של שרה בלזם. נשואה ליקיר כהן. {family}",
+   "mother": "sara_balzam",
+   "sex": "F",
+   "ord": 2
+  },
+  "balzam_moshe": {
+   "name": "משה בלזם",
+   "living": true,
+   "text": "ילד של שרה בלזם. {family}",
+   "mother": "sara_balzam",
+   "sex": "M",
+   "ord": 3
+  },
+  "balzam_dvir": {
+   "name": "דביר בלזם",
+   "living": true,
+   "text": "ילד של שרה בלזם. {family}",
+   "mother": "sara_balzam",
+   "sex": "M",
+   "ord": 4
+  },
+  "balzam_tamar": {
+   "name": "תמר בלזם",
+   "living": true,
+   "text": "ילד של שרה בלזם. {family}",
+   "mother": "sara_balzam",
+   "sex": "F",
+   "ord": 5
+  },
+  "imri_cohen": {
+   "name": "אימרי כהן",
+   "living": true,
+   "text": "בנם של יעל ויקיר כהן. {family}",
+   "mother": "balzam_yael",
+   "sex": "M",
+   "ord": 1
+  },
+  "netanel_k1": {
+   "name": "נדב טל",
+   "living": true,
+   "text": "ילד של נתנאל טל. {family}",
+   "father": "netanel_tal",
+   "sex": "M",
+   "ord": 1
+  },
+  "netanel_k2": {
+   "name": "טליה טל",
+   "living": true,
+   "text": "ילד של נתנאל טל. {family}",
+   "father": "netanel_tal",
+   "sex": "F",
+   "ord": 2
+  },
+  "netanel_k3": {
+   "name": "עדי טל",
+   "living": true,
+   "text": "ילד של נתנאל טל. {family}",
+   "father": "netanel_tal",
+   "ord": 3
+  },
+  "eyal_hodaya": {
+   "name": "הודיה דויטש (טל)",
+   "living": true,
+   "text": "בתו של איל טל. נשואה לאברהם אליישיב דויטש; יש להם ארבעה ילדים. {family}",
+   "father": "eyal_tal",
+   "sex": "F",
+   "ord": 1
+  },
+  "eyal_ariel": {
+   "name": "אריאל טל",
+   "living": true,
+   "text": "ילד של איל טל. {family}",
+   "father": "eyal_tal",
+   "ord": 2
+  },
+  "eyal_binyamin": {
+   "name": "בנימין טל",
+   "living": true,
+   "text": "ילד של איל טל. {family}",
+   "father": "eyal_tal",
+   "sex": "M",
+   "ord": 3
+  },
+  "eyal_elchanan": {
+   "name": "אלחנן טל",
+   "living": true,
+   "text": "ילד של איל טל. {family}",
+   "father": "eyal_tal",
+   "sex": "M",
+   "ord": 4
+  },
+  "eyal_chagit": {
+   "name": "חגית טל",
+   "living": true,
+   "text": "ילד של איל טל. {family}",
+   "father": "eyal_tal",
+   "sex": "F",
+   "ord": 5
+  },
+  "deutsch_yedidya": {
+   "name": "ידידיה דויטש",
+   "living": true,
+   "text": "ילד של הודיה ואברהם אליישיב דויטש. {family}",
+   "mother": "eyal_hodaya",
+   "sex": "M",
+   "ord": 1
+  },
+  "deutsch_esther": {
+   "name": "אסתר דויטש",
+   "living": true,
+   "text": "ילד של הודיה ואברהם אליישיב דויטש. {family}",
+   "mother": "eyal_hodaya",
+   "sex": "F",
+   "ord": 2
+  },
+  "deutsch_yonatan": {
+   "name": "יונתן מנחם דויטש",
+   "living": true,
+   "text": "ילד של הודיה ואברהם אליישיב דויטש. {family}",
+   "mother": "eyal_hodaya",
+   "sex": "M",
+   "ord": 3
+  },
+  "deutsch_4": {
+   "name": "(שם לא ידוע)",
+   "living": true,
+   "text": "הילד הרביעי של הודיה ואברהם אליישיב דויטש; יואב לא זכר את השם. {family}",
+   "mother": "eyal_hodaya",
+   "ord": 4
   }
  },
  "questions": [

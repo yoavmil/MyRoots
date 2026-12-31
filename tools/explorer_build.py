@@ -38,6 +38,7 @@ for k,p in P.items():
 people['yoav']['story']='<p>נקודת ההתחלה של העץ. נשוי לדורית, ולהם שישה ילדים: איתן, בנימין אהרן, ספיר, שהם, זיו ונעם. <span class="fam">מסורת משפחתית</span></p>'
 for k,p in P.items():
     if p.get('sex'): people[k]['sex']=p['sex']
+    if p.get('ord') is not None: people[k]['ord']=p['ord']
     if p.get('spouse'): people[k]['spouse']=p['spouse']
 for k,p in list(people.items()):
     for rel,sx in (('father','M'),('mother','F')):
