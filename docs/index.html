@@ -396,8 +396,8 @@ function drawFan(){
  const DMAX=4,leaves=(k,d)=>{const ks=d<DMAX?kidsOf(k):[];return ks.length?ks.reduce((t,c)=>t+leaves(c,d+1),0):1};
  let dDepth=0;const RD=g=>78+RW*g;
  const DPAL=['#c0395f','#5f8f22','#e58a1c','#1aa0c8','#b347c4','#7b5a45'];
- const drawDesc=(k,d,a0,a1,br)=>{const ks=d<DMAX?kidsOf(k):[];if(!ks.length)return;const tot=ks.reduce((t,c)=>t+leaves(c,d+1),0);let a=a0;
-  let bi=0;for(const c of ks){const bc=d===0?DPAL[bi++%DPAL.length]:br;const w=(a1-a0)*leaves(c,d+1)/tot,b=a+w,g=d+1;dDepth=Math.max(dDepth,g);const r0=RD(g-1),r1=RD(g),p=D.people[c];
+ const drawDesc=(k,d,a0,a1,br)=>{const ks=d<DMAX?kidsOf(k):[];if(!ks.length)return;const wt=c=>Math.sqrt(leaves(c,d+1)),tot=ks.reduce((t,c)=>t+wt(c),0);let a=a0;
+  let bi=0;for(const c of ks){const bc=d===0?DPAL[bi++%DPAL.length]:br;const w=(a1-a0)*wt(c)/tot,b=a+w,g=d+1;dDepth=Math.max(dDepth,g);const r0=RD(g-1),r1=RD(g),p=D.people[c];
    const [x0,y0]=pol(r1,a),[x1,y1]=pol(r1,b),[x2,y2]=pol(r0,b),[x3,y3]=pol(r0,a);
    const big=(b-a)>Math.PI?1:0;
    const dd=`M${x0},${y0}A${r1},${r1} 0 ${big} 0 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 ${big} 1 ${x3},${y3}Z`;
