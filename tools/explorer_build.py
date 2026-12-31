@@ -219,9 +219,10 @@ events+=[
  (1972,'אריה לייב שדמי נפטר','בד\' בניסן תשל"ב; קבור בחלקה המשפחתית בהר הזיתים (לפי Geni).',['aryeh_shadmi'],None,'GENI_AHARON_SHADMI','jerusalem'),
  (1974,'בתיה לאה שדמי נפטרת','בי"א בשבט תשל"ד; קבורה לצד בעלה בהר הזיתים (לפי Geni).',['batya_leah_shadmi'],None,'GENI_AHARON_SHADMI','jerusalem'),
  (1954,'חיה שדמי נולדת','ברחובות, ב־2 במרץ.',['chaya_tal','aharon_shadmi','miriam_shadmi'],None,'GENI_CHAYA_TAL','rehovot'),
- (1963,'שרה ספטל נפטרת; חיים עולה','ב־6 בדצמבר. לפי המשפחה, נפטרה בדרך לארץ, באונייה, כשעלתה עם חיים בן ה־12. נקברה בלה טבלדה שבבואנוס איירס.',['sara_seftel','chaim_tal'],None,'JOWBR_SARA_TABLADA','buenosaires'),
+ (1962,'חיים ספטל עולה לארץ','בגיל 12, באוניית צים "תיאודור הרצל". אחיו אהרן עלה לפניו.',['chaim_tal'],None,'JTA_1963_HERZL','buenosaires'),
+ (1963,'שרה ספטל נפטרת בארגנטינה','ב־6 בדצמבר, אחרי שחיים כבר הפליג לארץ. נקברה בלה טבלדה שבבואנוס איירס.',['sara_seftel'],None,'JOWBR_SARA_TABLADA','buenosaires'),
  (1968,'לאון ספטל נפטר','בירושלים, לפי Geni.',['leon_seftel'],None,'GENI_SEFTEL','jerusalem'),
- (1984,'שרה ספטל מובאת לקבורה ברחובות','"הובאה ארצה ע"י משפחתה", בכ\' בתמוז תשד"מ.',['sara_seftel'],None,'BG_SARA_SEFTEL','rehovot'),
+ (1984,'שרה ספטל מובאת לקבורה ברחובות','"הובאה ארצה ע"י משפחתה", בכ\' בתמוז תשד"מ. את הקבר העלה אחיינה דוד בורדוביץ\'.',['sara_seftel'],None,'BG_SARA_SEFTEL','rehovot'),
  (2008,'אהרן שדמי נפטר','ב־23 באוקטובר. קבור ברחובות מזרח.',['aharon_shadmi'],None,'BG_AHARON_SHADMI','rehovot'),
  (2026,'חיה טל נפטרת','ב־8 בספטמבר. קבורה ברחובות.',['chaya_tal'],None,'GENI_CHAYA_TAL','rehovot'),
 ]
