@@ -45,7 +45,7 @@ section.view{display:none}section.view.on{display:block}
 <h1>משפחת מילר</h1>
 <p>שש משפחות: מילר, רוקח, וייס ושפיגל מצד יואב, ספטל ושדמי מצד דורית. מיאשי, ליטא, זמפלין, טרנופול ומינסק אל ירושלים, צפריה ורחובות. כל אדם וכל עובדה מקושרים למקור שלהם.</p>
 <nav id="nav">
-<a href="#tree">עץ</a><a href="#docs">מסמכים</a><a href="#timeline">ציר זמן</a><a href="#lives">ציר חיים</a><a href="#places">מקומות</a><a href="#story">הסיפור</a>
+<a href="#tree">עץ</a><a href="#docs">מסמכים</a><a href="#timeline">ציר זמן</a><a href="#lives">ציר חיים</a><a href="#places">מקומות</a><a href="#line">שושלת</a><a href="#story">הסיפור</a>
 </nav>
 </div></header>
 
@@ -90,9 +90,9 @@ svg.zoomable.dragging{cursor:grabbing}
 .keyrow span b{display:inline-block;width:22px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:middle}
 </style>
 <section class="view" id="v-tree">
-<div class="mebar"><label for="mesel">מי את/ה?</label><div class="mesearch"><input id="meq" type="search" placeholder="חיפוש שם…" autocomplete="off" aria-label="חיפוש אדם בעץ" aria-controls="meres" aria-expanded="false"><ul id="meres" role="listbox" hidden></ul></div><select id="mesel" aria-label="או בחירה מהרשימה"></select><button id="meback" class="chip" hidden>חזרה ליואב</button><span id="mecap"></span><span class="gensel"><label>תצוגה <select id="treeview"><option value="fan" selected>מניפה</option><option value="line">שושלת ישירה</option></select></label> <label>דורות למעלה <select id="genup"><option value="inf">בלי הגבלה</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option selected>8</option><option>10</option><option>15</option><option>20</option><option>40</option></select></label> <label>דורות למטה <select id="gendn"><option value="inf" selected>בלי הגבלה</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></span></div>
+<div class="mebar"><label for="mesel">מי את/ה?</label><div class="mesearch"><input id="meq" type="search" placeholder="חיפוש שם…" autocomplete="off" aria-label="חיפוש אדם בעץ" aria-controls="meres" aria-expanded="false"><ul id="meres" role="listbox" hidden></ul></div><select id="mesel" aria-label="או בחירה מהרשימה"></select><button id="meback" class="chip" hidden>חזרה ליואב</button><span id="mecap"></span><span class="gensel"><label>דורות למעלה <select id="genup"><option value="inf">בלי הגבלה</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option selected>8</option><option>10</option><option>15</option><option>20</option><option>40</option></select></label> <label>דורות למטה <select id="gendn"><option value="inf" selected>בלי הגבלה</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></span></div>
 <p class="lede" id="melede">לחצו על אדם כדי לפתוח את הסיפור שלו, את המשפחה ואת המקורות. במרכז מי שבחרתם: למעלה האבות (הורים, סבים וסבי־סבים), ולמטה הצאצאים (ילדים, נכדים ונינים). בכל אדם כתוב מה הוא בשבילכם.</p>
-<div id="lineage" hidden></div><div class="treewrap"><svg id="fan" viewBox="0 0 1160 610" role="img" aria-label="תרשים מניפה של שישה דורות"></svg></div>
+<div class="treewrap"><svg id="fan" viewBox="0 0 1160 610" role="img" aria-label="תרשים מניפה של שישה דורות"></svg></div>
 <div class="legend" id="legend"></div>
 <div class="keyrow"><span><b style="background:var(--miller)"></b>מאושר במסמך</span><span><b style="background:var(--miller);opacity:.6"></b>חזק: כמה מקורות מתאימים</span><span><b style="border:2px dashed var(--miller);background:transparent"></b>רמז: עץ מקוון בלבד</span><span><b style="background:var(--soft);border:1px solid var(--line)"></b>לא ידוע עדיין</span></div>
 </section>
@@ -203,6 +203,10 @@ svg.zoomable.dragging{cursor:grabbing}
 .notes{border-top:1px solid var(--line);margin-top:40px;padding-top:12px;font-size:15px;color:var(--mute)}
 .notes ol{padding-inline-start:22px}
 </style>
+<section class="view" id="v-line">
+<p class="lede">השושלת הישירה של מי שנבחר בלשונית "עץ": כל הדורות בקו הארוך ביותר, מהאדם שבמרכז ועד האב הקדמון הרחוק ביותר. כל שם לחיץ.</p>
+<div id="lineage"></div>
+</section>
 <section class="view" id="v-story">
 <article class="story" id="storyart"></article>
 </section>
@@ -295,7 +299,7 @@ const RX=/((?:c\.|~)?\d{3,4}\s?[–-]\s?(?:c\.|~)?\d{0,4}|[–-]\d{4})/g;
 function fixBidi(root){const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT);const ns=[];while(w.nextNode())ns.push(w.currentNode);
  for(const n of ns){const t=n.nodeValue;if(!/\d{4}\s?[–-]|[–-]\d{4}/.test(t)||t.includes('\u2066'))continue;n.nodeValue=t.replace(RX,'\u2066$1\u2069')}}
 /* ---------- routing ---------- */
-const VIEWS=['tree','docs','timeline','lives','places','story'];
+const VIEWS=['tree','docs','timeline','lives','places','line','story'];
 function route(){const h=(location.hash||'#tree').slice(1);const v=VIEWS.includes(h)?h:'tree';
  VIEWS.forEach(x=>$('#v-'+x).classList.toggle('on',x===v));
  document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v));
@@ -377,7 +381,7 @@ function bindSearch(){const q=$('#meq'),ul=$('#meres');let hits=[],cur=-1;
  q.addEventListener('keydown',e=>{if(ul.hidden)return;if(e.key==='ArrowDown'){cur=Math.min(cur+1,hits.length-1);paint();e.preventDefault()}else if(e.key==='ArrowUp'){cur=Math.max(cur-1,0);paint();e.preventDefault()}else if(e.key==='Enter'&&hits[cur]){pick(hits[cur]);e.preventDefault()}else if(e.key==='Escape')close()});
  ul.addEventListener('mousedown',e=>{const li=e.target.closest('li[data-k]');if(li){e.preventDefault();pick(li.dataset.k)}});
  q.addEventListener('blur',()=>setTimeout(close,120))}
-function fillMe(){const P=D.people,sel=$('#mesel');if(!fillMe.b){fillMe.b=1;bindSearch();['#genup','#gendn'].forEach(q=>$(q).addEventListener('change',()=>drawFan()));$('#treeview').addEventListener('change',()=>drawFan())}
+function fillMe(){const P=D.people,sel=$('#mesel');if(!fillMe.b){fillMe.b=1;bindSearch();['#genup','#gendn'].forEach(q=>$(q).addEventListener('change',()=>drawFan()))}
  const grp=(t,ks)=>ks.length?`<optgroup label="${esc(t)}">${ks.map(k=>`<option value="${k}">${esc(P[k].name)}${P[k].years?' · '+esc(P[k].years):''}</option>`).join('')}</optgroup>`:'';
  const kidsY=Object.keys(P).filter(k=>P[k].father==='yoav'||P[k].mother==='yoav');
  const fam=['yoav',spouseOf('yoav'),...kidsY].filter(Boolean);
@@ -390,13 +394,13 @@ function fillMe(){const P=D.people,sel=$('#mesel');if(!fillMe.b){fillMe.b=1;bind
 const genUp=()=>{const v=($('#genup')||{}).value;return !v||v==='inf'?Infinity:+v},genDn=()=>{const v=($('#gendn')||{}).value;return !v||v==='inf'?Infinity:+v};
 function drawLineage(){const P=D.people,box=$('#lineage');const dm=new Map();
  const dep=k=>{if(dm.has(k))return dm.get(k);dm.set(k,0);const p=P[k];let m=0;for(const r of['father','mother']){const a=p&&p[r];if(a&&P[a])m=Math.max(m,1+dep(a))}dm.set(k,m);return m};
- const path=[ME];let k=ME;while(true){const p=P[k];const ps=['father','mother'].map(r=>p[r]).filter(a=>a&&P[a]);if(!ps.length)break;ps.sort((a,b)=>dep(b)-dep(a));k=ps[0];path.push(k)}
+ if(!box)return;const path=[ME];let k=ME;while(true){const p=P[k];const ps=['father','mother'].map(r=>p[r]).filter(a=>a&&P[a]);if(!ps.length)break;ps.sort((a,b)=>dep(b)-dep(a));k=ps[0];path.push(k)}
  const badge=p=>p.trad?['מסורת','trad']:p.status==='lead'?['רמז','lead']:p.status==='strong'?['מתועד','strong']:['','ok'];
  let last=null;box.innerHTML=`<p class="linecap">${path.length-1} דורות, מ${esc(nm1(ME))} אל ${esc(P[path[path.length-1]].name)}, בקו הארוך ביותר בעץ. לחיצה על שם פותחת את הכרטיס.</p><ol class="lineol">`+path.map((k,i)=>{const p=P[k],[bt,bc]=badge(p);const rel=i?((kin(ME,k)||{}).label||''):'';
   let sec='';const era=p.trad===2?'תנ"ך':p.trad?'מסורת חרל"פ':'';if(era!==last&&era){sec=`<li class="linesec">${era==='תנ"ך'?'מזרובבל לאדם הראשון, לפי התנ"ך':'מסורת היוחסין של חרל"פ (Geni): לא מתועד'}</li>`;last=era}
   return sec+`<li><button class="lineit" data-open="${k}"><span class="lgen">${i}</span><span class="lnm">${esc(p.name)}</span><span class="lyr">${esc(p.years||'')}</span>${bt?`<span class="lbadge ${bc}">${bt}</span>`:''}<small>${esc(rel)}</small></button></li>`}).join('')+'</ol>';
  box.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>openPerson(b.dataset.open)))}
-function drawFan(){const lv=($('#treeview')||{}).value==='line';$('#lineage').hidden=!lv;$('.treewrap').hidden=lv;if(lv){drawLineage();return}
+function drawFan(){drawLineage();
  const svg=$('#fan'),cx=580,cy=592;
  const GU=genUp(),GDn=genDn();
  const kidsOf=k=>Object.keys(D.people).filter(c=>D.people[c].father===k||D.people[c].mother===k).sort((a,b)=>SK(a)-SK(b));
