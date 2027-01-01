@@ -305,7 +305,7 @@ function makeZoom(svg,getBase,apply,getHome){
  svg.classList.add('zoomable');
  let vb=null;const base=()=>getBase();
  const cur=()=>vb||base();
- const clamp=v=>{const b=base();let w=Math.min(b[2],Math.max(Math.min(b[2]/12,300),v[2]));let h=Math.min(b[3],w*v[3]/v[2]);let x=Math.min(b[0]+b[2]-w,Math.max(b[0],v[0]));let y=Math.min(b[1]+b[3]-h,Math.max(b[1],v[1]));return [x,y,w,h]};
+ const clamp=v=>{const b=base();let w=Math.min(b[2],Math.max(Math.min(b[2]/12,40),v[2]));let h=Math.min(b[3],w*v[3]/v[2]);let x=Math.min(b[0]+b[2]-w,Math.max(b[0],v[0]));let y=Math.min(b[1]+b[3]-h,Math.max(b[1],v[1]));return [x,y,w,h]};
  const set=v=>{v=clamp(v);const b=base();vb=(Math.abs(v[2]-b[2])<1e-6)?null:v;svg.classList.toggle('zin',!!vb);apply(cur(),b[2]/cur()[2])};
  const toUser=(cx,cy)=>{const r=svg.getBoundingClientRect();const v=cur();const sc=Math.min(r.width/v[2],r.height/v[3]);const ox=(r.width-v[2]*sc)/2,oy=(r.height-v[3]*sc)/2;return [v[0]+(cx-r.left-ox)/sc,v[1]+(cy-r.top-oy)/sc,sc]};
  const zoomAt=(f,cx,cy)=>{const v=cur();let ux,uy;if(cx==null){ux=v[0]+v[2]/2;uy=v[1]+v[3]/2}else[ux,uy]=toUser(cx,cy);const w=v[2]/f,h=v[3]/f;set([ux-(ux-v[0])/f,uy-(uy-v[1])/f,w,h])};
@@ -404,8 +404,8 @@ function drawFan(){
   out+=`<path class="seg" d="${seg(a0,a1,r0,r1)}" fill="${fill}" fill-opacity="${op}" stroke="${stroke}" stroke-width="2" ${dash} data-k="${k}" tabindex="0" role="button" aria-label="${esc(p.name+', '+rel)}"><title>${esc(p.name+' · '+rel)}</title></path>`;
   const am=(a0+a1)/2,rm=(r0+r1)/2,[tx,ty]=pol(rm,am),deg=am*180/Math.PI,fc=(op>.5&&g>=1)?'#fff':'var(--ink)';
   const nm=esc(p.name),yr=esc(p.years||''),ring=r1-r0,arc=rm*span;
-  if(arc>=ring*1.2){const fs0=Math.min(g===1?19:16,(arc-12)/(p.name.length*.56),ring*.3);if(fs0>=3)out+=`<g transform="translate(${tx},${ty}) rotate(${90-deg})"><text text-anchor="middle" font-size="${fs0}" font-weight="700" style="fill:${fc}" y="-2">${nm}</text>${yr?`<text text-anchor="middle" font-size="${Math.min(13,fs0*.8)}" y="${fs0*.95}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
-  else{let rot=-deg;if(deg>90)rot=180-deg;const fs=Math.min(14,(ring-10)/(p.name.length*.56),arc*.8);if(fs>=2)out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="${yr&&arc>fs*2.6?-3:0}" dominant-baseline="${yr&&arc>fs*2.6?'auto':'middle'}">${nm}</text>${yr&&arc>fs*2.6?`<text text-anchor="middle" font-size="${fs*.8}" y="${fs*.85}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
+  if(arc>=ring*1.2){const fs0=Math.min(g===1?19:16,(arc-12)/(p.name.length*.56),ring*.3);if(fs0>0.2)out+=`<g transform="translate(${tx},${ty}) rotate(${90-deg})"><text text-anchor="middle" font-size="${fs0}" font-weight="700" style="fill:${fc}" y="-2">${nm}</text>${yr?`<text text-anchor="middle" font-size="${Math.min(13,fs0*.8)}" y="${fs0*.95}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
+  else{let rot=-deg;if(deg>90)rot=180-deg;const fs=Math.min(14,(ring-10)/(p.name.length*.56),arc*.8);if(fs>0.2)out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="${yr&&arc>fs*2.6?-3:0}" dominant-baseline="${yr&&arc>fs*2.6?'auto':'middle'}">${nm}</text>${yr&&arc>fs*2.6?`<text text-anchor="middle" font-size="${fs*.8}" y="${fs*.85}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
   if(g>=GU)return;
   const f=p.father&&D.people[p.father]?p.father:null,m=p.mother&&D.people[p.mother]?p.mother:null,mid=(a0+a1)/2;
   const ph=(x0,x1)=>{if(g+1>5)return;out+=`<path d="${seg(x0,x1,RA(g),RA(g+1))}" fill="var(--soft)" stroke="var(--bg)" stroke-width="2"/>`;if(g+1<=4){const [qx,qy]=pol((RA(g)+RA(g+1))/2,(x0+x1)/2);out+=`<text x="${qx}" y="${qy}" text-anchor="middle" dominant-baseline="middle" font-size="16" style="fill:var(--mute)">?</text>`}};
