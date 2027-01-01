@@ -4,7 +4,7 @@
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
 1 CHAR UTF-8
-1 DATE 31 DEC 2026
+1 DATE 01 JAN 2027
 1 NOTE The Miller Family
 0 @I1@ INDI
 1 NAME יואב /מילר/
@@ -260,6 +260,7 @@
 1 SOUR @S86@
 1 SOUR @S89@
 1 SOUR @S90@
+1 FAMC @F12@
 1 FAMS @F11@
 0 @I12@ INDI
 1 NAME נפתלי הרץ /מילר/
@@ -287,7 +288,7 @@
 1 SOUR @S71@
 1 SOUR @S26@
 1 SOUR @S99@
-1 FAMC @F12@
+1 FAMC @F13@
 1 FAMS @F7@
 0 @I13@ INDI
 1 NAME נחמה דובה /זוסמן/
@@ -309,7 +310,7 @@
 1 SOUR @S26@
 1 SOUR @S71@
 1 SOUR @S79@
-1 FAMC @F13@
+1 FAMC @F14@
 1 FAMS @F7@
 0 @I14@ INDI
 1 NAME רפאל חיים /מילר/
@@ -364,8 +365,8 @@
 1 SOUR @S98@
 1 SOUR @S101@
 1 SOUR @S118@
-1 FAMC @F14@
-1 FAMS @F12@
+1 FAMC @F15@
+1 FAMS @F13@
 0 @I15@ INDI
 1 NAME חיה /רחל/
 1 NAME Haya Rachel /Miller/
@@ -387,8 +388,8 @@
 1 SOUR @S70@
 1 SOUR @S69@
 1 SOUR @S85@
-1 FAMC @F15@
-1 FAMS @F12@
+1 FAMC @F16@
+1 FAMS @F13@
 0 @I16@ INDI
 1 NAME בנימין יצחק /זוסמן/
 1 NAME Binyamin Yitzhak /Zussman/
@@ -408,7 +409,8 @@
 1 SOUR @S10@
 1 SOUR @S71@
 1 SOUR @S77@
-1 FAMS @F13@
+1 FAMC @F17@
+1 FAMS @F14@
 0 @I17@ INDI
 1 NAME חנה /היימן/
 1 NAME Chana /Zussman/
@@ -422,7 +424,8 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: נולדה בווישנייבה ב־1865, נפטרה בכפר סבא ב־5.1.1918 ונקברה שם; בתם של יוסף אריה ליב הכהן היימן ומרים מריאשה. זו הייתה תקופת הגירוש מתל אביב ויפו לכפר סבא, אבל לא נמצא מקור שקושר אותה לגירוש.
 1 SOUR @S11@
-1 FAMS @F13@
+1 FAMC @F18@
+1 FAMS @F14@
 0 @I18@ INDI
 1 NAME ליבע /רוקח/
 1 NAME Liba /Rokah/
@@ -443,7 +446,7 @@
 1 SOUR @S13@
 1 SOUR @S65@
 1 SOUR @S78@
-1 FAMC @F16@
+1 FAMC @F19@
 1 FAMS @F9@
 0 @I19@ INDI
 1 NAME בת /שבע/
@@ -464,6 +467,7 @@
 1 SOUR @S5@
 1 SOUR @S65@
 1 SOUR @S78@
+1 FAMC @F20@
 1 FAMS @F11@
 0 @I20@ INDI
 1 NAME ברוך /שפיגל/
@@ -503,7 +507,7 @@
 1 SOUR @S19@
 1 SOUR @S20@
 1 SOUR @S21@
-1 FAMC @F17@
+1 FAMC @F21@
 1 FAMS @F6@
 0 @I21@ INDI
 1 NAME דבורה //
@@ -531,7 +535,7 @@
 1 SOUR @S47@
 1 SOUR @S61@
 1 SOUR @S120@
-1 FAMC @F18@
+1 FAMC @F22@
 1 FAMS @F6@
 0 @I22@ INDI
 1 NAME אברהם /וייס/
@@ -565,8 +569,8 @@
 1 SOUR @S55@
 1 SOUR @S34@
 1 SOUR @S85@
-1 FAMC @F19@
-1 FAMS @F15@
+1 FAMC @F23@
+1 FAMS @F16@
 0 @I24@ INDI
 1 NAME אסתר /חנה/
 1 NAME Esther /Hanna/
@@ -575,7 +579,7 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE מפקד מונטיפיורי 1875: אשתו של ישראל זלמן. אותו סייג כמו אצל ישראל זלמן.
 1 SOUR @S32@
-1 FAMS @F15@
+1 FAMS @F16@
 0 @I25@ INDI
 1 NAME משה יצחק /רוקח/
 1 NAME Moshe Yitzhak /Rokach/
@@ -599,7 +603,7 @@
 1 SOUR @S76@
 1 SOUR @S80@
 1 SOUR @S81@
-1 FAMS @F16@
+1 FAMS @F19@
 0 @I26@ INDI
 1 NAME מנחם מנדל /שטיינברג/
 1 NAME Alter Menachem Mendel /Steinberg/
@@ -645,7 +649,7 @@
 1 NOTE דף עד שמילא בנה אלכסנדר וייס: הנה/חנה וייס לבית הנדלר, בת 60, נולדה ב־Homonna (היום Humenné) לאביה משה ולאמה לאה, אשתו של אברהם, עקרת בית, גרה ב־Kisujlak ונרצחה באושוויץ. לפי המשפחה היא מהעיירה סומוטור (זיכרון משפחתי). דף העד מציין את Homon
 2 CONC na כמקום הלידה. ייתכן ששתי הגרסאות נכונות: נולדה בהומונה וגרה בסומוטור לפני הנישואין.
 1 SOUR @S42@
-1 FAMC @F20@
+1 FAMC @F24@
 1 FAMS @F5@
 0 @I29@ INDI
 1 NAME משה /הנדלר/
@@ -656,7 +660,7 @@
 1 NOTE רמת ביטחון: חזק
 1 NOTE לפי דף העד שמילא נכדו אלכסנדר וייס, משה הוא אביה של הנה (חנה) וייס לבית הנדלר. בדף לא מופיעים תאריכים ומקומות שלו. שם המשפחה הנדלר מוסק משם הנעורים של בתו.
 1 SOUR @S42@
-1 FAMS @F20@
+1 FAMS @F24@
 0 @I30@ INDI
 1 NAME לאה //
 1 NAME Lea //
@@ -665,7 +669,7 @@
 1 NOTE רמת ביטחון: חזק
 1 NOTE לפי דף העד שמילא נכדה אלכסנדר וייס, לאה היא אמה של הנה (חנה) וייס. שם הנעורים שלה לא ידוע.
 1 SOUR @S42@
-1 FAMS @F20@
+1 FAMS @F24@
 0 @I31@ INDI
 1 NAME איטה //
 1 NAME Ita //
@@ -674,7 +678,7 @@
 1 NOTE רמת ביטחון: חזק
 1 NOTE לפי דף העד שמילא נכדה מרדכי שפיגל, איטה היא אמו של ברוך שפיגל. כך קראתי את כתב היד. נכדתה איטה ("ייטו"), בת השמונה, נקראה כנראה על שמה.
 1 SOUR @S17@
-1 FAMS @F17@
+1 FAMS @F21@
 0 @I32@ INDI
 1 NAME אליעזר /שפיגל/
 1 NAME Eliezer /Spiegel/
@@ -683,7 +687,7 @@
 1 NOTE רמת ביטחון: חזק
 1 NOTE לפי דף העד שמילא נכדו מרדכי שפיגל ב־1955, אליעזר הוא אביו של ברוך שפיגל. קודם קראתי את השם בטעות "אלימלך". בהגדלה של כתב היד כתוב "אליעזר". נכדו הבכור, אליעזר בן ה־18, נקרא כנראה על שמו.
 1 SOUR @S17@
-1 FAMS @F17@
+1 FAMS @F21@
 0 @I33@ INDI
 1 NAME ישראל מרדכי /שפיגל/
 1 NAME Israel Mordechai /Spiegel/
@@ -705,7 +709,8 @@
 1 SOUR @S117@
 1 SOUR @S119@
 1 SOUR @S62@
-1 FAMS @F18@
+1 FAMC @F25@
+1 FAMS @F22@
 0 @I34@ INDI
 1 NAME רחל /וייס/
 1 NAME Rachel /Spiegel/
@@ -719,8 +724,8 @@
 2 CONC שום הלידה של בנה זכריה (Zsigmond, 1896) היא WEISZ Roza, "ממונקאץ'". כלומר שמה האזרחי Róza, ומשפחתה (אביה יהודה וייס) הייתה ממונקאץ'.
 1 SOUR @S46@
 1 SOUR @S119@
-1 FAMC @F21@
-1 FAMS @F18@
+1 FAMC @F26@
+1 FAMS @F22@
 0 @I35@ INDI
 1 NAME יהודה /וייס/
 1 NAME Yehuda /Weisz/
@@ -729,7 +734,7 @@
 1 NOTE רמת ביטחון: חזק
 1 NOTE אביה של רחל שפיגל לבית וייס, לפי דף העד שמילא נינו מרדכי שפיגל. זו משפחת וייס אחרת, שאין לה קשר ידוע למשפחת וייס של סבא השל.
 1 SOUR @S46@
-1 FAMS @F21@
+1 FAMS @F26@
 0 @I36@ INDI
 1 NAME אלכסנדר //
 1 NAME Alexander //
@@ -739,7 +744,7 @@
 1 NOTE רמת ביטחון: חזק
 1 NOTE המצבה של בנו: "ר' ישראל זלמן ב"ר אלכסנדר חייט מווינגראווע". לא ידוע אם הגיע לארץ. "חייט" יכול להיות מקצוע או שם משפחה.
 1 SOUR @S55@
-1 FAMS @F19@
+1 FAMS @F23@
 0 @I37@ INDI
 1 NAME דורית /מילר/
 1 NAME Dorit Chana /Miller/
@@ -749,7 +754,7 @@
 2 DATE 1984
 1 NOTE נולדה ב־20.6.1984
 1 NOTE אשתו של יואב. שם המשפחה שלה טל, ובמקור ספטל (זיכרון משפחתי). השם השני שלה, חנה, הוא על שם חנה יהודית בורדוביץ' לבית ספר, אמו של נחמן ואשתו של ברוך, אחיה של סבתה שרה ספטל (זיכרון משפחתי).
-1 FAMC @F22@
+1 FAMC @F27@
 1 FAMS @F2@
 0 @I38@ INDI
 1 NAME איתן /מילר/
@@ -825,8 +830,8 @@
 1 SOUR @S125@
 1 SOUR @S137@
 1 SOUR @S147@
-1 FAMC @F23@
-1 FAMS @F22@
+1 FAMC @F28@
+1 FAMS @F27@
 0 @I45@ INDI
 1 NAME חיה /טל/
 1 NAME Chaya /Tal/
@@ -840,8 +845,8 @@
 1 NOTE מקומות: רחובות
 1 NOTE אמה של דורית. נולדה ברחובות, נפטרה ב־2026, וקבורה בבית הקברות ברחובות (זיכרון משפחתי). ב־Geni: נולדה ב־2.3.1954, נפטרה ב־8.9.2026; בת אהרן שדמי ומרים מינדל; אחיה אהובה דינר, אסתר עידן ואברהם שדמי.
 1 SOUR @S128@
-1 FAMC @F24@
-1 FAMS @F22@
+1 FAMC @F29@
+1 FAMS @F27@
 0 @I46@ INDI
 1 NAME אברהם יהודה לייב /ספטל/
 1 NAME Avraham Yehuda Leyb /Seftel/
@@ -860,8 +865,8 @@
 1 SOUR @S125@
 1 SOUR @S138@
 1 SOUR @S127@
-1 FAMC @F25@
-1 FAMS @F23@
+1 FAMC @F30@
+1 FAMS @F28@
 0 @I47@ INDI
 1 NAME שרה /ספטל/
 1 NAME Sara /Seftel/
@@ -883,8 +888,8 @@
 1 SOUR @S135@
 1 SOUR @S136@
 1 SOUR @S140@
-1 FAMC @F26@
-1 FAMS @F23@
+1 FAMC @F31@
+1 FAMS @F28@
 0 @I48@ INDI
 1 NAME אהרן /ספטל/
 1 NAME Aron /Seftel/
@@ -894,7 +899,7 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: אביו של לאון, מטרנופול; בלי תאריכים. את הפרופיל הוסיף מנהל אחר, Asaf Feig. הנכד אהרן נקרא כנראה על שמו.
 1 SOUR @S125@
-1 FAMS @F25@
+1 FAMS @F30@
 0 @I49@ INDI
 1 NAME אהרן /שדמי/
 1 NAME Aharon /Shadmi/
@@ -911,8 +916,8 @@
 2 CONC ים לפי Geni: משה ב־1909 בקדאינייאי, אברהם ב־1910/12 (מינסק או טלז), ביילה ב־1914 במינסק, אהרן ב־1918, חנה וישראל ב־1923 במינסק. כלומר המשפחה עברה מקדאינייאי למינסק בערך ב־1910.
 1 SOUR @S131@
 1 SOUR @S129@
-1 FAMC @F27@
-1 FAMS @F24@
+1 FAMC @F32@
+1 FAMS @F29@
 0 @I50@ INDI
 1 NAME מרים מינדל /שדמי/
 1 NAME Miriam Mindel /Shadmi/
@@ -925,8 +930,8 @@
 1 NOTE ב־Geni: נפטרה ב־29.12.2001 ונקברה ברחובות; בת ברוך ובתיה גוטרמן (בתיה לבית מילר, בת משה דוד מילר); אחיה חיים, שלום, צבי ומנחם גוטרמן. ברוך גוטרמן רשום שם מ־Chechanovich, ליד ביאליסטוק. משפחת מילר הזו אינה קשורה, כנראה, למילר של יואב. יואב מ
 2 CONC כיר את אחיה שלום גוטרמן (זיכרון משפחתי).
 1 SOUR @S130@
-1 FAMC @F28@
-1 FAMS @F24@
+1 FAMC @F33@
+1 FAMS @F29@
 0 @I51@ INDI
 1 NAME אריה יהודה לייב /שדמי/
 1 NAME Aryeh Yehuda Leib /Shadmi/
@@ -947,8 +952,8 @@
 1 SOUR @S133@
 1 SOUR @S132@
 1 SOUR @S149@
-1 FAMC @F29@
-1 FAMS @F27@
+1 FAMC @F34@
+1 FAMS @F32@
 0 @I52@ INDI
 1 NAME בשה לאה /שדמי/
 1 NAME Bashe Leah /Shadmi/
@@ -963,8 +968,8 @@
 1 NOTE ב־Geni: נולדה ב־30.12.1882 בקדאינייאי, נפטרה בי"א בשבט תשל"ד (2.3.1974), קבורה בהר הזיתים; בת ישראל בנימינוביץ הכהן ושרה אסתר. בערך על בנה הרב אברהם: "בתיה לאה".
 1 SOUR @S129@
 1 SOUR @S132@
-1 FAMC @F30@
-1 FAMS @F27@
+1 FAMC @F35@
+1 FAMS @F32@
 0 @I53@ INDI
 1 NAME משה אהרן /פשדמייסקי/
 1 NAME Moshe Aharon /Pshedmeiski/
@@ -976,17 +981,22 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: נולד ב־26.6.1852 בפיליפוב, מחוז סובאלק; בן אברהם וחנה; ילדיו אריה לייב, מרדכי, רחל דובה (ויטנברג) ושרה איטה (גולדשטיין).
 1 SOUR @S145@
-1 FAMC @F31@
-1 FAMS @F29@
+1 FAMC @F36@
+1 FAMS @F34@
 0 @I54@ INDI
 1 NAME ליבה אהובה /פשדמייסקי/
 1 NAME Lieba Ahuva /Pshedmeiski/
 2 TYPE aka
 1 SEX F
+1 BIRT
+2 DATE 1854
+1 DEAT
+2 DATE 1939
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: אשתו של משה אהרן ואמו של אריה לייב.
 1 SOUR @S145@
-1 FAMS @F29@
+1 FAMC @F37@
+1 FAMS @F34@
 0 @I55@ INDI
 1 NAME אברהם /פשדמייסקי/
 1 NAME Abraham /Pshedmeiski/
@@ -997,7 +1007,8 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: נולד ב־1822, בן שלמה Przedmiejski; אשתו חנה (Hirschowna, 1823).
 1 SOUR @S145@
-1 FAMS @F31@
+1 FAMC @F38@
+1 FAMS @F36@
 0 @I56@ INDI
 1 NAME ישראל הכהן /בנימינוביץ/
 1 NAME Israel HaCohen /Binyaminowitz/
@@ -1011,8 +1022,8 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: נולד ב־1851 בשטה שליד קדאינייאי, נפטר ב־1923 במינסק; בן מיכל.
 1 SOUR @S145@
-1 FAMC @F32@
-1 FAMS @F30@
+1 FAMC @F39@
+1 FAMS @F35@
 0 @I57@ INDI
 1 NAME שרה אסתר /בנימינוביץ/
 1 NAME Sarah Esther /Binyaminowitz/
@@ -1026,8 +1037,8 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: נולדה ב־1856, נפטרה ב־1949 בבוסטון; בת יהודה לייב ליפמן ובילה לבית זלצברג מקדאינייאי.
 1 SOUR @S145@
-1 FAMC @F33@
-1 FAMS @F30@
+1 FAMC @F40@
+1 FAMS @F35@
 0 @I58@ INDI
 1 NAME מיכל /בנימינוביץ/
 1 NAME Michel /Binyaminowitz/
@@ -1037,7 +1048,7 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: משטה, בלי תאריכים.
 1 SOUR @S145@
-1 FAMS @F32@
+1 FAMS @F39@
 0 @I59@ INDI
 1 NAME יהודה לייב /ליפמן/
 1 NAME Yehuda Leib /Lipman/
@@ -1051,7 +1062,8 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: 1823–1897, קדאינייאי.
 1 SOUR @S145@
-1 FAMS @F33@
+1 FAMC @F41@
+1 FAMS @F40@
 0 @I60@ INDI
 1 NAME בילה /ליפמן/
 1 NAME Beyla Bella /Lipman/
@@ -1065,7 +1077,7 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: 1831–1899, קדאינייאי.
 1 SOUR @S145@
-1 FAMS @F33@
+1 FAMS @F40@
 0 @I61@ INDI
 1 NAME ברוך /גוטרמן/
 1 NAME Baruch /Gutterman/
@@ -1075,7 +1087,8 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: מ־Chechanovich ליד ביאליסטוק, בן הרשל; ילדיו חיים, שלום, צבי, מנחם ומרים מינדל.
 1 SOUR @S130@
-1 FAMS @F28@
+1 FAMC @F42@
+1 FAMS @F33@
 0 @I62@ INDI
 1 NAME בתיה /גוטרמן/
 1 NAME Batya /Gutterman/
@@ -1084,195 +1097,199 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: בת משה דוד מילר (נפטר 1944). משפחת מילר הזו כנראה אינה קשורה למילר של יואב.
 1 SOUR @S130@
-1 FAMS @F28@
+1 FAMC @F43@
+1 FAMS @F33@
 0 @I63@ INDI
 1 NAME אורי יחזקאל /מילר/
 1 SEX M
 1 NOTE אחיו של יואב. יחזקאל על שם אחד הדודים של רחל, אמו; יואב לא זוכר בדיוק מי. (זיכרון משפחתי)
 1 FAMC @F1@
-1 FAMS @F34@
+1 FAMS @F44@
 0 @I64@ INDI
 1 NAME דן /מילר/
 1 SEX M
 1 NOTE אחיו של יואב. (זיכרון משפחתי)
 1 FAMC @F1@
-1 FAMS @F35@
+1 FAMS @F45@
 0 @I65@ INDI
 1 NAME תמר מילר /ציון/
 1 SEX F
 1 NOTE אחותו של יואב. (זיכרון משפחתי)
 1 FAMC @F1@
-1 FAMS @F36@
+1 FAMS @F46@
 0 @I66@ INDI
 1 NAME נתנאל /מילר/
 1 SEX U
 1 NOTE ילד של דן מילר. (זיכרון משפחתי)
-1 FAMC @F35@
+1 FAMC @F45@
 0 @I67@ INDI
 1 NAME תאיר /מילר/
 1 SEX U
 1 NOTE ילד של דן מילר. (זיכרון משפחתי)
-1 FAMC @F35@
+1 FAMC @F45@
 0 @I68@ INDI
 1 NAME עידו /מילר/
 1 SEX U
 1 NOTE ילד של דן מילר. (זיכרון משפחתי)
-1 FAMC @F35@
+1 FAMC @F45@
 0 @I69@ INDI
 1 NAME נגה /מילר/
 1 SEX U
 1 NOTE ילד של דן מילר. (זיכרון משפחתי)
-1 FAMC @F35@
+1 FAMC @F45@
 0 @I70@ INDI
 1 NAME איל /מילר/
 1 SEX U
 1 NOTE ילד של דן מילר. (זיכרון משפחתי)
-1 FAMC @F35@
+1 FAMC @F45@
 0 @I71@ INDI
 1 NAME אופיר /מילר/
 1 SEX U
 1 NOTE ילד של אורי מילר. (זיכרון משפחתי)
-1 FAMC @F34@
+1 FAMC @F44@
 0 @I72@ INDI
 1 NAME יועד /מילר/
 1 SEX U
 1 NOTE ילד של אורי מילר. (זיכרון משפחתי)
-1 FAMC @F34@
+1 FAMC @F44@
 0 @I73@ INDI
 1 NAME ענבר /מילר/
 1 SEX U
 1 NOTE ילד של אורי מילר. (זיכרון משפחתי)
-1 FAMC @F34@
+1 FAMC @F44@
 0 @I74@ INDI
 1 NAME לוטם /מילר/
 1 SEX U
 1 NOTE ילד של אורי מילר. (זיכרון משפחתי)
-1 FAMC @F34@
+1 FAMC @F44@
 0 @I75@ INDI
 1 NAME אשל /ציון/
 1 SEX U
 1 NOTE ילד של תמר מילר ציון. (זיכרון משפחתי)
-1 FAMC @F36@
+1 FAMC @F46@
 0 @I76@ INDI
 1 NAME ליבי /ציון/
 1 SEX U
 1 NOTE ילד של תמר מילר ציון. (זיכרון משפחתי)
-1 FAMC @F36@
+1 FAMC @F46@
 0 @I77@ INDI
 1 NAME ירדן /ציון/
 1 SEX U
 1 NOTE ילד של תמר מילר ציון. (זיכרון משפחתי)
-1 FAMC @F36@
+1 FAMC @F46@
 0 @I78@ INDI
 1 NAME שרה /בלזם/
 1 SEX F
-1 NOTE אחותה של דורית, לבית טל. (זיכרון משפחתי)
-1 FAMC @F22@
-1 FAMS @F37@
+1 NOTE אחותה של דורית, לבית טל. (זיכרון משפחתי) לפי Geni: נשואה לאבישי בלזם .
+1 SOUR @S150@
+1 FAMC @F27@
+1 FAMS @F47@
 0 @I79@ INDI
 1 NAME איל /טל/
 1 SEX M
 1 NOTE אחיה של דורית. נקרא על שם סבו אברהם יהודה לייב ("לאון") ספטל; אי"ל ראשי תיבות של אברהם יהודה לייב. (זיכרון משפחתי)
-1 FAMC @F22@
-1 FAMS @F38@
+1 FAMC @F27@
+1 FAMS @F48@
 0 @I80@ INDI
 1 NAME נתנאל יאיר /טל/
 1 SEX M
 1 NOTE אחיה של דורית. (זיכרון משפחתי)
-1 FAMC @F22@
-1 FAMS @F39@
+1 FAMC @F27@
+1 FAMS @F49@
 0 @I81@ INDI
 1 NAME אוריה /בלזם/
 1 SEX U
 1 NOTE ילד של שרה בלזם. (זיכרון משפחתי)
-1 FAMC @F37@
+1 FAMC @F47@
 0 @I82@ INDI
 1 NAME יעל /כהן/
 1 SEX F
 1 NOTE בתה של שרה בלזם. נשואה ליקיר כהן. (זיכרון משפחתי)
-1 FAMC @F37@
-1 FAMS @F40@
+1 FAMC @F47@
+1 FAMS @F50@
 0 @I83@ INDI
-1 NAME משה /בלזם/
+1 NAME משה בצלאל /בלזם/
 1 SEX U
 1 NOTE ילד של שרה בלזם. (זיכרון משפחתי)
-1 FAMC @F37@
+1 FAMC @F47@
 0 @I84@ INDI
 1 NAME דביר /בלזם/
 1 SEX U
 1 NOTE ילד של שרה בלזם. (זיכרון משפחתי)
-1 FAMC @F37@
+1 FAMC @F47@
 0 @I85@ INDI
 1 NAME תמר /בלזם/
 1 SEX U
 1 NOTE ילד של שרה בלזם. (זיכרון משפחתי)
-1 FAMC @F37@
+1 FAMC @F47@
 0 @I86@ INDI
 1 NAME אימרי /כהן/
 1 SEX U
 1 NOTE בנם של יעל ויקיר כהן. (זיכרון משפחתי)
-1 FAMC @F40@
+1 FAMC @F50@
 0 @I87@ INDI
 1 NAME נדב /טל/
 1 SEX U
 1 NOTE ילד של נתנאל טל. (זיכרון משפחתי)
-1 FAMC @F39@
+1 FAMC @F49@
 0 @I88@ INDI
 1 NAME טליה /טל/
 1 SEX U
 1 NOTE ילד של נתנאל טל. (זיכרון משפחתי)
-1 FAMC @F39@
+1 FAMC @F49@
 0 @I89@ INDI
 1 NAME עדי /טל/
 1 SEX U
 1 NOTE ילד של נתנאל טל. (זיכרון משפחתי)
-1 FAMC @F39@
+1 FAMC @F49@
 0 @I90@ INDI
 1 NAME הודיה /דויטש/
 1 SEX F
 1 NOTE בתו של איל טל. נשואה לאברהם אליישיב דויטש; יש להם ארבעה ילדים. (זיכרון משפחתי)
-1 FAMC @F38@
-1 FAMS @F41@
+1 FAMC @F48@
+1 FAMS @F51@
 0 @I91@ INDI
 1 NAME אריאל /טל/
 1 SEX U
 1 NOTE ילד של איל טל. (זיכרון משפחתי)
-1 FAMC @F38@
+1 FAMC @F48@
 0 @I92@ INDI
 1 NAME בנימין /טל/
 1 SEX U
 1 NOTE ילד של איל טל. (זיכרון משפחתי)
-1 FAMC @F38@
+1 FAMC @F48@
 0 @I93@ INDI
 1 NAME אלחנן /טל/
 1 SEX U
 1 NOTE ילד של איל טל. (זיכרון משפחתי)
-1 FAMC @F38@
+1 FAMC @F48@
 0 @I94@ INDI
 1 NAME חגית /טל/
 1 SEX U
 1 NOTE ילד של איל טל. (זיכרון משפחתי)
-1 FAMC @F38@
+1 FAMC @F48@
 0 @I95@ INDI
 1 NAME ידידיה /דויטש/
 1 SEX U
 1 NOTE ילד של הודיה ואברהם אליישיב דויטש. (זיכרון משפחתי)
-1 FAMC @F41@
+1 FAMC @F51@
 0 @I96@ INDI
 1 NAME אסתר /דויטש/
 1 SEX U
 1 NOTE ילד של הודיה ואברהם אליישיב דויטש. (זיכרון משפחתי)
-1 FAMC @F41@
+1 FAMC @F51@
 0 @I97@ INDI
 1 NAME יונתן מנחם /דויטש/
 1 SEX U
 1 NOTE ילד של הודיה ואברהם אליישיב דויטש. (זיכרון משפחתי)
-1 FAMC @F41@
+1 FAMC @F51@
 0 @I98@ INDI
-1 NAME  //
+1 NAME יעל /דויטש/
 1 SEX U
-1 NOTE הילד הרביעי של הודיה ואברהם אליישיב דויטש; יואב לא זכר את השם. (זיכרון משפחתי)
-1 FAMC @F41@
+1 NOTE רמת ביטחון: רמז
+1 NOTE הילד הרביעי של הודיה ואברהם אליישיב דויטש; השם לפי Geni .
+1 SOUR @S150@
+1 FAMC @F51@
 0 @I99@ INDI
 1 NAME ברוך /וייס/
 1 SEX M
@@ -1286,7 +1303,7 @@
 1 SOUR @S122@
 1 SOUR @S123@
 1 FAMC @F4@
-1 FAMS @F42@
+1 FAMS @F52@
 0 @I100@ INDI
 1 NAME חנה דבורה /וייס/
 1 SEX U
@@ -1299,7 +1316,7 @@
 1 SOUR @S29@
 1 FAMC @F4@
 0 @I101@ INDI
-1 NAME נחום /מילר/
+1 NAME נחום נפתלי /מילר/
 1 NAME Nochem Nachum /Miller/
 2 TYPE aka
 1 SEX M
@@ -1307,7 +1324,7 @@
 1 NOTE ב־Geni: אביו של רפאל חיים מילר; אשתו נעמי. על המצבה של בתו קלרה בוויניפג: "בת ר' נחום".
 1 SOUR @S8@
 1 SOUR @S88@
-1 FAMS @F14@
+1 FAMS @F15@
 0 @I102@ INDI
 1 NAME נעמי //
 1 NAME Naomi /Miller/
@@ -1316,7 +1333,7 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: אשתו של נחום מילר ואמו של רפאל חיים.
 1 SOUR @S8@
-1 FAMS @F14@
+1 FAMS @F15@
 0 @I103@ INDI
 1 NAME טובה /וייס/
 1 SEX U
@@ -1439,8 +1456,8 @@
 1 SOUR @S47@
 1 SOUR @S62@
 1 SOUR @S119@
-1 FAMC @F18@
-1 FAMS @F43@
+1 FAMC @F22@
+1 FAMS @F53@
 0 @I115@ INDI
 1 NAME Ernest /שפיגל/
 1 SEX U
@@ -1448,7 +1465,7 @@
 2 DATE 1923
 1 NOTE במפקד 1930 בסומוטור, בבית של Zigmund ו־Helena שפיגל. גורלו/ה לא ידוע עדיין.
 1 SOUR @S62@
-1 FAMC @F43@
+1 FAMC @F53@
 0 @I116@ INDI
 1 NAME Edit /שפיגל/
 1 SEX U
@@ -1456,7 +1473,7 @@
 2 DATE 1924
 1 NOTE במפקד 1930 בסומוטור, בבית של Zigmund ו־Helena שפיגל. גורלו/ה לא ידוע עדיין.
 1 SOUR @S62@
-1 FAMC @F43@
+1 FAMC @F53@
 0 @I117@ INDI
 1 NAME Piroska /שפיגל/
 1 SEX U
@@ -1464,7 +1481,7 @@
 2 DATE 1926
 1 NOTE במפקד 1930 בסומוטור, בבית של Zigmund ו־Helena שפיגל. גורלו/ה לא ידוע עדיין.
 1 SOUR @S62@
-1 FAMC @F43@
+1 FAMC @F53@
 0 @I118@ INDI
 1 NAME Sára /שפיגל/
 1 SEX U
@@ -1472,7 +1489,7 @@
 2 DATE 1927
 1 NOTE במפקד 1930 בסומוטור, בבית של Zigmund ו־Helena שפיגל. גורלו/ה לא ידוע עדיין.
 1 SOUR @S62@
-1 FAMC @F43@
+1 FAMC @F53@
 0 @I119@ INDI
 1 NAME Alexander /שפיגל/
 1 SEX U
@@ -1480,7 +1497,7 @@
 2 DATE 1929
 1 NOTE במפקד 1930 בסומוטור, בבית של Zigmund ו־Helena שפיגל. גורלו/ה לא ידוע עדיין.
 1 SOUR @S62@
-1 FAMC @F43@
+1 FAMC @F53@
 0 @I120@ INDI
 1 NAME Ľudovít /שפיגל/
 1 SEX U
@@ -1488,7 +1505,7 @@
 2 DATE 1930
 1 NOTE במפקד 1930 בסומוטור, בבית של Zigmund ו־Helena שפיגל. גורלו/ה לא ידוע עדיין.
 1 SOUR @S62@
-1 FAMC @F43@
+1 FAMC @F53@
 0 @I121@ INDI
 1 NAME רפאל חיים /מילר/
 1 NAME Raphael Chaim /Miller/
@@ -1552,7 +1569,7 @@
 2 DATE 1935
 1 NOTE אחיה של בת שבע, לפי Geni.
 1 FAMC @F8@
-1 FAMS @F44@
+1 FAMS @F54@
 0 @I129@ INDI
 1 NAME איטה /קציר־קורצהנד/
 1 SEX U
@@ -1569,7 +1586,7 @@
 1 NAME גרשון /רוקח/
 1 SEX U
 1 NOTE נכדו של גרשון רוקח (1901–1948) ובן דודו של גרשון מילר. נשוי ליעל, בתה של אהובה דינר (זיכרון משפחתי).
-1 FAMC @F44@
+1 FAMC @F54@
 0 @I132@ INDI
 1 NAME חיים /שטיינברג/
 1 SEX U
@@ -1605,8 +1622,8 @@
 1 DEAT
 2 DATE 1962
 1 NOTE אשתו של יעקב שוורץ. בנה משה בריסק גדל בבית היתומים דיסקין ועבר לדרום אפריקה. נפטרה ברודזיה (זיכרון משפחתי).
-1 FAMC @F12@
-1 FAMS @F45@
+1 FAMC @F13@
+1 FAMS @F55@
 0 @I137@ INDI
 1 NAME ישראל זלמן /מילר/
 1 SEX M
@@ -1615,16 +1632,16 @@
 1 DEAT
 2 DATE 1965
 1 NOTE אשתו בלה; גרו בגן יבנה. בנם רפאל ואשתו רחל (זיכרון משפחתי).
-1 FAMC @F12@
-1 FAMS @F46@
+1 FAMC @F13@
+1 FAMS @F56@
 0 @I138@ INDI
 1 NAME יעקב /מילר/
 1 SEX M
 1 BIRT
 2 DATE 1905
 1 NOTE נישא לאידה בגן יבנה. היגר לרודזיה ב־1938 ועבד שם בנגרות. חזר לארץ, נפטר בעפולה ונקבר בשדמות דבורה. בניו: יוסף (ג'ו), שנולד בארץ, ורלף, שנולד ברודזיה (זיכרון משפחתי).
-1 FAMC @F12@
-1 FAMS @F47@
+1 FAMC @F13@
+1 FAMS @F57@
 0 @I139@ INDI
 1 NAME חנה /קפלן/
 1 SEX U
@@ -1632,7 +1649,7 @@
 2 DATE 1908
 1 DEAT
 2 DATE 1981
-1 FAMC @F12@
+1 FAMC @F13@
 0 @I140@ INDI
 1 NAME משה יצחק /מילר/
 1 SEX M
@@ -1641,8 +1658,8 @@
 1 DEAT
 2 DATE 1978
 1 NOTE נשא את יפה בארץ. גרו בקונגו הבלגית, שם היה בעל מוסך. חזרו לארץ עם ילדיהם, סופיה ושילו, וגרו בסביון (זיכרון משפחתי).
-1 FAMC @F12@
-1 FAMS @F48@
+1 FAMC @F13@
+1 FAMS @F58@
 0 @I141@ INDI
 1 NAME סם /מילר/
 1 SEX U
@@ -1651,44 +1668,44 @@
 1 DEAT
 2 DATE 1975
 1 NOTE שמואל. היה שען ברודזיה ובעל חנות תכשיטים בסולסברי. נשא את סילביה ב־7.7.1940, והיא נפטרה ברודזיה ב־1966. הוא נפטר בארץ ב־1975 (זיכרון משפחתי).
-1 FAMC @F12@
+1 FAMC @F13@
 0 @I142@ INDI
 1 NAME שרה /צימנר/
 1 SEX U
 1 DEAT
 2 DATE 1980
 1 NOTE הצעירה מכולם (בתמונה מ־1920 היא "שרה הקטנה"). גרה ברודזיה (זיכרון משפחתי).
-1 FAMC @F12@
+1 FAMC @F13@
 0 @I143@ INDI
 1 NAME משה /בריסק/
 1 SEX U
 1 NOTE בנה של לאה רחל ויעקב שוורץ. גדל בבית היתומים דיסקין ועבר לדרום אפריקה (זיכרון משפחתי).
-1 FAMC @F45@
+1 FAMC @F55@
 0 @I144@ INDI
 1 NAME רפאל /מילר/
 1 SEX U
 1 NOTE בנם של ישראל זלמן ובלה מילר; אשתו רחל (זיכרון משפחתי).
-1 FAMC @F46@
+1 FAMC @F56@
 0 @I145@ INDI
 1 NAME יוסף /מילר/
 1 SEX U
 1 NOTE בנו של יעקב (ינקל) ואידה מילר; נולד בארץ (זיכרון משפחתי).
-1 FAMC @F47@
+1 FAMC @F57@
 0 @I146@ INDI
 1 NAME רלף /מילר/
 1 SEX U
 1 NOTE בנו של יעקב (ינקל) ואידה מילר; נולד ברודזיה (זיכרון משפחתי).
-1 FAMC @F47@
+1 FAMC @F57@
 0 @I147@ INDI
 1 NAME סופיה /מילר/
 1 SEX U
 1 NOTE בתם של משה יצחק ויפה מילר (זיכרון משפחתי).
-1 FAMC @F48@
+1 FAMC @F58@
 0 @I148@ INDI
 1 NAME שילו /מילר/
 1 SEX U
 1 NOTE ילד של משה יצחק ויפה מילר (זיכרון משפחתי).
-1 FAMC @F48@
+1 FAMC @F58@
 0 @I149@ INDI
 1 NAME פיליפ /מילר/
 1 SEX U
@@ -1697,7 +1714,7 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE לפי Geni: נולד בקובנה, נפטר בארה"ב.
 1 SOUR @S8@
-1 FAMC @F14@
+1 FAMC @F15@
 0 @I150@ INDI
 1 NAME קלרה /פרידמן/
 1 SEX F
@@ -1707,52 +1724,52 @@
 2 DATE 1936
 1 NOTE חנה חייקע. נולדה בירושלים ב־13.8.1881, נפטרה בוויניפג ב־17.4.1936 (המצבה: "בת ר' נחום"). בעלה Morris (Maurice) Freedman, יליד רוסיה, נגר מחרטה. שבעה ילדים: חיים (Hymie, 1907), שרה, הארי, ויליאם, רוז, אן, אדית. במפקד 1931: נולדה ב־Palestine,
 2 CONC  ושני הוריה נולדו ברוסיה
-1 FAMC @F14@
-1 FAMS @F49@
+1 FAMC @F15@
+1 FAMS @F59@
 0 @I151@ INDI
 1 NAME אדית /מילר/
 1 SEX U
 1 NOTE רמת ביטחון: רמז
 1 NOTE לפי Geni: נולדה בקובנה, נפטרה בארה"ב.
 1 SOUR @S8@
-1 FAMC @F14@
+1 FAMC @F15@
 0 @I152@ INDI
 1 NAME חיים /פרידמן/
 1 SEX U
 1 BIRT
 2 DATE 1907
 1 NOTE ילד/ה של קלרה ו־Morris (Maurice) פרידמן, וויניפג.
-1 FAMC @F49@
+1 FAMC @F59@
 0 @I153@ INDI
 1 NAME שרה /פרידמן/
 1 SEX U
 1 NOTE ילד/ה של קלרה ו־Morris (Maurice) פרידמן, וויניפג.
-1 FAMC @F49@
+1 FAMC @F59@
 0 @I154@ INDI
 1 NAME הארי /פרידמן/
 1 SEX U
 1 NOTE ילד/ה של קלרה ו־Morris (Maurice) פרידמן, וויניפג.
-1 FAMC @F49@
+1 FAMC @F59@
 0 @I155@ INDI
 1 NAME ויליאם /פרידמן/
 1 SEX U
 1 NOTE ילד/ה של קלרה ו־Morris (Maurice) פרידמן, וויניפג.
-1 FAMC @F49@
+1 FAMC @F59@
 0 @I156@ INDI
 1 NAME רוז /פרידמן/
 1 SEX U
 1 NOTE ילד/ה של קלרה ו־Morris (Maurice) פרידמן, וויניפג.
-1 FAMC @F49@
+1 FAMC @F59@
 0 @I157@ INDI
 1 NAME אן /פרידמן/
 1 SEX U
 1 NOTE ילד/ה של קלרה ו־Morris (Maurice) פרידמן, וויניפג.
-1 FAMC @F49@
+1 FAMC @F59@
 0 @I158@ INDI
 1 NAME אדית /פרידמן/
 1 SEX U
 1 NOTE ילד/ה של קלרה ו־Morris (Maurice) פרידמן, וויניפג.
-1 FAMC @F49@
+1 FAMC @F59@
 0 @I159@ INDI
 1 NAME אהרן /ספטל/
 1 SEX M
@@ -1760,83 +1777,91 @@
 2 DATE 1949
 1 NOTE אח גדול; עלה לפני חיים. נולד ב־30.8.1949; ילדיו: אריק, אביב, אסף ואלון ספטל (זיכרון משפחתי)
 1 SOUR @S134@
-1 FAMC @F23@
-1 FAMS @F50@
+1 FAMC @F28@
+1 FAMS @F60@
 0 @I160@ INDI
 1 NAME צבי יוסף /ספטל/
 1 SEX M
 1 DEAT
 2 DATE 2026
 1 NOTE אח צעיר; עלה אחרי חיים, אולי עם האב; נפטר ב־28.4.2026 (זיכרון משפחתי). ב־Geni יש לו שני פרופילים, "Zvika" ו־"Tzvi Yosef"; ילדיו: אריאל ושרית ספטל (זיכרון משפחתי). ב־Geni הבת רשומה "sara seftel"
-1 FAMC @F23@
-1 FAMS @F51@
+1 FAMC @F28@
+1 FAMS @F61@
 0 @I161@ INDI
 1 NAME אריק /ספטל/
 1 SEX U
 1 NOTE בנו של אהרן ספטל (זיכרון משפחתי).
-1 FAMC @F50@
+1 FAMC @F60@
 0 @I162@ INDI
 1 NAME אביב /ספטל/
 1 SEX U
 1 NOTE בנו של אהרן ספטל (זיכרון משפחתי).
-1 FAMC @F50@
+1 FAMC @F60@
 0 @I163@ INDI
 1 NAME אסף /ספטל/
 1 SEX U
 1 NOTE בנו של אהרן ספטל (זיכרון משפחתי).
-1 FAMC @F50@
+1 FAMC @F60@
 0 @I164@ INDI
 1 NAME אלון /ספטל/
 1 SEX U
 1 NOTE בנו של אהרן ספטל (זיכרון משפחתי).
-1 FAMC @F50@
+1 FAMC @F60@
 0 @I165@ INDI
 1 NAME אריאל /ספטל/
 1 SEX U
 1 NOTE ילד של צביקה ספטל (זיכרון משפחתי).
-1 FAMC @F51@
+1 FAMC @F61@
 0 @I166@ INDI
 1 NAME שרית /ספטל/
 1 SEX U
 1 NOTE בתו של צביקה ספטל (זיכרון משפחתי). ב־Geni רשומה "sara seftel".
-1 FAMC @F51@
+1 FAMC @F61@
 0 @I167@ INDI
 1 NAME אהובה /דינר/
 1 SEX F
-1 NOTE נפטרה. שם המשפחה לפי Geni (זיכרון משפחתי).
+1 BIRT
+2 DATE 1945
+1 DEAT
+2 DATE 2021
+1 NOTE נפטרה. שם המשפחה לפי Geni (זיכרון משפחתי). לפי Geni: 1945–2021, נשואה לישראל דינר .
 1 SOUR @S128@
-1 FAMC @F24@
-1 FAMS @F52@
+1 SOUR @S150@
+1 FAMC @F29@
+1 FAMS @F62@
 0 @I168@ INDI
 1 NAME אסתר /עידן/
-1 SEX U
-1 NOTE אחותה של חיה (זיכרון משפחתי).
-1 FAMC @F24@
+1 SEX F
+1 NOTE אחותה של חיה (זיכרון משפחתי). לפי Geni: נשואה לניסים ציון עידן .
+1 SOUR @S150@
+1 FAMC @F29@
+1 FAMS @F63@
 0 @I169@ INDI
 1 NAME אברהם /שדמי/
-1 SEX U
+1 SEX M
 1 NOTE אחיה של חיה (זיכרון משפחתי).
-1 FAMC @F24@
+1 FAMC @F29@
+1 FAMS @F64@
 0 @I170@ INDI
 1 NAME יעל /רוקח/
 1 SEX U
 1 NOTE בתה של אהובה דינר. נשואה לגרשון רוקח, נכדו של גרשון רוקח (1901–1948) (זיכרון משפחתי).
-1 FAMC @F52@
+1 FAMC @F62@
 0 @I171@ INDI
 1 NAME עדנה /גרטנר/
 1 SEX U
 1 NOTE ילד/ה של אהובה דינר (זיכרון משפחתי).
-1 FAMC @F52@
+1 FAMC @F62@
 0 @I172@ INDI
 1 NAME אפרת /קפלין/
 1 SEX U
 1 NOTE ילד/ה של אהובה דינר (זיכרון משפחתי).
-1 FAMC @F52@
+1 FAMC @F62@
 0 @I173@ INDI
 1 NAME שמעון מנחם /דינר/
 1 SEX U
 1 NOTE ילד/ה של אהובה דינר (זיכרון משפחתי).
-1 FAMC @F52@
+1 FAMC @F62@
 0 @I174@ INDI
 1 NAME אברהם /בורדוביץ'/
 1 SEX M
@@ -1845,7 +1870,8 @@
 1 SOUR @S141@
 1 SOUR @S142@
 1 SOUR @S143@
-1 FAMS @F26@
+1 FAMS @F31@
+1 FAMS @F65@
 0 @I175@ INDI
 1 NAME ברוך יהודה אריה /בורדוביץ'/
 1 SEX M
@@ -1856,8 +1882,8 @@
 1 SOUR @S140@
 1 SOUR @S139@
 1 SOUR @S144@
-1 FAMC @F26@
-1 FAMS @F53@
+1 FAMC @F65@
+1 FAMS @F66@
 0 @I176@ INDI
 1 NAME נחמה רוטברגר מירקוס, לבית /בורדוביץ'/
 1 SEX F
@@ -1867,8 +1893,8 @@
 2 DATE 1992
 1 NOTE אחותה של שרה (זיכרון משפחתי). בת אברהם בורדוביץ, נפטרה בי' באייר תשנ"ב (1992). נישאה פעמיים, ולכן שני שמות המשפחה; על המצבה "רוטברגר", ולפי יואב "רוטנברג". אמו של צבי מירקוס (זיכרון משפחתי).
 1 SOUR @S141@
-1 FAMC @F26@
-1 FAMS @F54@
+1 FAMC @F65@
+1 FAMS @F67@
 0 @I177@ INDI
 1 NAME יצחק שמחה /בורדוביץ'/
 1 SEX U
@@ -1876,7 +1902,7 @@
 2 DATE 2005
 1 NOTE אחיה של שרה (זיכרון משפחתי). בן אברהם בורדוביץ, נפטר בט' בכסלו תשס"ו (10.12.2005). היה נשוי, בלי ילדים (זיכרון משפחתי).
 1 SOUR @S142@
-1 FAMC @F26@
+1 FAMC @F65@
 0 @I178@ INDI
 1 NAME שלום מאיר /בורדוביץ'/
 1 SEX M
@@ -1885,8 +1911,8 @@
 1 NOTE אחיה של שרה (זיכרון משפחתי). נפטר ב־28.11.2009, קבור ברחובות מזרח עם חוה רבקה (נפטרה 2012); ברשומה מופיעים האבות אברהם וברוך, כלומר שלום הוא בן אברהם, וחוה רבקה, אשתו כנראה, בת ברוך. ילדיו: דוד בורדוביץ', סוזי (שושנה) גרובר ואסתר לניאדו (זי
 2 CONC כרון משפחתי). ילדיו של דוד: מיכל גרשי, גבי בורדוביץ' ואורית (בעלה מיכאל) (זיכרון משפחתי).
 1 SOUR @S143@
-1 FAMC @F26@
-1 FAMS @F55@
+1 FAMC @F65@
+1 FAMS @F68@
 0 @I179@ INDI
 1 NAME נחמן משה /בורדוביץ'/
 1 SEX M
@@ -1897,69 +1923,69 @@
 1 NOTE נולד בבואנוס איירס ב־31.5.1946, נפטר בשמיני עצרת תשע"ד (2013) בקרני שומרון . בנם של ברוך יהודה אריה וחנה יהודית. בן דודו של חיים טל (זיכרון משפחתי).
 1 SOUR @S139@
 1 SOUR @S144@
-1 FAMC @F53@
-1 FAMS @F56@
+1 FAMC @F66@
+1 FAMS @F69@
 0 @I180@ INDI
 1 NAME יוסי /בורדוביץ'/
 1 SEX U
 1 NOTE ילד/ה של נחמן בורדוביץ' (זיכרון משפחתי). הכין עץ שורשים של המשפחה ב־MyHeritage.
-1 FAMC @F56@
+1 FAMC @F69@
 0 @I181@ INDI
 1 NAME חנן /בורדוביץ'/
 1 SEX U
 1 NOTE ילד/ה של נחמן בורדוביץ' (זיכרון משפחתי).
-1 FAMC @F56@
+1 FAMC @F69@
 0 @I182@ INDI
 1 NAME ורדה //
 1 SEX U
 1 NOTE ילד/ה של נחמן בורדוביץ' (זיכרון משפחתי).
-1 FAMC @F56@
+1 FAMC @F69@
 0 @I183@ INDI
 1 NAME מייקי /בורדוביץ'/
 1 SEX U
 1 NOTE ילד/ה של נחמן בורדוביץ' (זיכרון משפחתי).
-1 FAMC @F56@
+1 FAMC @F69@
 0 @I184@ INDI
 1 NAME חנה //
 1 SEX U
 1 NOTE ילד/ה של נחמן בורדוביץ' (זיכרון משפחתי).
-1 FAMC @F56@
+1 FAMC @F69@
 0 @I185@ INDI
 1 NAME צבי /מירקוס/
 1 SEX U
 1 NOTE בנה של נחמה (זיכרון משפחתי).
-1 FAMC @F54@
+1 FAMC @F67@
 0 @I186@ INDI
 1 NAME דוד /בורדוביץ'/
 1 SEX M
 1 NOTE בנו של שלום מאיר בורדוביץ'; בן דודו של חיים טל. אשתו שושנה. ב־1984 העלה את קבר דודתו שרה ספטל מארגנטינה לרחובות (זיכרון משפחתי).
-1 FAMC @F55@
-1 FAMS @F57@
+1 FAMC @F68@
+1 FAMS @F70@
 0 @I187@ INDI
 1 NAME סוזי /גרובר/
 1 SEX U
 1 NOTE בתו של שלום מאיר בורדוביץ' (זיכרון משפחתי).
-1 FAMC @F55@
+1 FAMC @F68@
 0 @I188@ INDI
 1 NAME אסתר /לניאדו/
 1 SEX U
 1 NOTE בתו של שלום מאיר בורדוביץ' (זיכרון משפחתי).
-1 FAMC @F55@
+1 FAMC @F68@
 0 @I189@ INDI
 1 NAME מיכל /גרשי/
 1 SEX U
 1 NOTE ילד/ה של דוד בורדוביץ'. (זיכרון משפחתי)
-1 FAMC @F57@
+1 FAMC @F70@
 0 @I190@ INDI
 1 NAME גבי /בורדוביץ'/
 1 SEX U
 1 NOTE ילד/ה של דוד בורדוביץ'. (זיכרון משפחתי)
-1 FAMC @F57@
+1 FAMC @F70@
 0 @I191@ INDI
 1 NAME אורית //
 1 SEX U
 1 NOTE ילד/ה של דוד בורדוביץ'. בעלה מיכאל. (זיכרון משפחתי)
-1 FAMC @F57@
+1 FAMC @F70@
 0 @I192@ INDI
 1 NAME משה /שדמי/
 1 SEX U
@@ -1968,7 +1994,7 @@
 1 NOTE רמת ביטחון: רמז
 1 NOTE ב־Geni: נולד ב־10.8.1909 בקדאינייאי.
 1 SOUR @S145@
-1 FAMC @F27@
+1 FAMC @F32@
 0 @I193@ INDI
 1 NAME הרב אברהם /שדמי/
 1 SEX M
@@ -1982,8 +2008,8 @@
 1 SOUR @S132@
 1 SOUR @S148@
 1 SOUR @S145@
-1 FAMC @F27@
-1 FAMS @F58@
+1 FAMC @F32@
+1 FAMS @F71@
 0 @I194@ INDI
 1 NAME ביילה ברטה /הרטמן/
 1 SEX F
@@ -1994,8 +2020,8 @@
 1 NOTE ב־Geni: נולדה ב־1914 במינסק, נפטרה בכ"ח בתמוז תשמ"א, קבורה בחלקה המשפחתית בהר הזיתים. דורית מאשרת שהוא/היא אח/ות של אהרן (זיכרון משפחתי). בנה הוא כנראה הרב יוסף הרטמן, שבוויקיפדיה מוזכר כאחיינו של הרב אברהם .
 1 SOUR @S145@
 1 SOUR @S148@
-1 FAMC @F27@
-1 FAMS @F59@
+1 FAMC @F32@
+1 FAMS @F72@
 0 @I195@ INDI
 1 NAME חנה /דרומי/
 1 SEX F
@@ -2008,8 +2034,8 @@
 2 CONC 06.
 1 SOUR @S145@
 1 SOUR @S149@
-1 FAMC @F27@
-1 FAMS @F60@
+1 FAMC @F32@
+1 FAMS @F73@
 0 @I196@ INDI
 1 NAME ר' ישראל /שדמי/
 1 SEX U
@@ -2020,74 +2046,1258 @@
 1 NOTE קבור בהר הזיתים, "ב"ר אריה לייב שדמי", "פעל רבות להצלת ילדי ישראל לתורה". ב־Geni: נולד ב־6.12.1923 במינסק ונפטר במנצ'סטר . דורית מאשרת שהוא/היא אח/ות של אהרן (זיכרון משפחתי). אשתו שרה, "הדודה מאנגליה" (זיכרון משפחתי).
 1 SOUR @S133@
 1 SOUR @S145@
-1 FAMC @F27@
+1 FAMC @F32@
 0 @I197@ INDI
 1 NAME הרב אהרן /שדמי/
 1 SEX U
 1 NOTE בנו של הרב אברהם שדמי ומרים דבורה, בת הרב חרל"פ. לפי ויקיפדיה נולדו להם חמישה ילדים; כאן רק השניים שהיא מזכירה.
 1 SOUR @S148@
-1 FAMC @F58@
+1 FAMC @F71@
 0 @I198@ INDI
 1 NAME הרב זבולון /שדמי/
 1 SEX U
 1 NOTE בנו של הרב אברהם שדמי ומרים דבורה, בת הרב חרל"פ. לפי ויקיפדיה נולדו להם חמישה ילדים; כאן רק השניים שהיא מזכירה.
 1 SOUR @S148@
-1 FAMC @F58@
+1 FAMC @F71@
 0 @I199@ INDI
 1 NAME הרב יוסף /הרטמן/
 1 SEX U
 1 NOTE לפי ויקיפדיה, אחיינו של הרב אברהם שדמי; כנראה בנה של ביילה הרטמן.
 1 SOUR @S148@
-1 FAMC @F59@
+1 FAMC @F72@
 0 @I200@ INDI
 1 NAME הרב שמעון /דרומי/
 1 SEX U
 1 NOTE בנם של חנה והרב ישראל אהרן דרומי.
 1 SOUR @S149@
-1 FAMC @F60@
+1 FAMC @F73@
 0 @I201@ INDI
 1 NAME שלום /גוטרמן/
 1 SEX U
 1 NOTE אחיה של מרים שדמי, לפי Geni; יואב מכיר אותו (זיכרון משפחתי).
-1 FAMC @F28@
+1 FAMC @F33@
 0 @I202@ INDI
 1 NAME חיים /גוטרמן/
 1 SEX U
 1 NOTE רמת ביטחון: רמז
 1 NOTE אחיה של מרים שדמי, לפי Geni.
-1 FAMC @F28@
+1 FAMC @F33@
 0 @I203@ INDI
 1 NAME צבי /גוטרמן/
 1 SEX U
 1 NOTE רמת ביטחון: רמז
 1 NOTE אחיה של מרים שדמי, לפי Geni.
-1 FAMC @F28@
+1 FAMC @F33@
 0 @I204@ INDI
 1 NAME מנחם /גוטרמן/
 1 SEX U
 1 NOTE רמת ביטחון: רמז
 1 NOTE אחיה של מרים שדמי, לפי Geni.
-1 FAMC @F28@
+1 FAMC @F33@
 0 @I205@ INDI
 1 NAME יעקב /וייס/
 1 SEX U
 1 NOTE ילד/ה של ברוך ובלומה וייס. (זיכרון משפחתי)
-1 FAMC @F42@
+1 FAMC @F52@
 0 @I206@ INDI
 1 NAME ענת /כ"ץ/
 1 SEX U
 1 NOTE ילד/ה של ברוך ובלומה וייס. נשואה ליניב כ"ץ. (זיכרון משפחתי)
-1 FAMC @F42@
+1 FAMC @F52@
 0 @I207@ INDI
 1 NAME יעל /פז/
 1 SEX U
 1 NOTE ילד/ה של ברוך ובלומה וייס. נשואה לשחר פז. (זיכרון משפחתי)
-1 FAMC @F42@
+1 FAMC @F52@
 0 @I208@ INDI
 1 NAME אריאל /וייס/
 1 SEX U
 1 NOTE ילד/ה של ברוך ובלומה וייס. (זיכרון משפחתי)
-1 FAMC @F42@
+1 FAMC @F52@
+0 @I209@ INDI
+1 NAME ר' משה /זוסמן/
+1 NAME Moshe /Zussman/
+2 TYPE aka
+1 SEX M
+1 BIRT
+2 DATE ABT 1840
+1 DEAT
+2 DATE 1870
+1 NOTE רמת ביטחון: רמז
+1 NOTE ב־Geni: אביו של בנימין יצחק זוסמן. על כרטיס הקבר של בנו בהר הזיתים: "הרב בנימין יצחק בהר משה".
+1 SOUR @S10@
+1 SOUR @S24@
+1 FAMC @F74@
+1 FAMS @F17@
+0 @I210@ INDI
+1 NAME בתיה //
+1 NAME Batya /Zussman/
+2 TYPE aka
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE ב־Geni: אמו של בנימין יצחק זוסמן.
+1 SOUR @S10@
+1 FAMS @F17@
+0 @I211@ INDI
+1 NAME יוסף אריה לייב הכהן /היימן/
+1 NAME Yosef Aryeh Leyb HaCohen /Heyman/
+2 TYPE aka
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE ב־Geni: אביה של חנה זוסמן, לבית היימן.
+1 SOUR @S11@
+1 FAMC @F75@
+1 FAMS @F18@
+0 @I212@ INDI
+1 NAME מרים /מריאשה/
+1 NAME Miryam Maryasha /Heyman/
+2 TYPE aka
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE ב־Geni: אמה של חנה זוסמן, לבית היימן.
+1 SOUR @S11@
+1 FAMC @F76@
+1 FAMS @F18@
+0 @I213@ INDI
+1 NAME ר' בנימין /זוסמן/
+1 SEX M
+1 BIRT
+2 DATE ABT 1810
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F77@
+1 FAMS @F74@
+0 @I214@ INDI
+1 NAME ר' משה /זוסמן/
+1 SEX M
+1 BIRT
+2 DATE ABT 1780
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F77@
+0 @I215@ INDI
+1 NAME חיים הכהן /היימן/
+1 SEX M
+1 BIRT
+2 DATE ABT 1800
+1 DEAT
+2 DATE 1904
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F75@
+0 @I216@ INDI
+1 NAME מרדכי /היימן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F75@
+0 @I217@ INDI
+1 NAME ישראל משה פישל הכהן /לאפין/
+1 SEX M
+1 BIRT
+2 DATE 1810
+1 DEAT
+2 DATE 1890
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni: נפטר בירושלים .
+1 SOUR @S150@
+1 FAMC @F78@
+1 FAMS @F76@
+0 @I218@ INDI
+1 NAME שרה פראדל הכהן /לאפין/
+1 SEX F
+1 DEAT
+2 DATE 1902
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F79@
+1 FAMS @F76@
+0 @I219@ INDI
+1 NAME אריה ליב הכהן לאפין, /מהורדנא/
+1 SEX M
+1 DEAT
+2 DATE 1868
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni: נפטר בירושלים .
+1 SOUR @S150@
+1 FAMC @F80@
+1 FAMS @F78@
+0 @I220@ INDI
+1 NAME משה הכהן /לאפין/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F80@
+0 @I221@ INDI
+1 NAME חיה לאה /יפה/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F76@
+0 @I222@ INDI
+1 NAME אליעזר /לאפין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F76@
+0 @I223@ INDI
+1 NAME בצלאל צ'ארלס הכהן /לאפין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F76@
+0 @I224@ INDI
+1 NAME אברהם אלכסנדר הכהן /לאפין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F76@
+0 @I225@ INDI
+1 NAME שלמה /לאפין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F76@
+0 @I226@ INDI
+1 NAME יעקב /לאפין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F76@
+0 @I227@ INDI
+1 NAME אברהם גרשון /חרל"פ/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F81@
+1 FAMS @F79@
+1 FAMS @F82@
+0 @I228@ INDI
+1 NAME אלקה /חרל"פ/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F79@
+0 @I229@ INDI
+1 NAME Feiga /Cohen/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F82@
+0 @I230@ INDI
+1 NAME חנה אסתר /"אבריסק"/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F82@
+0 @I231@ INDI
+1 NAME דוד שלמה /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F82@
+0 @I232@ INDI
+1 NAME יחזקאל "פולוצק" /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F82@
+0 @I233@ INDI
+1 NAME בצלאל /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F82@
+0 @I234@ INDI
+1 NAME לאה /בויארין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F82@
+0 @I235@ INDI
+1 NAME משקה /רוזנטל/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F82@
+0 @I236@ INDI
+1 NAME רבקה רחל /סולובייצ'יק/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F82@
+0 @I237@ INDI
+1 NAME זאב /חרל"פ/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F83@
+1 FAMS @F81@
+1 FAMS @F84@
+0 @I238@ INDI
+1 NAME גיטל /חרל"פ/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F81@
+0 @I239@ INDI
+1 NAME רבי אפרים אליעזר צבי הירש חרל"פ, "הגאון /ממזריטש"/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F84@
+0 @I240@ INDI
+1 NAME משה אריה /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F84@
+0 @I241@ INDI
+1 NAME יעקב /קונביצר/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F84@
+0 @I242@ INDI
+1 NAME משקה לאה /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F84@
+0 @I243@ INDI
+1 NAME אברהם /חרל"פ/
+1 SEX M
+1 BIRT
+2 DATE ABT 1740
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F83@
+1 FAMS @F85@
+0 @I244@ INDI
+1 NAME פייגא /חרל"פ/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F83@
+0 @I245@ INDI
+1 NAME זבולון זאוול /סר/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F85@
+0 @I246@ INDI
+1 NAME רבי יהודה ליב /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F85@
+0 @I247@ INDI
+1 NAME משה /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F85@
+0 @I248@ INDI
+1 NAME חיה /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F85@
+0 @I249@ INDI
+1 NAME יוסף /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F85@
+0 @I250@ INDI
+1 NAME אהרן וולף /חרל"פ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F85@
+0 @I251@ INDI
+1 NAME מאיר /היימן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F18@
+0 @I252@ INDI
+1 NAME דב בער /היימן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F18@
+0 @I253@ INDI
+1 NAME יונה יצחק הכהן /היימן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F18@
+0 @I254@ INDI
+1 NAME חיה ציפורה /זוסמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F14@
+0 @I255@ INDI
+1 NAME ליבא לאה הכהן /רוזנטל/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F14@
+0 @I256@ INDI
+1 NAME שרה אסתר /ברנשטיין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F14@
+0 @I257@ INDI
+1 NAME משה חיים /זוסמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F14@
+0 @I258@ INDI
+1 NAME דב נחמן זוסמן "דער /פארבער"/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F14@
+0 @I259@ INDI
+1 NAME צבי /זוסמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F14@
+0 @I260@ INDI
+1 NAME שרה /רבקה/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni: אחותה של חיה רחל .
+1 SOUR @S150@
+1 FAMC @F16@
+0 @I261@ INDI
+1 NAME מרדכי /סופר־רוקח/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F12@
+0 @I262@ INDI
+1 NAME פרידה /סופר־רוקח/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F12@
+0 @I263@ INDI
+1 NAME צבי יצחק /סופר/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F20@
+0 @I264@ INDI
+1 NAME ארי לייב /סופר/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F20@
+0 @I265@ INDI
+1 NAME אהרן עוזיאל סופר־רוקח, סת"ם /מביחאוו/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F11@
+0 @I266@ INDI
+1 NAME צביה /פרנקל־תאומים/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F11@
+0 @I267@ INDI
+1 NAME שרה /טננבוים/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F11@
+0 @I268@ INDI
+1 NAME סופר־רוקח //
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F11@
+0 @I269@ INDI
+1 NAME אריה ליב סופר־רוקח, סת"ם /מביחאוו/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F11@
+0 @I270@ INDI
+1 NAME מרים /סופר־רוקח/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F11@
+0 @I271@ INDI
+1 NAME אהרן נחום /רוקח/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni; ברית המילה שלו ב־1895 מוזכרת בחבצלת .
+1 SOUR @S150@
+1 FAMC @F9@
+0 @I272@ INDI
+1 NAME מנחם /מילר/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F3@
+1 FAMS @F86@
+0 @I273@ INDI
+1 NAME רפי /מילר/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F3@
+1 FAMS @F87@
+0 @I274@ INDI
+1 NAME דבורה /הורן/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni: נשואה ליחזקאל (חזי) הורן .
+1 SOUR @S150@
+1 FAMC @F3@
+1 FAMS @F88@
+0 @I275@ INDI
+1 NAME רונית נחמה /בביאן/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F86@
+1 FAMS @F89@
+0 @I276@ INDI
+1 NAME מיכל /ביינהורן/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F86@
+1 FAMS @F90@
+0 @I277@ INDI
+1 NAME אסף /מילר/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F86@
+1 FAMS @F91@
+0 @I278@ INDI
+1 NAME משה /מילר/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F86@
+0 @I279@ INDI
+1 NAME בת שבע /דוד/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F87@
+0 @I280@ INDI
+1 NAME וויל אלחנן /מילר/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F87@
+0 @I281@ INDI
+1 NAME אורפז /לרמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F88@
+0 @I282@ INDI
+1 NAME עמית /הורן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F88@
+0 @I283@ INDI
+1 NAME שגיא /הורן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F88@
+0 @I284@ INDI
+1 NAME הדר /הורן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F88@
+0 @I285@ INDI
+1 NAME רועי /בביאן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F89@
+0 @I286@ INDI
+1 NAME שחר /ביינהורן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F90@
+0 @I287@ INDI
+1 NAME נועה /ביינהורן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F90@
+0 @I288@ INDI
+1 NAME אלה /מילר/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F91@
+0 @I289@ INDI
+1 NAME אורי /מילר/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F91@
+0 @I290@ INDI
+1 NAME שלמה /פשדמייסקי/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F92@
+1 FAMS @F38@
+0 @I291@ INDI
+1 NAME חנה /פשדמייסקי/
+1 SEX F
+1 BIRT
+2 DATE 1823
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F93@
+1 FAMS @F36@
+0 @I292@ INDI
+1 NAME הירש //
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F93@
+0 @I293@ INDI
+1 NAME אריה ליב /פשדמייסקי/
+1 SEX M
+1 BIRT
+2 DATE ABT 1767
+1 DEAT
+2 DATE 1828
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F94@
+1 FAMS @F92@
+1 FAMS @F95@
+0 @I294@ INDI
+1 NAME רוחה /פשדמייסקי/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F96@
+1 FAMS @F92@
+0 @I295@ INDI
+1 NAME ישראל /פרידלנסקי/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni, עם סימן שאלה .
+1 SOUR @S150@
+1 FAMS @F96@
+0 @I296@ INDI
+1 NAME בצלאל /פשדמייסקי/
+1 SEX M
+1 DEAT
+2 DATE 1820
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F97@
+1 FAMS @F94@
+1 FAMS @F98@
+0 @I297@ INDI
+1 NAME רחלה /פשדמייסקי/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F94@
+0 @I298@ INDI
+1 NAME הירש /פשדמייסקי/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F97@
+0 @I299@ INDI
+1 NAME מאיר /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F98@
+0 @I300@ INDI
+1 NAME דבורה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F98@
+0 @I301@ INDI
+1 NAME חנה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F98@
+0 @I302@ INDI
+1 NAME הירש /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F95@
+0 @I303@ INDI
+1 NAME חנקה /מרגולינסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F95@
+0 @I304@ INDI
+1 NAME יהושע משה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F95@
+0 @I305@ INDI
+1 NAME משה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F95@
+0 @I306@ INDI
+1 NAME פריידה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F95@
+0 @I307@ INDI
+1 NAME יצחק /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F95@
+0 @I308@ INDI
+1 NAME דובה רחלה /רדושקנסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F36@
+0 @I309@ INDI
+1 NAME שמואל שלמה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F36@
+0 @I310@ INDI
+1 NAME דבורקה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F36@
+0 @I311@ INDI
+1 NAME איציק /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F36@
+0 @I312@ INDI
+1 NAME יענקל איצקו /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F36@
+0 @I313@ INDI
+1 NAME יהושע /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F36@
+0 @I314@ INDI
+1 NAME שרה העניה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F36@
+0 @I315@ INDI
+1 NAME שמואל לייב /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F36@
+0 @I316@ INDI
+1 NAME מרדכי /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F34@
+0 @I317@ INDI
+1 NAME רחלה דובה /ויטנברג/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F34@
+0 @I318@ INDI
+1 NAME שרה איטה /גולדשטיין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F34@
+0 @I319@ INDI
+1 NAME הרב צבי הירש פשדמייסקי, אב"ד /לייז'ובה/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F34@
+0 @I320@ INDI
+1 NAME שלמה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F34@
+0 @I321@ INDI
+1 NAME מרתה מלכה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F34@
+0 @I322@ INDI
+1 NAME מיכלה /פשדמייסקי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F34@
+0 @I323@ INDI
+1 NAME יוסף /בלוך/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F37@
+0 @I324@ INDI
+1 NAME שרה רבקה /בלוך/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F37@
+0 @I325@ INDI
+1 NAME טויבע פרידא /בלוך/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F37@
+0 @I326@ INDI
+1 NAME חנה רחל /בנימינוביץ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F35@
+0 @I327@ INDI
+1 NAME גרטרוד גוטל /אייזנמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F35@
+0 @I328@ INDI
+1 NAME רחל מלכה /בנימינוביץ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F35@
+0 @I329@ INDI
+1 NAME ליבה /בנימינוביץ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F35@
+0 @I330@ INDI
+1 NAME גולדה /רום/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F35@
+0 @I331@ INDI
+1 NAME מיי מיכלה /סילברמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F35@
+0 @I332@ INDI
+1 NAME מילטון /בנג'מין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F35@
+0 @I333@ INDI
+1 NAME רוזה /היוטין/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F35@
+0 @I334@ INDI
+1 NAME אליעזר /ליפמן/
+1 SEX M
+1 BIRT
+2 DATE 1793
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F99@
+1 FAMS @F41@
+0 @I335@ INDI
+1 NAME לייב /ליפמן/
+1 SEX M
+1 BIRT
+2 DATE ABT 1765
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni, השם עם סימן שאלה .
+1 SOUR @S150@
+1 FAMS @F99@
+0 @I336@ INDI
+1 NAME אריה /ליפמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F41@
+0 @I337@ INDI
+1 NAME ראובן שלום /ליפמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F41@
+0 @I338@ INDI
+1 NAME ליפמן וולף /גרבר/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F41@
+0 @I339@ INDI
+1 NAME דוד /ליפמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F41@
+0 @I340@ INDI
+1 NAME ג'ין מילקה /ליפמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F40@
+0 @I341@ INDI
+1 NAME יצחק לייזר /ליפמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F40@
+0 @I342@ INDI
+1 NAME הרב ראובן אהרן /ליפמן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F40@
+0 @I343@ INDI
+1 NAME הרשל /גוטרמן/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F42@
+0 @I344@ INDI
+1 NAME משה דוד /מילר/
+1 SEX M
+1 DEAT
+2 DATE 1944
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F43@
+0 @I345@ INDI
+1 NAME יהודה /שדמי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F64@
+0 @I346@ INDI
+1 NAME ברוך /שדמי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F64@
+0 @I347@ INDI
+1 NAME אריה /שדמי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F64@
+0 @I348@ INDI
+1 NAME אביבה /שדמי/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F64@
+0 @I349@ INDI
+1 NAME עמיחי /עידן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F63@
+0 @I350@ INDI
+1 NAME מרב /בן־חיים/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F63@
+0 @I351@ INDI
+1 NAME מיכל /אהרון/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F63@
+0 @I352@ INDI
+1 NAME רויטל /חדוק/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F63@
+0 @I353@ INDI
+1 NAME נועה /בוכריץ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F63@
+0 @I354@ INDI
+1 NAME איילה /נדב/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F63@
+0 @I355@ INDI
+1 NAME בתיה /עידן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F63@
+0 @I356@ INDI
+1 NAME מיכאל /עידן/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F63@
+0 @I357@ INDI
+1 NAME אסתר /בורדוביץ'/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni: אשתו של אברהם בורדוביץ' ואמה של שרה ספטל .
+1 SOUR @S150@
+1 FAMS @F31@
+0 @I358@ INDI
+1 NAME ברוך /שפיגל/
+1 SEX M
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F25@
+0 @I359@ INDI
+1 NAME דבורה /שפיגל/
+1 SEX F
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMS @F25@
+0 @I360@ INDI
+1 NAME מנחם מנדל /שפיגל/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F22@
+0 @I361@ INDI
+1 NAME מרגיט /פרולינגר/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F22@
+0 @I362@ INDI
+1 NAME חיה /שפיגל/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F22@
+0 @I363@ INDI
+1 NAME קהת /שפיגל/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F21@
+0 @I364@ INDI
+1 NAME שלמה /שפיגל/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F21@
+0 @I365@ INDI
+1 NAME זיסל /מוסקוביץ/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F21@
+0 @I366@ INDI
+1 NAME חיה /שפיגל/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F21@
+0 @I367@ INDI
+1 NAME מרים /שפיגל/
+1 SEX U
+1 NOTE רמת ביטחון: רמז
+1 NOTE לפי Geni .
+1 SOUR @S150@
+1 FAMC @F21@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -2099,6 +3309,9 @@
 1 HUSB @I6@
 1 WIFE @I7@
 1 CHIL @I2@
+1 CHIL @I272@
+1 CHIL @I273@
+1 CHIL @I274@
 0 @F4@ FAM
 1 HUSB @I4@
 1 WIFE @I5@
@@ -2146,6 +3359,7 @@
 1 HUSB @I10@
 1 WIFE @I18@
 1 CHIL @I8@
+1 CHIL @I271@
 0 @F10@ FAM
 1 HUSB @I26@
 1 WIFE @I27@
@@ -2158,7 +3372,17 @@
 1 HUSB @I11@
 1 WIFE @I19@
 1 CHIL @I10@
+1 CHIL @I265@
+1 CHIL @I266@
+1 CHIL @I267@
+1 CHIL @I268@
+1 CHIL @I269@
+1 CHIL @I270@
 0 @F12@ FAM
+1 HUSB @I261@
+1 WIFE @I262@
+1 CHIL @I11@
+0 @F13@ FAM
 1 HUSB @I14@
 1 WIFE @I15@
 1 CHIL @I12@
@@ -2169,44 +3393,78 @@
 1 CHIL @I140@
 1 CHIL @I141@
 1 CHIL @I142@
-0 @F13@ FAM
+0 @F14@ FAM
 1 HUSB @I16@
 1 WIFE @I17@
 1 CHIL @I13@
-0 @F14@ FAM
+1 CHIL @I254@
+1 CHIL @I255@
+1 CHIL @I256@
+1 CHIL @I257@
+1 CHIL @I258@
+1 CHIL @I259@
+0 @F15@ FAM
 1 HUSB @I101@
 1 WIFE @I102@
 1 CHIL @I14@
 1 CHIL @I149@
 1 CHIL @I150@
 1 CHIL @I151@
-0 @F15@ FAM
+0 @F16@ FAM
 1 HUSB @I23@
 1 WIFE @I24@
 1 CHIL @I15@
-0 @F16@ FAM
+1 CHIL @I260@
+0 @F17@ FAM
+1 HUSB @I209@
+1 WIFE @I210@
+1 CHIL @I16@
+0 @F18@ FAM
+1 HUSB @I211@
+1 WIFE @I212@
+1 CHIL @I17@
+1 CHIL @I251@
+1 CHIL @I252@
+1 CHIL @I253@
+0 @F19@ FAM
 1 HUSB @I25@
 1 CHIL @I18@
-0 @F17@ FAM
+0 @F20@ FAM
+1 HUSB @I263@
+1 CHIL @I19@
+1 CHIL @I264@
+0 @F21@ FAM
 1 HUSB @I32@
 1 WIFE @I31@
 1 CHIL @I20@
-0 @F18@ FAM
+1 CHIL @I363@
+1 CHIL @I364@
+1 CHIL @I365@
+1 CHIL @I366@
+1 CHIL @I367@
+0 @F22@ FAM
 1 HUSB @I33@
 1 WIFE @I34@
 1 CHIL @I21@
 1 CHIL @I114@
-0 @F19@ FAM
+1 CHIL @I360@
+1 CHIL @I361@
+1 CHIL @I362@
+0 @F23@ FAM
 1 HUSB @I36@
 1 CHIL @I23@
-0 @F20@ FAM
+0 @F24@ FAM
 1 HUSB @I29@
 1 WIFE @I30@
 1 CHIL @I28@
-0 @F21@ FAM
+0 @F25@ FAM
+1 HUSB @I358@
+1 WIFE @I359@
+1 CHIL @I33@
+0 @F26@ FAM
 1 HUSB @I35@
 1 CHIL @I34@
-0 @F22@ FAM
+0 @F27@ FAM
 1 HUSB @I44@
 1 WIFE @I45@
 1 CHIL @I37@
@@ -2222,30 +3480,27 @@
 1 CHIL @I41@
 1 CHIL @I42@
 1 CHIL @I43@
-0 @F23@ FAM
+0 @F28@ FAM
 1 HUSB @I46@
 1 WIFE @I47@
 1 CHIL @I44@
 1 CHIL @I159@
 1 CHIL @I160@
-0 @F24@ FAM
+0 @F29@ FAM
 1 HUSB @I49@
 1 WIFE @I50@
 1 CHIL @I45@
 1 CHIL @I167@
 1 CHIL @I168@
 1 CHIL @I169@
-0 @F25@ FAM
+0 @F30@ FAM
 1 HUSB @I48@
 1 CHIL @I46@
-0 @F26@ FAM
+0 @F31@ FAM
 1 HUSB @I174@
+1 WIFE @I357@
 1 CHIL @I47@
-1 CHIL @I175@
-1 CHIL @I176@
-1 CHIL @I177@
-1 CHIL @I178@
-0 @F27@ FAM
+0 @F32@ FAM
 1 HUSB @I51@
 1 WIFE @I52@
 1 CHIL @I49@
@@ -2254,7 +3509,7 @@
 1 CHIL @I194@
 1 CHIL @I195@
 1 CHIL @I196@
-0 @F28@ FAM
+0 @F33@ FAM
 1 HUSB @I61@
 1 WIFE @I62@
 1 CHIL @I50@
@@ -2262,71 +3517,119 @@
 1 CHIL @I202@
 1 CHIL @I203@
 1 CHIL @I204@
-0 @F29@ FAM
+0 @F34@ FAM
 1 HUSB @I53@
 1 WIFE @I54@
 1 CHIL @I51@
-0 @F30@ FAM
+1 CHIL @I316@
+1 CHIL @I317@
+1 CHIL @I318@
+1 CHIL @I319@
+1 CHIL @I320@
+1 CHIL @I321@
+1 CHIL @I322@
+0 @F35@ FAM
 1 HUSB @I56@
 1 WIFE @I57@
 1 CHIL @I52@
-0 @F31@ FAM
+1 CHIL @I326@
+1 CHIL @I327@
+1 CHIL @I328@
+1 CHIL @I329@
+1 CHIL @I330@
+1 CHIL @I331@
+1 CHIL @I332@
+1 CHIL @I333@
+0 @F36@ FAM
 1 HUSB @I55@
+1 WIFE @I291@
 1 CHIL @I53@
-0 @F32@ FAM
+1 CHIL @I308@
+1 CHIL @I309@
+1 CHIL @I310@
+1 CHIL @I311@
+1 CHIL @I312@
+1 CHIL @I313@
+1 CHIL @I314@
+1 CHIL @I315@
+0 @F37@ FAM
+1 HUSB @I323@
+1 WIFE @I324@
+1 CHIL @I54@
+1 CHIL @I325@
+0 @F38@ FAM
+1 HUSB @I290@
+1 CHIL @I55@
+0 @F39@ FAM
 1 HUSB @I58@
 1 CHIL @I56@
-0 @F33@ FAM
+0 @F40@ FAM
 1 HUSB @I59@
 1 WIFE @I60@
 1 CHIL @I57@
-0 @F35@ FAM
+1 CHIL @I340@
+1 CHIL @I341@
+1 CHIL @I342@
+0 @F41@ FAM
+1 HUSB @I334@
+1 CHIL @I59@
+1 CHIL @I336@
+1 CHIL @I337@
+1 CHIL @I338@
+1 CHIL @I339@
+0 @F42@ FAM
+1 HUSB @I343@
+1 CHIL @I61@
+0 @F43@ FAM
+1 HUSB @I344@
+1 CHIL @I62@
+0 @F45@ FAM
 1 HUSB @I64@
 1 CHIL @I66@
 1 CHIL @I67@
 1 CHIL @I68@
 1 CHIL @I69@
 1 CHIL @I70@
-0 @F34@ FAM
+0 @F44@ FAM
 1 HUSB @I63@
 1 CHIL @I71@
 1 CHIL @I72@
 1 CHIL @I73@
 1 CHIL @I74@
-0 @F36@ FAM
+0 @F46@ FAM
 1 WIFE @I65@
 1 CHIL @I75@
 1 CHIL @I76@
 1 CHIL @I77@
-0 @F37@ FAM
+0 @F47@ FAM
 1 WIFE @I78@
 1 CHIL @I81@
 1 CHIL @I82@
 1 CHIL @I83@
 1 CHIL @I84@
 1 CHIL @I85@
-0 @F40@ FAM
+0 @F50@ FAM
 1 WIFE @I82@
 1 CHIL @I86@
-0 @F39@ FAM
+0 @F49@ FAM
 1 HUSB @I80@
 1 CHIL @I87@
 1 CHIL @I88@
 1 CHIL @I89@
-0 @F38@ FAM
+0 @F48@ FAM
 1 HUSB @I79@
 1 CHIL @I90@
 1 CHIL @I91@
 1 CHIL @I92@
 1 CHIL @I93@
 1 CHIL @I94@
-0 @F41@ FAM
+0 @F51@ FAM
 1 WIFE @I90@
 1 CHIL @I95@
 1 CHIL @I96@
 1 CHIL @I97@
 1 CHIL @I98@
-0 @F43@ FAM
+0 @F53@ FAM
 1 HUSB @I114@
 1 CHIL @I115@
 1 CHIL @I116@
@@ -2334,24 +3637,24 @@
 1 CHIL @I118@
 1 CHIL @I119@
 1 CHIL @I120@
-0 @F44@ FAM
+0 @F54@ FAM
 1 HUSB @I128@
 1 CHIL @I131@
-0 @F45@ FAM
+0 @F55@ FAM
 1 WIFE @I136@
 1 CHIL @I143@
-0 @F46@ FAM
+0 @F56@ FAM
 1 HUSB @I137@
 1 CHIL @I144@
-0 @F47@ FAM
+0 @F57@ FAM
 1 HUSB @I138@
 1 CHIL @I145@
 1 CHIL @I146@
-0 @F48@ FAM
+0 @F58@ FAM
 1 HUSB @I140@
 1 CHIL @I147@
 1 CHIL @I148@
-0 @F49@ FAM
+0 @F59@ FAM
 1 WIFE @I150@
 1 CHIL @I152@
 1 CHIL @I153@
@@ -2360,61 +3663,205 @@
 1 CHIL @I156@
 1 CHIL @I157@
 1 CHIL @I158@
-0 @F50@ FAM
+0 @F60@ FAM
 1 HUSB @I159@
 1 CHIL @I161@
 1 CHIL @I162@
 1 CHIL @I163@
 1 CHIL @I164@
-0 @F51@ FAM
+0 @F61@ FAM
 1 HUSB @I160@
 1 CHIL @I165@
 1 CHIL @I166@
-0 @F52@ FAM
+0 @F62@ FAM
 1 WIFE @I167@
 1 CHIL @I170@
 1 CHIL @I171@
 1 CHIL @I172@
 1 CHIL @I173@
-0 @F53@ FAM
+0 @F65@ FAM
+1 HUSB @I174@
+1 CHIL @I175@
+1 CHIL @I176@
+1 CHIL @I177@
+1 CHIL @I178@
+0 @F66@ FAM
 1 HUSB @I175@
 1 CHIL @I179@
-0 @F56@ FAM
+0 @F69@ FAM
 1 HUSB @I179@
 1 CHIL @I180@
 1 CHIL @I181@
 1 CHIL @I182@
 1 CHIL @I183@
 1 CHIL @I184@
-0 @F54@ FAM
+0 @F67@ FAM
 1 WIFE @I176@
 1 CHIL @I185@
-0 @F55@ FAM
+0 @F68@ FAM
 1 HUSB @I178@
 1 CHIL @I186@
 1 CHIL @I187@
 1 CHIL @I188@
-0 @F57@ FAM
+0 @F70@ FAM
 1 HUSB @I186@
 1 CHIL @I189@
 1 CHIL @I190@
 1 CHIL @I191@
-0 @F58@ FAM
+0 @F71@ FAM
 1 HUSB @I193@
 1 CHIL @I197@
 1 CHIL @I198@
-0 @F59@ FAM
+0 @F72@ FAM
 1 WIFE @I194@
 1 CHIL @I199@
-0 @F60@ FAM
+0 @F73@ FAM
 1 WIFE @I195@
 1 CHIL @I200@
-0 @F42@ FAM
+0 @F52@ FAM
 1 HUSB @I99@
 1 CHIL @I205@
 1 CHIL @I206@
 1 CHIL @I207@
 1 CHIL @I208@
+0 @F74@ FAM
+1 HUSB @I213@
+1 CHIL @I209@
+0 @F75@ FAM
+1 HUSB @I215@
+1 CHIL @I211@
+1 CHIL @I216@
+0 @F76@ FAM
+1 HUSB @I217@
+1 WIFE @I218@
+1 CHIL @I212@
+1 CHIL @I221@
+1 CHIL @I222@
+1 CHIL @I223@
+1 CHIL @I224@
+1 CHIL @I225@
+1 CHIL @I226@
+0 @F77@ FAM
+1 HUSB @I214@
+1 CHIL @I213@
+0 @F78@ FAM
+1 HUSB @I219@
+1 CHIL @I217@
+0 @F79@ FAM
+1 HUSB @I227@
+1 WIFE @I228@
+1 CHIL @I218@
+0 @F80@ FAM
+1 HUSB @I220@
+1 CHIL @I219@
+0 @F81@ FAM
+1 HUSB @I237@
+1 WIFE @I238@
+1 CHIL @I227@
+0 @F82@ FAM
+1 HUSB @I227@
+1 CHIL @I229@
+1 CHIL @I230@
+1 CHIL @I231@
+1 CHIL @I232@
+1 CHIL @I233@
+1 CHIL @I234@
+1 CHIL @I235@
+1 CHIL @I236@
+0 @F83@ FAM
+1 HUSB @I243@
+1 WIFE @I244@
+1 CHIL @I237@
+0 @F84@ FAM
+1 HUSB @I237@
+1 CHIL @I239@
+1 CHIL @I240@
+1 CHIL @I241@
+1 CHIL @I242@
+0 @F85@ FAM
+1 HUSB @I243@
+1 CHIL @I245@
+1 CHIL @I246@
+1 CHIL @I247@
+1 CHIL @I248@
+1 CHIL @I249@
+1 CHIL @I250@
+0 @F86@ FAM
+1 HUSB @I272@
+1 CHIL @I275@
+1 CHIL @I276@
+1 CHIL @I277@
+1 CHIL @I278@
+0 @F87@ FAM
+1 HUSB @I273@
+1 CHIL @I279@
+1 CHIL @I280@
+0 @F88@ FAM
+1 WIFE @I274@
+1 CHIL @I281@
+1 CHIL @I282@
+1 CHIL @I283@
+1 CHIL @I284@
+0 @F89@ FAM
+1 WIFE @I275@
+1 CHIL @I285@
+0 @F90@ FAM
+1 WIFE @I276@
+1 CHIL @I286@
+1 CHIL @I287@
+0 @F91@ FAM
+1 HUSB @I277@
+1 CHIL @I288@
+1 CHIL @I289@
+0 @F92@ FAM
+1 HUSB @I293@
+1 WIFE @I294@
+1 CHIL @I290@
+0 @F93@ FAM
+1 HUSB @I292@
+1 CHIL @I291@
+0 @F94@ FAM
+1 HUSB @I296@
+1 WIFE @I297@
+1 CHIL @I293@
+0 @F96@ FAM
+1 HUSB @I295@
+1 CHIL @I294@
+0 @F97@ FAM
+1 HUSB @I298@
+1 CHIL @I296@
+0 @F98@ FAM
+1 HUSB @I296@
+1 CHIL @I299@
+1 CHIL @I300@
+1 CHIL @I301@
+0 @F95@ FAM
+1 HUSB @I293@
+1 CHIL @I302@
+1 CHIL @I303@
+1 CHIL @I304@
+1 CHIL @I305@
+1 CHIL @I306@
+1 CHIL @I307@
+0 @F99@ FAM
+1 HUSB @I335@
+1 CHIL @I334@
+0 @F64@ FAM
+1 HUSB @I169@
+1 CHIL @I345@
+1 CHIL @I346@
+1 CHIL @I347@
+1 CHIL @I348@
+0 @F63@ FAM
+1 WIFE @I168@
+1 CHIL @I349@
+1 CHIL @I350@
+1 CHIL @I351@
+1 CHIL @I352@
+1 CHIL @I353@
+1 CHIL @I354@
+1 CHIL @I355@
+1 CHIL @I356@
 0 @S131@ SOUR
 1 ABBR BG_AHARON_SHADMI
 1 TITL BillionGraves: אהרן שדמי, בית העלמין רחובות מזרח (נפטר כ״ד בתשרי תשס״ט, 23.10.2008; אביו אריה לייב)
@@ -2574,6 +4021,11 @@
 1 ABBR GENI_CHAYA_TAL
 1 TITL Geni: Chaya Tal (Shadmi) (1954–2026), בת Aharon Shadmi ו־Miriam Mindel
 1 PUBL https://www.geni.com/people/Chaya-Tal/6000000035634358833
+1 NOTE online
+0 @S150@ SOUR
+1 ABBR GENI_CRAWL
+1 TITL Geni: פרופילי המשפחה, נקראו בינואר 2027 מחשבון Geni של דורית (עצים בניהול מנהלים שונים)
+1 PUBL https://www.geni.com/people/Aharon-Shadmi/6000000035616835187
 1 NOTE online
 0 @S16@ SOUR
 1 ABBR GENI_DSPIEGEL

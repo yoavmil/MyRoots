@@ -354,7 +354,7 @@ function kin(e,k){
  // spouse of a blood relative
  const ks=spouseOf(k);if(ks){const r3=blood(e,ks);if(r3&&r3.pu)return{label:G(k,'בעלה','אשתו','בן/בת הזוג')+' של '+nm1(ks)+` (${kin(e,ks).label})`,path:''}}
  return{label:'לא נמצא קשר בעץ',path:''}}
-function ahn(e){const m={};const go=(k,n)=>{if(!k||!D.people[k]||n>=128)return;m[n]=k;const p=D.people[k];go(p.father,2*n);go(p.mother,2*n+1)};go(e,1);return m}
+function ahn(e){const m={};const go=(k,n)=>{if(!k||!D.people[k]||n>=2048)return;m[n]=k;const p=D.people[k];go(p.father,2*n);go(p.mother,2*n+1)};go(e,1);return m}
 function setMe(k,push=true){if(fanZoom)fanZoom.reset();if(!D.people[k])k=D.people[DEF]?DEF:'yoav';ME=k;try{localStorage.setItem('me',k)}catch(e){}
  if(push){try{const u=new URL(location.href);if(k===DEF)u.searchParams.delete('me');else u.searchParams.set('me',k);history.replaceState(null,'',u)}catch(e){}}
  const sel=$('#mesel');if(sel)sel.value=k;$('#meback').hidden=k===DEF;
@@ -382,7 +382,7 @@ function fillMe(){const P=D.people,sel=$('#mesel');if(!fillMe.b){fillMe.b=1;bind
 /* ---------- fan chart ---------- */
 function drawFan(){
  const svg=$('#fan'),cx=580,cy=592;
- const bySlot=ahn(ME);const maxN=Math.max(...Object.keys(bySlot).map(Number));const maxG=Math.min(6,Math.max(3,Math.floor(Math.log2(maxN))));
+ const bySlot=ahn(ME);const maxN=Math.max(...Object.keys(bySlot).map(Number));const maxG=Math.min(8,Math.max(3,Math.floor(Math.log2(maxN))));
  const _kids=k=>Object.keys(D.people).filter(c=>D.people[c].father===k||D.people[c].mother===k),_dep=(k,d)=>d>=4?d:Math.max(d,..._kids(k).map(c=>_dep(c,d+1)));
  const RW=(575-78)/Math.max(maxG,_dep(ME,0));
  const R=[0,78];for(let g=2;g<=maxG+1;g++)R.push(78+RW*(g-1));
@@ -391,6 +391,7 @@ function drawFan(){
  for(let n=2;n<2**(maxG+1);n++){
   const g=Math.floor(Math.log2(n)),i=n-2**g,span=Math.PI/2**g,a0=i*span,a1=a0+span,r0=R[g],r1=R[g+1];
   const k=bySlot[n],p=k&&D.people[k],b=p&&p.line||null;
+  if(!p&&g>5)continue;
   const [x0,y0]=pol(r1,a0),[x1,y1]=pol(r1,a1),[x2,y2]=pol(r0,a1),[x3,y3]=pol(r0,a0);
   const d=`M${x0},${y0}A${r1},${r1} 0 0 0 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 0 1 ${x3},${y3}Z`;
   let fill='var(--soft)',op=1,dash='',stroke='var(--bg)',sw=2;
