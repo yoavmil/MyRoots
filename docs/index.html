@@ -75,6 +75,11 @@ svg.zoomable.dragging{cursor:grabbing}
 #meres li{padding:8px 10px;border-radius:8px;cursor:pointer;line-height:1.3}
 #meres li small{display:block;color:var(--mute);font-size:13px}
 #meres li[aria-selected=true],#meres li:hover{background:var(--soft)}
+.lineol{list-style:none;margin:0;padding:0;max-width:760px}.lineol li{break-inside:avoid}
+.lineit{display:flex;align-items:baseline;gap:8px;width:100%;text-align:right;font:inherit;background:none;border:0;border-bottom:1px solid var(--line);padding:6px 4px;cursor:pointer;color:var(--ink);flex-wrap:wrap}
+.lineit:hover{background:var(--soft)}.lgen{min-width:2.2em;color:var(--mute);font-variant-numeric:tabular-nums}.lnm{font-weight:700}.lyr{color:var(--mute);font-size:14px}.lineit small{margin-inline-start:auto;color:var(--mute);font-size:13px}
+.lbadge{font-size:12px;border-radius:6px;padding:1px 6px;background:var(--soft)}.lbadge.trad{background:#efe6d2;color:#6b4e12}.lbadge.lead{background:#e6ecf2;color:#2f4d6b}.lbadge.strong{background:#dcefe5;color:#1f5a3f}
+.linesec{font-weight:700;margin:14px 0 4px;color:var(--mute)}.linecap{color:var(--mute)}
 .gensel{display:flex;gap:10px;flex-wrap:wrap;font-size:15px}.gensel select{min-height:36px!important;font-size:15px!important}
 .mebar select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
 #mecap{color:var(--mute);font-size:14px}
@@ -85,9 +90,9 @@ svg.zoomable.dragging{cursor:grabbing}
 .keyrow span b{display:inline-block;width:22px;height:12px;border-radius:3px;margin-inline-end:6px;vertical-align:middle}
 </style>
 <section class="view" id="v-tree">
-<div class="mebar"><label for="mesel">מי את/ה?</label><div class="mesearch"><input id="meq" type="search" placeholder="חיפוש שם…" autocomplete="off" aria-label="חיפוש אדם בעץ" aria-controls="meres" aria-expanded="false"><ul id="meres" role="listbox" hidden></ul></div><select id="mesel" aria-label="או בחירה מהרשימה"></select><button id="meback" class="chip" hidden>חזרה ליואב</button><span id="mecap"></span><span class="gensel"><label>תצוגה <select id="fanmode"><option value="lin" selected>רגילה</option><option value="log">לוגריתמית</option><option value="fish">עין־דג בגלילה</option><option value="click">מיקוד בלחיצה</option></select></label> <label>דורות למעלה <select id="genup"><option value="inf" selected>בלי הגבלה</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>8</option><option>10</option><option>15</option><option>20</option><option>40</option></select></label> <label>דורות למטה <select id="gendn"><option value="inf" selected>בלי הגבלה</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></span></div>
+<div class="mebar"><label for="mesel">מי את/ה?</label><div class="mesearch"><input id="meq" type="search" placeholder="חיפוש שם…" autocomplete="off" aria-label="חיפוש אדם בעץ" aria-controls="meres" aria-expanded="false"><ul id="meres" role="listbox" hidden></ul></div><select id="mesel" aria-label="או בחירה מהרשימה"></select><button id="meback" class="chip" hidden>חזרה ליואב</button><span id="mecap"></span><span class="gensel"><label>תצוגה <select id="treeview"><option value="fan" selected>מניפה</option><option value="line">שושלת ישירה</option></select></label> <label>דורות למעלה <select id="genup"><option value="inf">בלי הגבלה</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option selected>8</option><option>10</option><option>15</option><option>20</option><option>40</option></select></label> <label>דורות למטה <select id="gendn"><option value="inf" selected>בלי הגבלה</option><option>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></label></span></div>
 <p class="lede" id="melede">לחצו על אדם כדי לפתוח את הסיפור שלו, את המשפחה ואת המקורות. במרכז מי שבחרתם: למעלה האבות (הורים, סבים וסבי־סבים), ולמטה הצאצאים (ילדים, נכדים ונינים). בכל אדם כתוב מה הוא בשבילכם.</p>
-<div class="treewrap"><svg id="fan" viewBox="0 0 1160 610" role="img" aria-label="תרשים מניפה של שישה דורות"></svg></div>
+<div id="lineage" hidden></div><div class="treewrap"><svg id="fan" viewBox="0 0 1160 610" role="img" aria-label="תרשים מניפה של שישה דורות"></svg></div>
 <div class="legend" id="legend"></div>
 <div class="keyrow"><span><b style="background:var(--miller)"></b>מאושר במסמך</span><span><b style="background:var(--miller);opacity:.6"></b>חזק: כמה מקורות מתאימים</span><span><b style="border:2px dashed var(--miller);background:transparent"></b>רמז: עץ מקוון בלבד</span><span><b style="background:var(--soft);border:1px solid var(--line)"></b>לא ידוע עדיין</span></div>
 </section>
@@ -329,7 +334,7 @@ try{const u=new URLSearchParams(location.search).get('me');ME=u||localStorage.ge
 const nm1=k=>{const p=D.people[k];if(!p)return'';const w=p.name.split(' ');return w.length>1?w.slice(0,-1).join(' '):w[0]};
 const SK=k=>{const p=D.people[k];return p.ord!=null?p.ord:(parseInt(p.years)||9999)};
 const G=(k,m,f,n)=>{const x=D.people[k]&&D.people[k].sex;return x==='M'?m:x==='F'?f:n};
-function ancMap(k){const out=new Map([[k,{d:0,via:[k]}]]);const q=[k];while(q.length){const c=q.shift(),o=out.get(c),p=D.people[c];if(!p||o.d>120)continue;for(const r of['father','mother']){const a=p[r];if(a&&D.people[a]&&!out.has(a)){out.set(a,{d:o.d+1,via:[...o.via,a]});q.push(a)}}}return out}
+function ancMap(k){const out=new Map([[k,{d:0,via:[k]}]]);const q=[k];while(q.length){const c=q.shift(),o=out.get(c),p=D.people[c];if(!p||o.d>400)continue;for(const r of['father','mother']){const a=p[r];if(a&&D.people[a]&&!out.has(a)){out.set(a,{d:o.d+1,via:[...o.via,a]});q.push(a)}}}return out}
 function spouseOf(k){const p=D.people[k];if(!p)return null;if(p.spouse)return p.spouse;for(const q of Object.values(D.people)){if(q.spouse===k)return Object.keys(D.people).find(x=>D.people[x]===q)}
  for(const q of Object.values(D.people)){if(q.father===k&&q.mother)return q.mother;if(q.mother===k&&q.father)return q.father}return null}
 function upName(n,k){if(n===1)return G(k,'אבא','אמא','הורה');if(n===2)return G(k,'סבא','סבתא','סבא/סבתא');if(n===3)return G(k,'סבא רבא','סבתא רבתא','סבא רבא/סבתא רבתא');if(n===4)return G(k,'סבא רבא רבא','סבתא רבתא רבתא','סב/ה רבא רבא');return G(k,'אב קדמון','אם קדמונית','אב/אם קדמון/ה')+`, ${n} דורות אחורה`}
@@ -372,7 +377,7 @@ function bindSearch(){const q=$('#meq'),ul=$('#meres');let hits=[],cur=-1;
  q.addEventListener('keydown',e=>{if(ul.hidden)return;if(e.key==='ArrowDown'){cur=Math.min(cur+1,hits.length-1);paint();e.preventDefault()}else if(e.key==='ArrowUp'){cur=Math.max(cur-1,0);paint();e.preventDefault()}else if(e.key==='Enter'&&hits[cur]){pick(hits[cur]);e.preventDefault()}else if(e.key==='Escape')close()});
  ul.addEventListener('mousedown',e=>{const li=e.target.closest('li[data-k]');if(li){e.preventDefault();pick(li.dataset.k)}});
  q.addEventListener('blur',()=>setTimeout(close,120))}
-function fillMe(){const P=D.people,sel=$('#mesel');if(!fillMe.b){fillMe.b=1;bindSearch();['#genup','#gendn'].forEach(q=>$(q).addEventListener('change',()=>drawFan()));$('#fanmode').addEventListener('change',e=>{FAN.mode=e.target.value;drawFan()})}
+function fillMe(){const P=D.people,sel=$('#mesel');if(!fillMe.b){fillMe.b=1;bindSearch();['#genup','#gendn'].forEach(q=>$(q).addEventListener('change',()=>drawFan()));$('#treeview').addEventListener('change',()=>drawFan())}
  const grp=(t,ks)=>ks.length?`<optgroup label="${esc(t)}">${ks.map(k=>`<option value="${k}">${esc(P[k].name)}${P[k].years?' · '+esc(P[k].years):''}</option>`).join('')}</optgroup>`:'';
  const kidsY=Object.keys(P).filter(k=>P[k].father==='yoav'||P[k].mother==='yoav');
  const fam=['yoav',spouseOf('yoav'),...kidsY].filter(Boolean);
@@ -383,85 +388,78 @@ function fillMe(){const P=D.people,sel=$('#mesel');if(!fillMe.b){fillMe.b=1;bind
 
 /* ---------- fan chart ---------- */
 const genUp=()=>{const v=($('#genup')||{}).value;return !v||v==='inf'?Infinity:+v},genDn=()=>{const v=($('#gendn')||{}).value;return !v||v==='inf'?Infinity:+v};
-const FAN={mode:'lin',L:null,cur:{gf:1,f0:0,f1:Math.PI},tgt:null,fk:null,raf:0};
-function drawFan(){FAN.cur={gf:1,f0:0,f1:Math.PI};FAN.fk=null;layoutFan();renderFan(true)}
-function layoutFan(){
+function drawLineage(){const P=D.people,box=$('#lineage');const dm=new Map();
+ const dep=k=>{if(dm.has(k))return dm.get(k);dm.set(k,0);const p=P[k];let m=0;for(const r of['father','mother']){const a=p&&p[r];if(a&&P[a])m=Math.max(m,1+dep(a))}dm.set(k,m);return m};
+ const path=[ME];let k=ME;while(true){const p=P[k];const ps=['father','mother'].map(r=>p[r]).filter(a=>a&&P[a]);if(!ps.length)break;ps.sort((a,b)=>dep(b)-dep(a));k=ps[0];path.push(k)}
+ const badge=p=>p.trad?['מסורת','trad']:p.status==='lead'?['רמז','lead']:p.status==='strong'?['מתועד','strong']:['','ok'];
+ let last=null;box.innerHTML=`<p class="linecap">${path.length-1} דורות, מ${esc(nm1(ME))} אל ${esc(P[path[path.length-1]].name)}, בקו הארוך ביותר בעץ. לחיצה על שם פותחת את הכרטיס.</p><ol class="lineol">`+path.map((k,i)=>{const p=P[k],[bt,bc]=badge(p);const rel=i?((kin(ME,k)||{}).label||''):'';
+  let sec='';const era=p.trad===2?'תנ"ך':p.trad?'מסורת חרל"פ':'';if(era!==last&&era){sec=`<li class="linesec">${era==='תנ"ך'?'מזרובבל לאדם הראשון, לפי התנ"ך':'מסורת היוחסין של חרל"פ (Geni): לא מתועד'}</li>`;last=era}
+  return sec+`<li><button class="lineit" data-open="${k}"><span class="lgen">${i}</span><span class="lnm">${esc(p.name)}</span><span class="lyr">${esc(p.years||'')}</span>${bt?`<span class="lbadge ${bc}">${bt}</span>`:''}<small>${esc(rel)}</small></button></li>`}).join('')+'</ol>';
+ box.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>openPerson(b.dataset.open)))}
+function drawFan(){const lv=($('#treeview')||{}).value==='line';$('#lineage').hidden=!lv;$('.treewrap').hidden=lv;if(lv){drawLineage();return}
+ const svg=$('#fan'),cx=580,cy=592;
  const GU=genUp(),GDn=genDn();
  const kidsOf=k=>Object.keys(D.people).filter(c=>D.people[c].father===k||D.people[c].mother===k).sort((a,b)=>SK(a)-SK(b));
- const A=[],Dn=[],PI=Math.PI;
- const lay=(k,g,a0,a1)=>{A.push({k,g,a0,a1});if(g>=GU)return;const p=D.people[k];
-  const f=p.father&&D.people[p.father]?p.father:null,m=p.mother&&D.people[p.mother]?p.mother:null,mid=(a0+a1)/2;
-  const ph=(x0,x1)=>{if(g+1<=5)A.push({ph:1,g:g+1,a0:x0,a1:x1})};
-  if(f&&m){lay(f,g+1,a0,mid);lay(m,g+1,mid,a1)}
-  else if(f){if(g+1<=4){lay(f,g+1,a0,mid);ph(mid,a1)}else lay(f,g+1,a0,a1)}
-  else if(m){if(g+1<=4){ph(a0,mid);lay(m,g+1,mid,a1)}else lay(m,g+1,a0,a1)}
-  else{ph(a0,mid);ph(mid,a1)}};
- if(GU>=1){const p=D.people[ME],f=p.father&&D.people[p.father]?p.father:null,m=p.mother&&D.people[p.mother]?p.mother:null;
-  if(f)lay(f,1,0,PI/2);else A.push({ph:1,g:1,a0:0,a1:PI/2});if(m)lay(m,1,PI/2,PI);else A.push({ph:1,g:1,a0:PI/2,a1:PI})}
- const leaves=(k,d)=>{const ks=d<GDn?kidsOf(k):[];return ks.length?ks.reduce((t,c)=>t+leaves(c,d+1),0):1};
- const DPAL=['#c0395f','#5f8f22','#e58a1c','#1aa0c8','#b347c4','#7b5a45'];
- const desc=(k,d,a0,a1,br)=>{const ks=d<GDn?kidsOf(k):[];if(!ks.length)return;const wt=c=>Math.sqrt(leaves(c,d+1)),tot=ks.reduce((t,c)=>t+wt(c),0);let a=a0,bi=0;
-  for(const c of ks){const bc=d===0?DPAL[bi++%DPAL.length]:br,b=a+(a1-a0)*wt(c)/tot;Dn.push({k:c,g:d+1,a0:a,a1:b,bc});desc(c,d+1,a,b,bc);a=b}};
- desc(ME,0,PI,2*PI);
- FAN.L={A,Dn,uD:Math.max(0,...A.map(n=>n.g)),dD:Math.max(0,...Dn.map(n=>n.g))}}
-function fanRadii(){const {uD,dD}=FAN.L,mode=FAN.mode,T=497,G=Math.max(uD,dD,1);
- const cum=w=>{const r=[78];w.forEach(x=>r.push(r[r.length-1]+x));return r};
- const norm=(n,f)=>{const w=[];for(let g=1;g<=n;g++)w.push(f(g));const s=w.reduce((a,b)=>a+b,0)||1;return w.map(x=>x*T/s)};
- if(mode==='lin'){const W=T/Math.min(8,Math.max(3,uD,dD));const f=g=>W;return{RU:cum(Array.from({length:uD},f)),RD:cum(Array.from({length:dD},f))}}
- const q=.85,logw=n=>norm(n,g=>Math.pow(q,g-1));
- if(mode==='log'){const w=norm(G,g=>Math.pow(q,g-1));return{RU:cum(w.slice(0,uD)),RD:cum(w.slice(0,dD))}}
- const gf=FAN.cur.gf,qq=.7;return{RU:cum(norm(uD,g=>Math.pow(qq,Math.abs(g-gf)))),RD:cum(logw(dD))}}
-function fanWarp(){const {f0,f1}=FAN.cur,PI=Math.PI,w=f1-f0;if(FAN.mode==='lin'||FAN.mode==='log'||w>=PI*.999)return a=>a;
- const F=Math.max(w/PI,.72),rest=PI-w,fo=PI*F,lo=rest>1e-9?f0/rest*(PI-fo):0;
- return a=>{if(a>PI+1e-9)return a;if(a<=f0)return rest>1e-9?a/rest*(PI-fo):0;if(a<=f1)return lo+(a-f0)/w*fo;return lo+fo+(a-f1)/rest*(PI-fo)}}
-function renderFan(reset){
- const svg=$('#fan'),cx=580,cy=592,L=FAN.L,mode=FAN.mode,tight=mode==='fish'||mode==='click';
- const {RU,RD}=fanRadii(),W=fanWarp(),pol=(r,a)=>[cx+r*Math.cos(a),cy-r*Math.sin(a)];
+ const _um=new Map(),upD=k=>{if(_um.has(k))return _um.get(k);_um.set(k,0);const p=D.people[k];let m=0;for(const r of['father','mother']){const a=p&&p[r];if(a&&D.people[a])m=Math.max(m,1+upD(a))}_um.set(k,m);return m};
+ const _dm=new Map(),dnD=k=>{if(_dm.has(k))return _dm.get(k);_dm.set(k,0);const m=Math.max(0,...kidsOf(k).map(c=>1+dnD(c)));_dm.set(k,m);return m};
+ const uD=Math.min(GU,upD(ME)),dD0=Math.min(GDn,dnD(ME));
+ const RW=(575-78)/Math.min(8,Math.max(3,uD,dD0));
+ const RA=g=>78+RW*g;
+ const pol=(r,a)=>[cx+r*Math.cos(a),cy-r*Math.sin(a)];
+ let out='';
  const seg=(a0,a1,r0,r1)=>{const [x0,y0]=pol(r1,a0),[x1,y1]=pol(r1,a1),[x2,y2]=pol(r0,a1),[x3,y3]=pol(r0,a0);const big=(a1-a0)>Math.PI?1:0;return `M${x0},${y0}A${r1},${r1} 0 ${big} 0 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 ${big} 1 ${x3},${y3}Z`};
- const minFs=tight?6:.2;let out='';
- L.A.forEach((n,i)=>{const a0=W(n.a0),a1=W(n.a1),r0=RU[n.g-1],r1=RU[n.g];if(r1==null)return;const span=a1-a0;if(span<=0)return;
-  if(n.ph){out+=`<path d="${seg(a0,a1,r0,r1)}" fill="var(--soft)" stroke="var(--bg)" stroke-width="2"/>`;if(n.g<=4&&span*(r0+r1)/2>14){const [qx,qy]=pol((r0+r1)/2,(a0+a1)/2);out+=`<text x="${qx}" y="${qy}" text-anchor="middle" dominant-baseline="middle" font-size="16" style="fill:var(--mute)">?</text>`}return}
-  const k=n.k,p=D.people[k],b=p.line||null;let fill=col(b),op=p.status==='strong'?.62:p.status==='lead'?.16:p.living?.28:.88,dash='',stroke='var(--bg)';
-  if(p.status==='lead'){dash='stroke-dasharray="5 4"';stroke=col(b)}if(n.g<2&&!b){fill='var(--band)';op=p.living?.22:.85}
-  const foc=FAN.fk===k?' stroke-width="4"':' stroke-width="2"';
-  out+=`<path class="seg" d="${seg(a0,a1,r0,r1)}" fill="${fill}" fill-opacity="${op}" stroke="${FAN.fk===k?'var(--acc)':stroke}"${foc} ${dash} data-k="${k}" data-i="${i}" tabindex="0" role="button" aria-label="${esc(p.name)}"><title>${esc(p.name+(p.years?' · '+p.years:''))}</title></path>`;
-  const am=(a0+a1)/2,rm=(r0+r1)/2,[tx,ty]=pol(rm,am),deg=am*180/Math.PI,fc=(op>.5)?'#fff':'var(--ink)',nm=esc(p.name),yr=esc(p.years||''),ring=r1-r0,arc=rm*span;
-  if(arc>=ring*1.2){const fs=Math.min(n.g===1?19:16,(arc-12)/(p.name.length*.56),ring*.3);if(fs>minFs)out+=`<g pointer-events="none" transform="translate(${tx},${ty}) rotate(${90-deg})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="-2">${nm}</text>${yr?`<text text-anchor="middle" font-size="${Math.min(13,fs*.8)}" y="${fs*.95}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
-  else{let rot=-deg;if(deg>90)rot=180-deg;const fs=Math.min(14,(ring-10)/(p.name.length*.56),arc*.8);const two=yr&&arc>fs*2.6;if(fs>minFs)out+=`<g pointer-events="none" transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="${two?-3:0}" dominant-baseline="${two?'auto':'middle'}">${nm}</text>${two?`<text text-anchor="middle" font-size="${fs*.8}" y="${fs*.85}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}});
- L.Dn.forEach(n=>{const a0=n.a0,b=n.a1,g=n.g,r0=RD[g-1],r1=RD[g];if(r1==null)return;const p=D.people[n.k],op=[.9,.62,.42,.3][g-1]||.3;
-  out+=`<path class="seg" d="${seg(a0,b,r0,r1)}" fill="${n.bc}" fill-opacity="${op}" stroke="var(--bg)" stroke-width="2" data-k="${n.k}" tabindex="0" role="button" aria-label="${esc(p.name)}"><title>${esc(p.name+(p.years?' · '+p.years:''))}</title></path>`;
-  const am=(a0+b)/2,rm=(r0+r1)/2,[tx,ty]=pol(rm,am),deg=am*180/Math.PI,arc=rm*(b-a0),ring=r1-r0,fc=op>.5?'#fff':'var(--ink)',nm=esc(nm1(n.k)),yr=esc(p.years||'');
-  if(arc>=ring*.9){const fs=Math.min(17,arc/(nm1(n.k).length*.6),ring*.3);if(fs>minFs)out+=`<g pointer-events="none" transform="translate(${tx},${ty}) rotate(${270-deg})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="-2">${nm}</text>${yr?`<text text-anchor="middle" font-size="${Math.min(12,fs*.8)}" y="${fs*.9}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
-  else{const rot=deg>270?360-deg:180-deg;const fs=Math.min(14,(ring-10)/(nm1(n.k).length*.56),arc*.75);if(fs>minFs)out+=`<g pointer-events="none" transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" dominant-baseline="middle" font-size="${fs}" font-weight="700" style="fill:${fc}">${nm}</text></g>`}});
- const yo=D.people[ME],dDepth=L.dD,Rtop=RU[RU.length-1]||78,Rbot=RD[RD.length-1]||78,Rx=Math.max(Rtop,Rbot,575);
- if(dDepth)out+=`<line x1="${cx-Rx-6}" y1="${cy}" x2="${cx+Rx+6}" y2="${cy}" stroke="#111" stroke-width="6" stroke-linecap="round"/>`;
- out+=`<path class="seg ego" data-k="${ME}" tabindex="0" role="button" aria-label="${esc(yo.name)}" d="${dDepth?`M${cx-78},${cy}A78,78 0 1 1 ${cx+78},${cy}A78,78 0 1 1 ${cx-78},${cy}Z`:`M${cx-78},${cy}A78,78 0 0 1 ${cx+78},${cy}Z`}" fill="var(--acc)"/><text pointer-events="none" x="${cx}" y="${dDepth?cy+7:cy-28}" text-anchor="middle" font-size="${Math.min(22,130/(nm1(ME).length*.6))}" font-weight="700" style="fill:#fff">${esc(nm1(ME))}</text>`;
- if(tight&&FAN.cur.gf>1)out+=`<text x="${cx-Rx+230}" y="${cy+30}" text-anchor="middle" font-size="14" style="fill:var(--mute)">דור במיקוד: ${Math.round(FAN.cur.gf)} · ${FAN.mode==='fish'?'גלגלת: הלאה/חזרה':'לחיצה על המרכז: חזרה'}</text>`;
+ const drawA=(k,g,a0,a1)=>{
+  const p=D.people[k],span=a1-a0,r0=RA(g-1),r1=RA(g),b=p.line||null;
+  let fill=col(b),op=p.status==='strong'?.62:p.status==='lead'?.16:p.living?.28:.88,dash='',stroke='var(--bg)';
+  if(p.status==='lead'){dash='stroke-dasharray="5 4"';stroke=col(b)}
+  if(g<2&&!b){fill='var(--band)';op=p.living?.22:.85}
+  const rel=kin(ME,k).label;
+  out+=`<path class="seg" d="${seg(a0,a1,r0,r1)}" fill="${fill}" fill-opacity="${op}" stroke="${stroke}" stroke-width="2" ${dash} data-k="${k}" tabindex="0" role="button" aria-label="${esc(p.name+', '+rel)}"><title>${esc(p.name+' · '+rel)}</title></path>`;
+  const am=(a0+a1)/2,rm=(r0+r1)/2,[tx,ty]=pol(rm,am),deg=am*180/Math.PI,fc=(op>.5&&g>=1)?'#fff':'var(--ink)';
+  const nm=esc(p.name),yr=esc(p.years||''),ring=r1-r0,arc=rm*span;
+  if(arc>=ring*1.2){const fs0=Math.min(g===1?19:16,(arc-12)/(p.name.length*.56),ring*.3);if(fs0>0.2)out+=`<g transform="translate(${tx},${ty}) rotate(${90-deg})"><text text-anchor="middle" font-size="${fs0}" font-weight="700" style="fill:${fc}" y="-2">${nm}</text>${yr?`<text text-anchor="middle" font-size="${Math.min(13,fs0*.8)}" y="${fs0*.95}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
+  else{let rot=-deg;if(deg>90)rot=180-deg;const fs=Math.min(14,(ring-10)/(p.name.length*.56),arc*.8);if(fs>0.2)out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="${yr&&arc>fs*2.6?-3:0}" dominant-baseline="${yr&&arc>fs*2.6?'auto':'middle'}">${nm}</text>${yr&&arc>fs*2.6?`<text text-anchor="middle" font-size="${fs*.8}" y="${fs*.85}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
+  if(g>=GU)return;
+  const f=p.father&&D.people[p.father]?p.father:null,m=p.mother&&D.people[p.mother]?p.mother:null,mid=(a0+a1)/2;
+  const ph=(x0,x1)=>{if(g+1>5)return;out+=`<path d="${seg(x0,x1,RA(g),RA(g+1))}" fill="var(--soft)" stroke="var(--bg)" stroke-width="2"/>`;if(g+1<=4){const [qx,qy]=pol((RA(g)+RA(g+1))/2,(x0+x1)/2);out+=`<text x="${qx}" y="${qy}" text-anchor="middle" dominant-baseline="middle" font-size="16" style="fill:var(--mute)">?</text>`}};
+  if(f&&m){drawA(f,g+1,a0,mid);drawA(m,g+1,mid,a1)}
+  else if(f){if(g+1<=4){drawA(f,g+1,a0,mid);ph(mid,a1)}else drawA(f,g+1,a0,a1)}
+  else if(m){if(g+1<=4){ph(a0,mid);drawA(m,g+1,mid,a1)}else drawA(m,g+1,a0,a1)}
+  else{ph(a0,mid);ph(mid,a1)}};
+ {const p=D.people[ME],f=p.father&&D.people[p.father]?p.father:null,m=p.mother&&D.people[p.mother]?p.mother:null;
+  const ph=(x0,x1)=>{out+=`<path d="${seg(x0,x1,RA(0),RA(1))}" fill="var(--soft)" stroke="var(--bg)" stroke-width="2"/>`;const [qx,qy]=pol((RA(0)+RA(1))/2,(x0+x1)/2);out+=`<text x="${qx}" y="${qy}" text-anchor="middle" dominant-baseline="middle" font-size="16" style="fill:var(--mute)">?</text>`};
+  if(GU>=1){if(f)drawA(f,1,0,Math.PI/2);else ph(0,Math.PI/2);if(m)drawA(m,1,Math.PI/2,Math.PI);else ph(Math.PI/2,Math.PI)}}
+ /* descendants: the lower half */
+ const DMAX=GDn,leaves=(k,d)=>{const ks=d<DMAX?kidsOf(k):[];return ks.length?ks.reduce((t,c)=>t+leaves(c,d+1),0):1};
+ let dDepth=0;const RD=RA;
+ const DPAL=['#c0395f','#5f8f22','#e58a1c','#1aa0c8','#b347c4','#7b5a45'];
+ const drawDesc=(k,d,a0,a1,br)=>{const ks=d<DMAX?kidsOf(k):[];if(!ks.length)return;const wt=c=>Math.sqrt(leaves(c,d+1)),tot=ks.reduce((t,c)=>t+wt(c),0);let a=a0;
+  let bi=0;for(const c of ks){const bc=d===0?DPAL[bi++%DPAL.length]:br;const w=(a1-a0)*wt(c)/tot,b=a+w,g=d+1;dDepth=Math.max(dDepth,g);const r0=RD(g-1),r1=RD(g),p=D.people[c];
+   const [x0,y0]=pol(r1,a),[x1,y1]=pol(r1,b),[x2,y2]=pol(r0,b),[x3,y3]=pol(r0,a);
+   const big=(b-a)>Math.PI?1:0;
+   const dd=`M${x0},${y0}A${r1},${r1} 0 ${big} 0 ${x1},${y1}L${x2},${y2}A${r0},${r0} 0 ${big} 1 ${x3},${y3}Z`;
+   let fill=bc,op=[.9,.62,.42,.3][g-1]||.3;
+   const rel=kin(ME,c).label;
+   out+=`<path class="seg" d="${dd}" fill="${fill}" fill-opacity="${op}" stroke="var(--bg)" stroke-width="2" data-k="${c}" tabindex="0" role="button" aria-label="${esc(p.name+', '+rel)}"><title>${esc(p.name+' · '+rel)}</title></path>`;
+   const am=(a+b)/2,rm=(r0+r1)/2,[tx,ty]=pol(rm,am),deg=am*180/Math.PI,arc=rm*(b-a),ring=r1-r0,fc=op>.5?'#fff':'var(--ink)';
+   const nm=esc(nm1(c)),yr=esc(p.years||'');
+   if(arc>=ring*.9){const rot=270-deg;const fs=Math.min(17,arc/(nm1(c).length*.6),ring*.3);out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" font-size="${fs}" font-weight="700" style="fill:${fc}" y="-2">${nm}</text>${yr?`<text text-anchor="middle" font-size="${Math.min(12,fs*.8)}" y="${fs*.9}" style="fill:${fc};opacity:.85">${yr}</text>`:''}</g>`}
+   else{let rot=-deg;if(deg>270)rot=360-deg;else rot=180-deg;const fs=Math.min(14,(ring-10)/(nm1(c).length*.56),arc*.75);out+=`<g transform="translate(${tx},${ty}) rotate(${rot})"><text text-anchor="middle" dominant-baseline="middle" font-size="${fs}" font-weight="700" style="fill:${fc}">${nm}</text></g>`}
+   drawDesc(c,g,a,b,bc);a=b}};
+ drawDesc(ME,0,Math.PI,2*Math.PI);
+ const yo=D.people[ME];
+ if(dDepth)out+=`<line x1="${cx-Math.max(RA(uD),RA(dDepth),575)-6}" y1="${cy}" x2="${cx+Math.max(RA(uD),RA(dDepth),575)+6}" y2="${cy}" stroke="#111" stroke-width="6" stroke-linecap="round"/>`;
+ out+=`<path class="seg" data-k="${ME}" tabindex="0" role="button" aria-label="${esc(yo.name)}" d="${dDepth?`M${cx-78},${cy}A78,78 0 1 1 ${cx+78},${cy}A78,78 0 1 1 ${cx-78},${cy}Z`:`M${cx-78},${cy}A78,78 0 0 1 ${cx+78},${cy}Z`}" fill="var(--acc)"/><text x="${cx}" y="${dDepth?cy+7:cy-28}" text-anchor="middle" font-size="${Math.min(22,130/(nm1(ME).length*.6))}" font-weight="700" style="fill:#fff">${esc(nm1(ME))}</text>`;
  svg.innerHTML=out;fixBidi(svg);
- if(reset!==false){
-  let H;if(mode==='lin'){const hu=Math.min(L.uD,8),hd=Math.min(dDepth,8),Rt=RU[Math.max(1,hu)]||78,Rb=hd?RD[hd]:78,R2=Math.max(Rt,Rb,575);H=[cx-R2-12,cy-Rt-12,2*R2+24,Math.max(40,Rb+12)+Rt+12]}
-  else H=[cx-Rx-12,cy-Rtop-12,2*Rx+24,Math.max(40,Rbot+12)+Rtop+12];
-  window.fanHome=H;svg.setAttribute('viewBox',H.join(' '));let bb;try{bb=svg.getBBox()}catch(e){}
-  if(bb&&bb.width&&mode==='lin'){const x0=Math.min(H[0],bb.x-12),y0=Math.min(H[1],bb.y-12),x1=Math.max(H[0]+H[2],bb.x+bb.width+12),y1=Math.max(H[1]+H[3],bb.y+bb.height+12);window.fanBase=[x0,y0,x1-x0,y1-y0]}else window.fanBase=H;
-  if(!fanZoom){fanZoom=makeZoom(svg,()=>window.fanBase,v=>svg.setAttribute('viewBox',v.join(' ')),()=>window.fanHome);bindFanModes(svg)}
-  fanZoom.reset();svg.setAttribute('viewBox',window.fanBase.join(' '));if(window.fanBase.join()!==window.fanHome.join())fanZoom.view(window.fanHome)}
+ {const hu=Math.min(uD,8),hd=Math.min(dDepth,8),Rt=GU>=1?RA(Math.max(1,hu)):78,Rb=hd?RA(hd):78,Rx=Math.max(Rt,Rb,575);const top=cy-Rt-12,bot=Math.max(cy+40,cy+Rb+12);window.fanHome=[cx-Rx-12,top,2*Rx+24,bot-top];
+  svg.setAttribute('viewBox',window.fanHome.join(' '));let bb;try{bb=svg.getBBox()}catch(e){}const H=window.fanHome;
+  if(bb&&bb.width){const x0=Math.min(H[0],bb.x-12),y0=Math.min(H[1],bb.y-12),x1=Math.max(H[0]+H[2],bb.x+bb.width+12),y1=Math.max(H[1]+H[3],bb.y+bb.height+12);window.fanBase=[x0,y0,x1-x0,y1-y0]}else window.fanBase=H}
+ if(!fanZoom)fanZoom=makeZoom(svg,()=>window.fanBase,v=>svg.setAttribute('viewBox',v.join(' ')),()=>window.fanHome);
+ fanZoom.reset();svg.setAttribute('viewBox',window.fanBase.join(' '));if(window.fanBase.join()!==window.fanHome.join())fanZoom.view(window.fanHome);
  svg.setAttribute('aria-label',`אילן יוחסין: האבות והאמהות של ${yo.name} למעלה, והצאצאים למטה`);
+ svg.querySelectorAll('[data-k]').forEach(el=>{el.addEventListener('click',()=>openPerson(el.dataset.k));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openPerson(el.dataset.k)}})});
  $('#legend').innerHTML=Object.entries(BRN).map(([b,n])=>`<span class="chip"><i style="background:${col(b)}"></i>קו ${n}</span>`).join('');
 }
-function fanGo(gf,f0,f1){const s={...FAN.cur},t={gf,f0,f1},t0=performance.now();cancelAnimationFrame(FAN.raf);
- const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
- const step=now=>{let u=reduce?1:Math.min(1,(now-t0)/350);u=u<.5?2*u*u:1-Math.pow(-2*u+2,2)/2;
-  FAN.cur={gf:s.gf+(t.gf-s.gf)*u,f0:s.f0+(t.f0-s.f0)*u,f1:s.f1+(t.f1-s.f1)*u};renderFan(false);if(u<1)FAN.raf=requestAnimationFrame(step)};FAN.raf=requestAnimationFrame(step)}
-function bindFanModes(svg){const host=svg.parentNode,PI=Math.PI;
- host.addEventListener('wheel',e=>{if(FAN.mode!=='fish')return;e.preventDefault();e.stopPropagation();
-  const el=e.target.closest&&e.target.closest('[data-i]'),L=FAN.L,c=FAN.cur;let gf=Math.round(c.gf);
-  if(e.deltaY<0){if(!el)return;const n=L.A[+el.dataset.i];gf=Math.min(L.uD,Math.max(gf,n.g)+1);fanGo(gf,n.a0,n.a1);FAN.fk=n.k}
-  else{gf=Math.max(1,gf-1);if(gf<=1){FAN.fk=null;fanGo(1,0,PI);return}const mid=(c.f0+c.f1)/2,n=L.A.find(x=>!x.ph&&x.g===gf-1&&x.a0<=mid&&mid<=x.a1);if(n){FAN.fk=n.k;fanGo(gf,n.a0,n.a1)}else{FAN.fk=null;fanGo(gf,0,PI)}}},{capture:true,passive:false});
- svg.addEventListener('click',e=>{const el=e.target.closest('[data-k]');if(!el)return;const k=el.dataset.k;
-  if(FAN.mode==='click'){if(el.classList.contains('ego')){if(FAN.fk){FAN.fk=null;fanGo(1,0,PI);return}}
-   else if(el.dataset.i!=null&&FAN.fk!==k){const n=FAN.L.A[+el.dataset.i];FAN.fk=k;fanGo(Math.min(FAN.L.uD,n.g+2),n.a0,n.a1);return}}
-  openPerson(k)});
- svg.addEventListener('keydown',e=>{const el=e.target.closest('[data-k]');if(el&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openPerson(el.dataset.k)}})}
 
 /* ---------- person drawer ---------- */
 function citeify(root){root.querySelectorAll('a.cite').forEach(a=>{const s=D.sources[a.dataset.src];if(s){a.href=s.url;a.target='_blank';a.rel='noopener';a.title=s.title}})}
