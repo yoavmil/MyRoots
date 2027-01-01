@@ -58,6 +58,7 @@ section.view{display:none}section.view.on{display:block}
 .zctl button{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 20px/1 Assistant,Arial,sans-serif;cursor:pointer;box-shadow:0 1px 3px #0002}
 .zctl button:hover{border-color:var(--acc)}
 svg.zoomable{touch-action:pan-y;cursor:grab;user-select:none}
+svg.zoomable *{vector-effect:non-scaling-stroke}
 svg.zoomable.zin{touch-action:none}
 svg.zoomable.dragging{cursor:grabbing}
 .zhint{font-size:13px;color:var(--mute);margin:4px 0 0}
@@ -327,7 +328,7 @@ try{const u=new URLSearchParams(location.search).get('me');ME=u||localStorage.ge
 const nm1=k=>{const p=D.people[k];if(!p)return'';const w=p.name.split(' ');return w.length>1?w.slice(0,-1).join(' '):w[0]};
 const SK=k=>{const p=D.people[k];return p.ord!=null?p.ord:(parseInt(p.years)||9999)};
 const G=(k,m,f,n)=>{const x=D.people[k]&&D.people[k].sex;return x==='M'?m:x==='F'?f:n};
-function ancMap(k){const out=new Map([[k,{d:0,via:[k]}]]);const q=[k];while(q.length){const c=q.shift(),o=out.get(c),p=D.people[c];if(!p||o.d>12)continue;for(const r of['father','mother']){const a=p[r];if(a&&D.people[a]&&!out.has(a)){out.set(a,{d:o.d+1,via:[...o.via,a]});q.push(a)}}}return out}
+function ancMap(k){const out=new Map([[k,{d:0,via:[k]}]]);const q=[k];while(q.length){const c=q.shift(),o=out.get(c),p=D.people[c];if(!p||o.d>120)continue;for(const r of['father','mother']){const a=p[r];if(a&&D.people[a]&&!out.has(a)){out.set(a,{d:o.d+1,via:[...o.via,a]});q.push(a)}}}return out}
 function spouseOf(k){const p=D.people[k];if(!p)return null;if(p.spouse)return p.spouse;for(const q of Object.values(D.people)){if(q.spouse===k)return Object.keys(D.people).find(x=>D.people[x]===q)}
  for(const q of Object.values(D.people)){if(q.father===k&&q.mother)return q.mother;if(q.mother===k&&q.father)return q.father}return null}
 function upName(n,k){if(n===1)return G(k,'אבא','אמא','הורה');if(n===2)return G(k,'סבא','סבתא','סבא/סבתא');if(n===3)return G(k,'סבא רבא','סבתא רבתא','סבא רבא/סבתא רבתא');if(n===4)return G(k,'סבא רבא רבא','סבתא רבתא רבתא','סב/ה רבא רבא');return G(k,'אב קדמון','אם קדמונית','אב/אם קדמון/ה')+`, ${n} דורות אחורה`}
