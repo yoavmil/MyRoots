@@ -39,6 +39,8 @@ people['yoav']['story']='<p>נקודת ההתחלה של העץ. נשוי לדו
 for k,p in P.items():
     if p.get('sex'): people[k]['sex']=p['sex']
     if p.get('ord') is not None: people[k]['ord']=p['ord']
+    for f in ('wiki','am','icon','era'):
+        if p.get(f) is not None: people[k][f]=p[f]
     if p.get('tradition'): people[k]['trad']=(2 if p['tradition']=='tanakh' else 1)
     if p.get('spouse'): people[k]['spouse']=p['spouse']
 for k,p in list(people.items()):

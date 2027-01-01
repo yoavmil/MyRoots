@@ -79,6 +79,9 @@ svg.zoomable.dragging{cursor:grabbing}
 .lineit{display:flex;align-items:baseline;gap:8px;width:100%;text-align:right;font:inherit;background:none;border:0;border-bottom:1px solid var(--line);padding:6px 4px;cursor:pointer;color:var(--ink);flex-wrap:wrap}
 .lineit:hover{background:var(--soft)}.lgen{min-width:2.2em;color:var(--mute);font-variant-numeric:tabular-nums}.lnm{font-weight:700}.lyr{color:var(--mute);font-size:14px}.lineit small{margin-inline-start:auto;color:var(--mute);font-size:13px}
 .lbadge{font-size:12px;border-radius:6px;padding:1px 6px;background:var(--soft)}.lbadge.trad{background:#efe6d2;color:#6b4e12}.lbadge.lead{background:#e6ecf2;color:#2f4d6b}.lbadge.strong{background:#dcefe5;color:#1f5a3f}
+.linerow{display:flex;align-items:center;border-right:8px solid transparent;padding-right:6px}.linerow.famous{background:#fbf6ea}.linerow .lineit{flex:1}
+.lico{width:18px;height:18px;vertical-align:-3px}.lwiki{padding:4px 8px;display:inline-flex}.lam{font-size:13px;color:#6b4e12;background:#f4ecd8;border-radius:6px;padding:1px 6px}
+.eralegend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;font-size:14px;color:var(--mute)}.eralegend span{display:inline-flex;align-items:center;gap:5px}.eralegend i{width:12px;height:16px;border-radius:2px;display:inline-block}
 .linesec{font-weight:700;margin:14px 0 4px;color:var(--mute)}.linecap{color:var(--mute)}
 .gensel{display:flex;gap:10px;flex-wrap:wrap;font-size:15px}.gensel select{min-height:36px!important;font-size:15px!important}
 .mebar select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
@@ -392,13 +395,22 @@ function fillMe(){const P=D.people,sel=$('#mesel');if(!fillMe.b){fillMe.b=1;bind
 
 /* ---------- fan chart ---------- */
 const genUp=()=>{const v=($('#genup')||{}).value;return !v||v==='inf'?Infinity:+v},genDn=()=>{const v=($('#gendn')||{}).value;return !v||v==='inf'?Infinity:+v};
-function drawLineage(){const P=D.people,box=$('#lineage');const dm=new Map();
+const ERAS={creation:['בריאה ואבות','#8c7b6b'],egypt:['גלות מצרים','#c9a227'],judges:['כיבוש ושופטים','#7a9a3a'],first:['בית ראשון','#2f6f93'],babylon:['גלות בבל','#7a3f7a'],second:['בית שני','#1f8a70'],rome:['גלות רומא','#a3473a'],israel:['שיבת ציון ומדינת ישראל','#2a62b8']};
+const ICO={crown:'<svg class="lico" viewBox="0 0 24 24" aria-label="מלך מבית דוד"><title>מלך מבית דוד</title><path d="M3 18h18l-1.5-10-4.5 4-3-6-3 6-4.5-4z" fill="#c9a227" stroke="#8a6d12" stroke-width="1.2" stroke-linejoin="round"/><rect x="3" y="19" width="18" height="2" fill="#8a6d12"/></svg>',
+ book:'<svg class="lico" viewBox="0 0 24 24" aria-label="רב מפורסם"><title>רב מפורסם</title><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z" fill="#efe6d2" stroke="#6b4e12" stroke-width="1.3" stroke-linejoin="round"/><path d="M12 6v14" stroke="#6b4e12" stroke-width="1.3"/></svg>'};
+const WIKI='<svg class="lico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#fff" stroke="#555"/><text x="12" y="16.5" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#222">W</text></svg>';
+const yNum=p=>{const t=(p.years||'').trim(),y=t.match(/(\d{1,4})( לפנה"ס)?/);if(!y)return null;const v=y[2]?-+y[1]:+y[1];return /^[–-]/.test(t)?v-60:v};
+function drawLineage(){const P=D.people,box=$('#lineage');if(!box)return;const dm=new Map();
  const dep=k=>{if(dm.has(k))return dm.get(k);dm.set(k,0);const p=P[k];let m=0;for(const r of['father','mother']){const a=p&&p[r];if(a&&P[a])m=Math.max(m,1+dep(a))}dm.set(k,m);return m};
- if(!box)return;const path=[ME];let k=ME;while(true){const p=P[k];const ps=['father','mother'].map(r=>p[r]).filter(a=>a&&P[a]);if(!ps.length)break;ps.sort((a,b)=>dep(b)-dep(a));k=ps[0];path.push(k)}
+ const path=[ME];let k=ME;while(true){const p=P[k];const ps=['father','mother'].map(r=>p[r]).filter(a=>a&&P[a]);if(!ps.length)break;ps.sort((a,b)=>dep(b)-dep(a));k=ps[0];path.push(k)}
+ const era=path.map(k=>{const p=P[k];if(p.era)return p.era;const y=yNum(p);if(y==null)return null;return y<70?'second':y<1900?'rome':'israel'});
+ for(let i=0;i<era.length;i++)if(!era[i]){let j=i+1;while(j<era.length&&!era[j])j++;let h=i-1;while(h>=0&&!era[h])h--;era[i]=j<era.length?era[j]:(h>=0?era[h]:'israel')}
  const badge=p=>p.trad?['מסורת','trad']:p.status==='lead'?['רמז','lead']:p.status==='strong'?['מתועד','strong']:['','ok'];
- let last=null;box.innerHTML=`<p class="linecap">${path.length-1} דורות, מ${esc(nm1(ME))} אל ${esc(P[path[path.length-1]].name)}, בקו הארוך ביותר בעץ. לחיצה על שם פותחת את הכרטיס.</p><ol class="lineol">`+path.map((k,i)=>{const p=P[k],[bt,bc]=badge(p);const rel=i?((kin(ME,k)||{}).label||''):'';
-  let sec='';const era=p.trad===2?'תנ"ך':p.trad?'מסורת חרל"פ':'';if(era!==last&&era){sec=`<li class="linesec">${era==='תנ"ך'?'מזרובבל לאדם הראשון, לפי התנ"ך':'מסורת היוחסין של חרל"פ (Geni): לא מתועד'}</li>`;last=era}
-  return sec+`<li><button class="lineit" data-open="${k}"><span class="lgen">${i}</span><span class="lnm">${esc(p.name)}</span><span class="lyr">${esc(p.years||'')}</span>${bt?`<span class="lbadge ${bc}">${bt}</span>`:''}<small>${esc(rel)}</small></button></li>`}).join('')+'</ol>';
+ const used=[...new Set(era)];
+ let last=null;box.innerHTML=`<p class="linecap">${path.length-1} דורות, מ${esc(nm1(ME))} אל ${esc(P[path[path.length-1]].name)}, בקו הארוך ביותר בעץ. לחיצה על שם פותחת את הכרטיס.</p><div class="eralegend">${Object.entries(ERAS).filter(([e])=>used.includes(e)).map(([e,[n,c]])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}<span>${ICO.crown} מלך מבית דוד</span><span>${ICO.book} רב מפורסם</span><span>${WIKI} ערך בוויקיפדיה</span></div><ol class="lineol">`+path.map((k,i)=>{const p=P[k],[bt,bc]=badge(p);const rel=i?((kin(ME,k)||{}).label||''):'';
+  let sec='';const ph=p.trad===2?'תנ"ך':p.trad?'מסורת חרל"פ':'';if(ph!==last&&ph){sec=`<li class="linesec">${ph==='תנ"ך'?'מזרובבל לאדם הראשון, לפי התנ"ך':'מסורת היוחסין של חרל"פ (Geni): לא מתועד'}</li>`;last=ph}
+  const fam=p.wiki||p.icon;const ec=ERAS[era[i]];
+  return sec+`<li class="linerow${fam?' famous':''}" style="border-right-color:${ec[1]}" title="${esc(ec[0])}"><button class="lineit" data-open="${k}"><span class="lgen">${i}</span><span class="lnm">${esc(p.name)}</span>${p.icon?ICO[p.icon]:''}${p.am?`<span class="lam">שנת ${p.am} לבריאה</span>`:''}<span class="lyr">${esc(p.years||'')}</span>${bt?`<span class="lbadge ${bc}">${bt}</span>`:''}<small>${esc(rel)}</small></button>${p.wiki?`<a class="lwiki" href="https://he.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener" aria-label="${esc(p.name)} בוויקיפדיה" title="ויקיפדיה: ${esc(p.wiki)}">${WIKI}</a>`:''}</li>`}).join('')+'</ol>';
  box.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>openPerson(b.dataset.open)))}
 function drawFan(){drawLineage();
  const svg=$('#fan'),cx=580,cy=592;

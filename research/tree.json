@@ -4195,7 +4195,9 @@
    "sex": "M",
    "text": "מסורת יוחסין של משפחת חרל\"פ, כפי שהיא רשומה ב־Geni (קשר אב־בן ישיר בכל דור). זו מסורת ולא גנאלוגיה מתועדת: אין מסמכים לדורות האלה, והתאריכים משוערים. (פרופיל Geni 6000000014595647234) <<GENI_CRAWL>>.",
    "years": "1515–1587",
-   "father": "charlap_tr_13"
+   "father": "charlap_tr_13",
+   "wiki": "גדליה אבן יחיא (שלשלת הקבלה)",
+   "icon": "book"
   },
   "charlap_tr_13": {
    "name": "יוסף אבן יחיא",
@@ -4204,7 +4206,9 @@
    "sex": "M",
    "text": "מסורת יוחסין של משפחת חרל\"פ, כפי שהיא רשומה ב־Geni (קשר אב־בן ישיר בכל דור). זו מסורת ולא גנאלוגיה מתועדת: אין מסמכים לדורות האלה, והתאריכים משוערים. (פרופיל Geni 6000000010756611367) <<GENI_CRAWL>>.",
    "years": "c.1502–c.1579",
-   "father": "charlap_tr_14"
+   "father": "charlap_tr_14",
+   "wiki": "יוסף בן דוד אבן יחיא",
+   "icon": "book"
   },
   "charlap_tr_14": {
    "name": "דון דוד בן דון יוסף אבן יחיא",
@@ -4231,7 +4235,8 @@
    "sex": "M",
    "text": "מסורת יוחסין של משפחת חרל\"פ, כפי שהיא רשומה ב־Geni (קשר אב־בן ישיר בכל דור). זו מסורת ולא גנאלוגיה מתועדת: אין מסמכים לדורות האלה, והתאריכים משוערים. (פרופיל Geni 6000000002638833316) <<GENI_CRAWL>>.",
    "years": "1455–1528",
-   "father": "charlap_tr_17"
+   "father": "charlap_tr_17",
+   "icon": "book"
   },
   "charlap_tr_17": {
    "name": "שלמה בן דוד אבן יחיא, ליסבון",
@@ -4596,7 +4601,9 @@
    "sex": "M",
    "text": "מסורת יוחסין של משפחת חרל\"פ, כפי שהיא רשומה ב־Geni (קשר אב־בן ישיר בכל דור). זו מסורת ולא גנאלוגיה מתועדת: אין מסמכים לדורות האלה, והתאריכים משוערים. (פרופיל Geni 6000000003126229831) <<GENI_CRAWL>>.",
    "years": "c.156–c.240",
-   "father": "charlap_tr_58"
+   "father": "charlap_tr_58",
+   "wiki": "מר עוקבא",
+   "icon": "book"
   },
   "charlap_tr_58": {
    "name": "נחום בן אחיה",
@@ -4650,7 +4657,8 @@
    "sex": "M",
    "text": "מסורת יוחסין של משפחת חרל\"פ, כפי שהיא רשומה ב־Geni (קשר אב־בן ישיר בכל דור). זו מסורת ולא גנאלוגיה מתועדת: אין מסמכים לדורות האלה, והתאריכים משוערים. (פרופיל Geni 6000000000802594245) <<GENI_CRAWL>>.",
    "years": "c.5–80",
-   "father": "charlap_tr_64"
+   "father": "charlap_tr_64",
+   "icon": "book"
   },
   "charlap_tr_64": {
    "name": "שלום בן חזקיה",
@@ -4801,7 +4809,7 @@
    "tradition": true,
    "sex": "M",
    "text": "מסורת יוחסין של משפחת חרל\"פ, כפי שהיא רשומה ב־Geni (קשר אב־בן ישיר בכל דור). זו מסורת ולא גנאלוגיה מתועדת: אין מסמכים לדורות האלה, והתאריכים משוערים. (פרופיל Geni 6000000008636558623) <<GENI_CRAWL>>.",
-   "years": "–440",
+   "years": "–c.440 לפנה\"ס",
    "father": "charlap_tr_81"
   },
   "charlap_tr_81": {
@@ -4811,7 +4819,9 @@
    "sex": "M",
    "text": "מסורת יוחסין של משפחת חרל\"פ, כפי שהיא רשומה ב־Geni (קשר אב־בן ישיר בכל דור). זו מסורת ולא גנאלוגיה מתועדת: אין מסמכים לדורות האלה, והתאריכים משוערים. (פרופיל Geni 6000000000961704850) <<GENI_CRAWL>>. לפי Geni, בנו חנניה ממשיך את שושלת ראשי הגולה (דברי הימים א ג, יט). אביו, שאלתיאל, ומשם עד אדם הראשון נוספו לפי התנ\"ך.",
    "years": "c.566 לפנה\"ס–c.510 לפנה\"ס",
-   "father": "shealtiel"
+   "father": "shealtiel",
+   "wiki": "זרובבל בן שאלתיאל",
+   "era": "second"
   },
   "shealtiel": {
    "name": "שאלתיאל",
@@ -4819,15 +4829,20 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_EZRA3>>. בנו של יכניה המלך. לפי עזרא וחגי, זרובבל הוא בן שאלתיאל; בדברי הימים א ג, יט זרובבל הוא בן פדיה, אחי שאלתיאל. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yehoyachin"
+   "father": "yehoyachin",
+   "era": "babylon"
   },
   "yehoyachin": {
    "name": "יהויכין (יכניה), מלך יהודה",
    "sex": "M",
    "status": "lead",
    "tradition": "tanakh",
-   "text": "לפי התנ\"ך <<TANAKH_CHR3>>. הוגלה לבבל ב־597 לפנה\"ס. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yehoyakim"
+   "text": "לפי התנ\"ך <<TANAKH_CHR3>>. הוגלה לבבל ב־597 לפנה\"ס. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת. שנת הלידה לפי גילו במלכים ב כד, ח (18); בדברי הימים ב לו, ט גילו 8, כלומר 3319.",
+   "father": "yehoyakim",
+   "wiki": "יהויכין",
+   "am": 3309,
+   "icon": "crown",
+   "era": "first"
   },
   "yehoyakim": {
    "name": "יהויקים, מלך יהודה",
@@ -4835,7 +4850,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yoshiyahu"
+   "father": "yoshiyahu",
+   "wiki": "יהויקים",
+   "am": 3291,
+   "icon": "crown",
+   "era": "first"
   },
   "yoshiyahu": {
    "name": "יאשיהו, מלך יהודה",
@@ -4843,7 +4862,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "amon"
+   "father": "amon",
+   "wiki": "יאשיהו",
+   "am": 3277,
+   "icon": "crown",
+   "era": "first"
   },
   "amon": {
    "name": "אמון, מלך יהודה",
@@ -4851,7 +4874,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "menashe"
+   "father": "menashe",
+   "wiki": "אמון (מלך יהודה)",
+   "am": 3261,
+   "icon": "crown",
+   "era": "first"
   },
   "menashe": {
    "name": "מנשה, מלך יהודה",
@@ -4859,7 +4886,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "chizkiyahu"
+   "father": "chizkiyahu",
+   "wiki": "מנשה (מלך יהודה)",
+   "am": 3216,
+   "icon": "crown",
+   "era": "first"
   },
   "chizkiyahu": {
    "name": "חזקיהו, מלך יהודה",
@@ -4867,7 +4898,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "achaz"
+   "father": "achaz",
+   "wiki": "חזקיהו",
+   "am": 3174,
+   "icon": "crown",
+   "era": "first"
   },
   "achaz": {
    "name": "אחז, מלך יהודה",
@@ -4875,7 +4910,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yotam"
+   "father": "yotam",
+   "wiki": "אחז",
+   "am": 3163,
+   "icon": "crown",
+   "era": "first"
   },
   "yotam": {
    "name": "יותם, מלך יהודה",
@@ -4883,7 +4922,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "uziyahu"
+   "father": "uziyahu",
+   "wiki": "יותם (מלך יהודה)",
+   "am": 3142,
+   "icon": "crown",
+   "era": "first"
   },
   "uziyahu": {
    "name": "עזריה (עוזיהו), מלך יהודה",
@@ -4891,7 +4934,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "amatzyahu"
+   "father": "amatzyahu",
+   "wiki": "עוזיהו",
+   "am": 3099,
+   "icon": "crown",
+   "era": "first"
   },
   "amatzyahu": {
    "name": "אמציהו, מלך יהודה",
@@ -4899,7 +4946,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yoash"
+   "father": "yoash",
+   "wiki": "אמציהו",
+   "am": 3075,
+   "icon": "crown",
+   "era": "first"
   },
   "yoash": {
    "name": "יואש, מלך יהודה",
@@ -4907,7 +4958,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "achazyahu"
+   "father": "achazyahu",
+   "wiki": "יהואש (מלך יהודה)",
+   "am": 3054,
+   "icon": "crown",
+   "era": "first"
   },
   "achazyahu": {
    "name": "אחזיהו, מלך יהודה",
@@ -4915,7 +4970,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yehoram"
+   "father": "yehoram",
+   "wiki": "אחזיהו (מלך יהודה)",
+   "am": 3033,
+   "icon": "crown",
+   "era": "first"
   },
   "yehoram": {
    "name": "יורם, מלך יהודה",
@@ -4923,7 +4982,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yehoshafat"
+   "father": "yehoshafat",
+   "wiki": "יהורם (מלך יהודה)",
+   "am": 3015,
+   "icon": "crown",
+   "era": "first"
   },
   "yehoshafat": {
    "name": "יהושפט, מלך יהודה",
@@ -4931,7 +4994,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "asa"
+   "father": "asa",
+   "wiki": "יהושפט",
+   "am": 2989,
+   "icon": "crown",
+   "era": "first"
   },
   "asa": {
    "name": "אסא, מלך יהודה",
@@ -4939,7 +5006,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "aviya"
+   "father": "aviya",
+   "wiki": "אסא",
+   "icon": "crown",
+   "era": "first"
   },
   "aviya": {
    "name": "אביה, מלך יהודה",
@@ -4947,7 +5017,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "rechavam"
+   "father": "rechavam",
+   "wiki": "אביה (מלך יהודה)",
+   "icon": "crown",
+   "era": "first"
   },
   "rechavam": {
    "name": "רחבעם, מלך יהודה",
@@ -4955,15 +5028,23 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "shlomo_hamelech"
+   "father": "shlomo_hamelech",
+   "wiki": "רחבעם",
+   "am": 2923,
+   "icon": "crown",
+   "era": "first"
   },
   "shlomo_hamelech": {
    "name": "שלמה המלך",
    "sex": "M",
    "status": "lead",
    "tradition": "tanakh",
-   "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "david_hamelech"
+   "text": "לפי התנ\"ך <<TANAKH_CHR3>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת. שנת הלידה לפי המסורת שמלך בגיל 12 (סדר עולם).",
+   "father": "david_hamelech",
+   "wiki": "שלמה",
+   "am": 2912,
+   "icon": "crown",
+   "era": "first"
   },
   "david_hamelech": {
    "name": "דוד המלך",
@@ -4971,7 +5052,11 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_RUTH4>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yishai"
+   "father": "yishai",
+   "wiki": "דוד",
+   "am": 2854,
+   "icon": "crown",
+   "era": "first"
   },
   "yishai": {
    "name": "ישי",
@@ -4979,7 +5064,9 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_RUTH4>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "oved"
+   "father": "oved",
+   "wiki": "ישי",
+   "era": "judges"
   },
   "oved": {
    "name": "עובד",
@@ -4987,7 +5074,8 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_RUTH4>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "boaz"
+   "father": "boaz",
+   "era": "judges"
   },
   "boaz": {
    "name": "בועז",
@@ -4995,7 +5083,9 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_RUTH4>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "salmon"
+   "father": "salmon",
+   "wiki": "בעז",
+   "era": "judges"
   },
   "salmon": {
    "name": "שלמון",
@@ -5003,7 +5093,9 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_RUTH4>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "nachshon"
+   "father": "nachshon",
+   "wiki": "שלמון",
+   "era": "judges"
   },
   "nachshon": {
    "name": "נחשון",
@@ -5011,7 +5103,9 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_RUTH4>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "aminadav"
+   "father": "aminadav",
+   "wiki": "נחשון בן עמינדב",
+   "era": "egypt"
   },
   "aminadav": {
    "name": "עמינדב",
@@ -5019,7 +5113,9 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_RUTH4>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "ram"
+   "father": "ram",
+   "wiki": "עמינדב",
+   "era": "egypt"
   },
   "ram": {
    "name": "רם",
@@ -5027,7 +5123,9 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_RUTH4>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "chetzron"
+   "father": "chetzron",
+   "wiki": "רם (דמות מקראית)",
+   "era": "egypt"
   },
   "chetzron": {
    "name": "חצרון",
@@ -5035,7 +5133,9 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_RUTH4>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "peretz"
+   "father": "peretz",
+   "wiki": "חצרון בן פרץ",
+   "era": "egypt"
   },
   "peretz": {
    "name": "פרץ",
@@ -5043,7 +5143,9 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN46>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yehuda_ben_yaakov"
+   "father": "yehuda_ben_yaakov",
+   "wiki": "פרץ וזרח",
+   "era": "egypt"
   },
   "yehuda_ben_yaakov": {
    "name": "יהודה",
@@ -5051,7 +5153,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN46>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yaakov_avinu"
+   "father": "yaakov_avinu",
+   "wiki": "יהודה (דמות מקראית)",
+   "am": 2195,
+   "era": "egypt"
   },
   "yaakov_avinu": {
    "name": "יעקב אבינו",
@@ -5059,7 +5164,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN25>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yitzchak_avinu"
+   "father": "yitzchak_avinu",
+   "wiki": "יעקב",
+   "am": 2108,
+   "era": "creation"
   },
   "yitzchak_avinu": {
    "name": "יצחק אבינו",
@@ -5067,7 +5175,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN25>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "avraham_avinu"
+   "father": "avraham_avinu",
+   "wiki": "יצחק",
+   "am": 2048,
+   "era": "creation"
   },
   "avraham_avinu": {
    "name": "אברהם אבינו",
@@ -5075,7 +5186,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "terach"
+   "father": "terach",
+   "wiki": "אברהם",
+   "am": 1948,
+   "era": "creation"
   },
   "terach": {
    "name": "תרח",
@@ -5083,7 +5197,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "nachor"
+   "father": "nachor",
+   "wiki": "תרח",
+   "am": 1878,
+   "era": "creation"
   },
   "nachor": {
    "name": "נחור",
@@ -5091,7 +5208,9 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "serug"
+   "father": "serug",
+   "am": 1849,
+   "era": "creation"
   },
   "serug": {
    "name": "שרוג",
@@ -5099,7 +5218,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "reu"
+   "father": "reu",
+   "wiki": "שרוג",
+   "am": 1819,
+   "era": "creation"
   },
   "reu": {
    "name": "רעו",
@@ -5107,7 +5229,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "peleg"
+   "father": "peleg",
+   "wiki": "רעו",
+   "am": 1787,
+   "era": "creation"
   },
   "peleg": {
    "name": "פלג",
@@ -5115,7 +5240,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "ever"
+   "father": "ever",
+   "wiki": "פלג (דמות מקראית)",
+   "am": 1757,
+   "era": "creation"
   },
   "ever": {
    "name": "עבר",
@@ -5123,7 +5251,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "shelach"
+   "father": "shelach",
+   "wiki": "עבר (דמות מקראית)",
+   "am": 1723,
+   "era": "creation"
   },
   "shelach": {
    "name": "שלח",
@@ -5131,7 +5262,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "arpachshad"
+   "father": "arpachshad",
+   "wiki": "שלח (דמות מקראית)",
+   "am": 1693,
+   "era": "creation"
   },
   "arpachshad": {
    "name": "ארפכשד",
@@ -5139,7 +5273,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "shem"
+   "father": "shem",
+   "wiki": "ארפכשד",
+   "am": 1658,
+   "era": "creation"
   },
   "shem": {
    "name": "שם",
@@ -5147,7 +5284,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN11>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "noach"
+   "father": "noach",
+   "wiki": "שם בן נח",
+   "am": 1558,
+   "era": "creation"
   },
   "noach": {
    "name": "נח",
@@ -5155,7 +5295,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "lemech"
+   "father": "lemech",
+   "wiki": "נח",
+   "am": 1056,
+   "era": "creation"
   },
   "lemech": {
    "name": "למך",
@@ -5163,7 +5306,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "metushelach"
+   "father": "metushelach",
+   "wiki": "למך בן מתושלח",
+   "am": 874,
+   "era": "creation"
   },
   "metushelach": {
    "name": "מתושלח",
@@ -5171,7 +5317,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "chanoch"
+   "father": "chanoch",
+   "wiki": "מתושלח",
+   "am": 687,
+   "era": "creation"
   },
   "chanoch": {
    "name": "חנוך",
@@ -5179,7 +5328,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "yered"
+   "father": "yered",
+   "wiki": "חנוך",
+   "am": 622,
+   "era": "creation"
   },
   "yered": {
    "name": "ירד",
@@ -5187,7 +5339,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "mahalalel"
+   "father": "mahalalel",
+   "wiki": "ירד",
+   "am": 460,
+   "era": "creation"
   },
   "mahalalel": {
    "name": "מהללאל",
@@ -5195,7 +5350,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "keinan"
+   "father": "keinan",
+   "wiki": "מהללאל",
+   "am": 395,
+   "era": "creation"
   },
   "keinan": {
    "name": "קינן",
@@ -5203,7 +5361,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "enosh"
+   "father": "enosh",
+   "wiki": "קינן",
+   "am": 325,
+   "era": "creation"
   },
   "enosh": {
    "name": "אנוש",
@@ -5211,7 +5372,10 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "shet"
+   "father": "shet",
+   "wiki": "אנוש",
+   "am": 235,
+   "era": "creation"
   },
   "shet": {
    "name": "שת",
@@ -5219,14 +5383,20 @@
    "status": "lead",
    "tradition": "tanakh",
    "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
-   "father": "adam_harishon"
+   "father": "adam_harishon",
+   "wiki": "שת",
+   "am": 130,
+   "era": "creation"
   },
   "adam_harishon": {
    "name": "אדם הראשון",
    "sex": "M",
    "status": "lead",
    "tradition": "tanakh",
-   "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת."
+   "text": "לפי התנ\"ך <<TANAKH_GEN5>>. זהו המשך מסורת היוחסין מזרובבל; לא גנאלוגיה מתועדת.",
+   "wiki": "אדם הראשון",
+   "am": 1,
+   "era": "creation"
   }
  },
  "questions": [
