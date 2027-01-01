@@ -1009,6 +1009,18 @@
    "title": "אנדרו חרל\"פ, \"לתולדות משפחות חרל\"פ–דון יחיא – תובנות חדשות\", שרשרת הדורות (עיל\"ם), כרך כ\"ז גיליון 5, דצמבר 2017, עמ' 23–31",
    "kind": "Journal article",
    "basis": "secondary"
+  },
+  "MOO_YOSEF_HEYMAN": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/grave-card/?grave-card=41037",
+   "title": "הר הזיתים, כרטיס קבר: \"ר' יוסף ליב ב\"ר חיים הכהן ז\"ל היימן נלב\"ע כ\"ז שבט תרע\"ו\"",
+   "kind": "Gravestone",
+   "basis": "firsthand"
+  },
+  "MOO_LAPIN_SONS": {
+   "url": "https://cityofdavid.org.il/locating-graves-mount-of-olives/search-results/?fn=&mn=&ln=%D7%9C%D7%90%D7%A4%D7%99%D7%9F&fan=&mon=",
+   "title": "הר הזיתים, חיפוש \"לאפין\": מצבות בצלאל ואליעזר, בני ישראל משה פישל הכהן לאפין",
+   "kind": "Gravestone",
+   "basis": "firsthand"
   }
  },
  "people": {
@@ -2838,20 +2850,22 @@
   "yosef_heyman": {
    "name": "יוסף אריה לייב הכהן היימן",
    "alt": "Yosef Aryeh Leyb HaCohen Heyman",
-   "status": "lead",
-   "text": "[ב־Geni: אביה של חנה זוסמן, לבית היימן](GENI_CHANA).",
-   "father": "chaim_heyman"
+   "status": "strong",
+   "text": "[המצבה בהר הזיתים: \"פ\"נ הרה\"ג הצ' ר' יוסף ליב ב\"ר חיים הכהן ז\"ל היימן נלב\"ע כ\"ז שבט תרע\"ו\"](MOO_YOSEF_HEYMAN). המצבה מאשרת את שמו, את שם אביו חיים, את היותו כהן ואת תאריך הפטירה, 1.2.1916, בדיוק כפי שרשום ב־Geni. ב־Geni הוא נולד ב־1840 בווישנייבה שבמחוז מינסק, אותה עיירה שבה נולדה בתו חנה ב־1865 ושבה נולדה נכדתו נחמה ב־1901 <<GENI_CHANA>>.\n[ב־Geni: אביה של חנה זוסמן, לבית היימן](GENI_CHANA).",
+   "father": "chaim_heyman",
+   "years": "1840–1916"
   },
   "miryam_heyman": {
    "name": "מרים מריאשה",
    "alt": "Miryam Maryasha Heyman",
    "status": "lead",
-   "text": "[ב־Geni: אמה של חנה זוסמן, לבית היימן](GENI_CHANA).",
+   "text": "זו החוליה שעליה תלויה כל שרשרת חרל\"פ בצד של יואב, והיא עדיין לא מתועדת. אביה ואמה, וכן בעלה, מאושרים כולם במצבות או בוויקיפדיה, אבל לא נמצא מסמך שקושר אותה אליהם: לא נמצאה מצבה שלה בהר הזיתים, לא תחת \"מרים בת פישל\" ולא תחת מריאשה או מרישה. את הפרופיל שלה ב־Geni מנהלים כמה אנשים, ביניהם בן משפחת זוסמן, כלומר הטענה מגיעה מצד המשפחה של יואב עצמו.\n[ב־Geni: אמה של חנה זוסמן, לבית היימן](GENI_CHANA).",
    "father": "fishel_lapin",
    "mother": "sara_pradel",
    "am": 5600,
    "ce": "1840",
-   "am_est": true
+   "am_est": true,
+   "tag": "החוליה החסרה"
   },
   "binyamin_zussman_r": {
    "name": "ר' בנימין זוסמן",
@@ -2873,7 +2887,7 @@
    "status": "lead",
    "years": "c.1800–1904",
    "sex": "M",
-   "text": "לפי Geni <<GENI_CRAWL>>."
+   "text": "שמו מאושר במצבת בנו בהר הזיתים <<MOO_YOSEF_HEYMAN>>.\nלפי Geni <<GENI_CRAWL>>."
   },
   "mordechai_heyman": {
    "name": "מרדכי (Mordukh) היימן",
@@ -2884,10 +2898,10 @@
   },
   "fishel_lapin": {
    "name": "ישראל משה פישל הכהן לאפין (\"פישל נגיד\")",
-   "status": "lead",
+   "status": "strong",
    "years": "1810–1890",
    "sex": "M",
-   "text": "לפי Geni: נפטר בירושלים <<GENI_CRAWL>>.",
+   "text": "[שתי מצבות בהר הזיתים מאשרות אותו ואת בניו: \"ר' בצלאל ב\"ר ישראל משה פישל הכהן לאפין, נולד י\"ב אלול תרט\"ז, נפטר י\"ח טבת תרצ\"ט\", ו\"הר' אליעזר בה\"ר פישל הכהן לאפין, נלב\"ע י\"ח כסליו תרע\"ח\"](MOO_LAPIN_SONS). המצבות מאשרות את השם המלא, את היותו כהן, ואת שני הבנים האלה בדיוק כפי שהם ב־Geni.\nלפי Geni: נפטר בירושלים <<GENI_CRAWL>>.",
    "father": "aryeh_leib_lapin"
   },
   "sara_pradel": {
@@ -2927,22 +2941,24 @@
   },
   "eliezer_lapin": {
    "name": "אליעזר לאפין",
-   "status": "lead",
+   "status": "strong",
    "father": "fishel_lapin",
    "sex": "M",
    "ord": 2,
-   "text": "לפי Geni <<GENI_CRAWL>>.",
-   "mother": "sara_pradel"
+   "text": "[המצבה בהר הזיתים: \"איש תם וישר יר\"א הר' אליעזר בה\"ר פישל הכהן לאפין ז\"ל נלב\"ע י\"ח כסליו תרע\"ח\"](MOO_LAPIN_SONS).\nלפי Geni <<GENI_CRAWL>>.",
+   "mother": "sara_pradel",
+   "years": "–1917"
   },
   "betzalel_lapin": {
    "name": "בצלאל צ'ארלס הכהן לאפין",
-   "status": "lead",
+   "status": "strong",
    "father": "fishel_lapin",
    "sex": "M",
    "ord": 3,
-   "text": "לפי ויקיפדיה, בצלאל לאפין (1856–1939) היה איש עסקים ונדבן בירושלים, מראשוני מפעילי הדיליז'נסים בין יפו לירושלים. ההתאמה לבן של פישל לאפין מ־Geni סבירה אבל לא נבדקה.\nלפי Geni <<GENI_CRAWL>>.",
+   "text": "[המצבה בהר הזיתים: \"ר' בצלאל ב\"ר ישראל משה פישל הכהן לאפין, נולד י\"ב אלול תרט\"ז (1856), נפטר י\"ח טבת תרצ\"ט (1939)\"](MOO_LAPIN_SONS). התאריכים תואמים בדיוק את הערך בוויקיפדיה, ולכן הזיהוי עם איש העסקים והנדבן בצלאל לאפין מאושר. [אשתו רחל צירל, בת אברהם מיכל רבינוביץ, נולדה אלול תרי\"ד ונפטרה ט' כסלו ת\"ש](MOO_LAPIN_SONS).\nלפי ויקיפדיה, בצלאל לאפין (1856–1939) היה איש עסקים ונדבן בירושלים, מראשוני מפעילי הדיליז'נסים בין יפו לירושלים. ההתאמה לבן של פישל לאפין מ־Geni סבירה אבל לא נבדקה.\nלפי Geni <<GENI_CRAWL>>.",
    "mother": "sara_pradel",
-   "wiki": "בצלאל לאפין"
+   "wiki": "בצלאל לאפין",
+   "years": "1856–1939"
   },
   "avraham_alexander_lapin": {
    "name": "אברהם אלכסנדר הכהן לאפין",
@@ -6456,6 +6472,12 @@
    "control_status": "yes",
    "control": "אותו חיפוש ב־Geni מצא את שרה ספטל (Bordowitz).",
    "key": "MH_NACHMAN_BORD"
+  },
+  {
+   "where": "הר הזיתים (עיר דוד), איתור קברים",
+   "what": "מרים/מריאשה/מרישה בת פישל; שרה פראדל לאפין/חרל\"פ; לפין",
+   "result": "לא נמצאו. נמצאו לעומת זאת מצבות יוסף ליב היימן, בצלאל ואליעזר לאפין.",
+   "when": "ינואר 2027"
   }
  ],
  "versions": [
@@ -6757,6 +6779,13 @@
    "why": "הכרונולוגיה המשוחזרת במאמר מונה שמונה דורות בין אליעזר מטיקוצ'ין לאברהם בן דוד (1740), לעומת עשרה ב־Geni. החוקרים נחום סלושץ, דוד קליי ואלכס פרידלנדר מצאו במגילות חזרות שגויות על אותם שמות.",
    "status": "open",
    "key": "HARLAP2017"
+  },
+  {
+   "id": "MIRYAM_LAPIN",
+   "title": "מרים מריאשה, אשת יוסף ליב היימן, היא בתו של ישראל משה פישל לאפין",
+   "why": "כל שרשרת חרל\"פ של יואב תלויה בחוליה הזו. מסביבה הכול מאושר: המצבה של יוסף ליב היימן בהר הזיתים (1916), והמצבות של בצלאל ואליעזר, בניו של פישל לאפין. על מרים עצמה אין מסמך, ולא נמצאה לה מצבה בהר הזיתים.",
+   "status": "open",
+   "key": "MOO_YOSEF_HEYMAN"
   }
  ],
  "links": [
@@ -7167,20 +7196,6 @@
    "grade": "lead",
    "why": "עץ ב־Geni בלבד.",
    "key": "GENI_SHADMI_TREE"
-  },
-  {
-   "child": "raphael",
-   "parent": "nochem",
-   "grade": "lead",
-   "why": "לפי Geni [GENI_RAPHAEL]; על כרטיס הקבר: \"רפאל חיים בן נחום\".",
-   "key": ""
-  },
-  {
-   "child": "raphael",
-   "parent": "naomi",
-   "grade": "lead",
-   "why": "לפי Geni בלבד.",
-   "key": ""
   },
   {
    "child": "tova_weiss_aunt",
@@ -8275,34 +8290,6 @@
    "key": ""
   },
   {
-   "child": "zussman",
-   "parent": "moshe_zussman",
-   "grade": "lead",
-   "why": "לפי Geni בלבד.",
-   "key": ""
-  },
-  {
-   "child": "zussman",
-   "parent": "batya",
-   "grade": "lead",
-   "why": "לפי Geni בלבד.",
-   "key": ""
-  },
-  {
-   "child": "chana",
-   "parent": "yosef_heyman",
-   "grade": "lead",
-   "why": "לפי Geni בלבד.",
-   "key": ""
-  },
-  {
-   "child": "chana",
-   "parent": "miryam_heyman",
-   "grade": "lead",
-   "why": "לפי Geni בלבד.",
-   "key": ""
-  },
-  {
    "child": "binyamin_zussman_r",
    "parent": "moshe_zussman_r",
    "grade": "lead",
@@ -8319,9 +8306,9 @@
   {
    "child": "yosef_heyman",
    "parent": "chaim_heyman",
-   "grade": "lead",
-   "why": "לפי Geni בלבד.",
-   "key": ""
+   "grade": "proven",
+   "why": "המצבה בהר הזיתים: \"יוסף ליב ב\"ר חיים הכהן היימן\".",
+   "key": "MOO_YOSEF_HEYMAN"
   },
   {
    "child": "mordechai_heyman",
@@ -8368,16 +8355,16 @@
   {
    "child": "eliezer_lapin",
    "parent": "fishel_lapin",
-   "grade": "lead",
-   "why": "לפי Geni בלבד.",
-   "key": ""
+   "grade": "proven",
+   "why": "המצבה בהר הזיתים נוקבת באב: \"ב\"ר ישראל משה פישל הכהן לאפין\" / \"בה\"ר פישל הכהן לאפין\".",
+   "key": "MOO_LAPIN_SONS"
   },
   {
    "child": "betzalel_lapin",
    "parent": "fishel_lapin",
-   "grade": "lead",
-   "why": "לפי Geni בלבד.",
-   "key": ""
+   "grade": "proven",
+   "why": "המצבה בהר הזיתים נוקבת באב: \"ב\"ר ישראל משה פישל הכהן לאפין\" / \"בה\"ר פישל הכהן לאפין\".",
+   "key": "MOO_LAPIN_SONS"
   },
   {
    "child": "avraham_alexander_lapin",
