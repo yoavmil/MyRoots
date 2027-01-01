@@ -82,6 +82,7 @@ svg.zoomable.dragging{cursor:grabbing}
 .linerow{display:flex;align-items:center;border-right:8px solid transparent;padding-right:6px}.linerow.famous{background:#fbf6ea}.linerow .lineit{flex:1}
 .lico{width:18px;height:18px;vertical-align:-3px}.lwiki{padding:4px 8px;display:inline-flex}.lam{font-size:13px;color:#6b4e12;background:#f4ecd8;border-radius:6px;padding:1px 6px}
 .eralegend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:0 0 10px;font-size:14px;color:var(--mute)}.eralegend span{display:inline-flex;align-items:center;gap:5px}.eralegend i{width:12px;height:16px;border-radius:2px;display:inline-block}
+.ltag{font-size:12px;border-radius:6px;padding:1px 6px;background:#fde7c4;color:#7a4a00;font-weight:700}
 .linesec{font-weight:700;margin:14px 0 4px;color:var(--mute)}.linecap{color:var(--mute)}
 .gensel{display:flex;gap:10px;flex-wrap:wrap;font-size:15px}.gensel select{min-height:36px!important;font-size:15px!important}
 .mebar select{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);max-width:100%}
@@ -361,7 +362,7 @@ function kin(e,k){
   else if(u===2&&dn===2)L=G(k,'בן דוד','בת דודה','בן/בת דוד/ה');
   else L=`קרוב/ת משפחה: ${u} דורות למעלה עד ${nm1(r.a)}, ו־${dn} למטה`;
   const p=[...r.pu].concat(r.pd.slice(0,-1).reverse());
-  return{label:L,path:p.length>2?'דרך: '+p.slice(1).map(nm1).join(' ← '):''}}
+  const q=p.slice(1).map(nm1);return{label:L,path:p.length>2?'דרך: '+(q.length>8?[...q.slice(0,4),'…',...q.slice(-3)]:q).join(' ← '):''}}
  const sp=spouseOf(e);
  if(sp===k)return{label:G(k,'בעלך','אשתך','בן/בת הזוג שלך'),path:''};
  if(sp){const r2=blood(sp,k);if(r2&&r2.pu){const inner=kin(sp,k).label;return{label:inner+' של '+G(sp,'בעלך','אשתך','בן/בת הזוג'),path:''}}}
@@ -408,9 +409,9 @@ function drawLineage(){const P=D.people,box=$('#lineage');if(!box)return;const d
  const badge=p=>p.trad?['מסורת','trad']:p.status==='lead'?['רמז','lead']:p.status==='strong'?['מתועד','strong']:['','ok'];
  const used=[...new Set(era)];
  let last=null;box.innerHTML=`<p class="linecap">${path.length-1} דורות, מ${esc(nm1(ME))} אל ${esc(P[path[path.length-1]].name)}, בקו הארוך ביותר בעץ. לחיצה על שם פותחת את הכרטיס.</p><div class="eralegend">${Object.entries(ERAS).filter(([e])=>used.includes(e)).map(([e,[n,c]])=>`<span><i style="background:${c}"></i>${n}</span>`).join('')}<span>${ICO.crown} מלך מבית דוד</span><span>${ICO.book} רב מפורסם</span><span>${WIKI} ערך בוויקיפדיה</span></div><ol class="lineol">`+path.map((k,i)=>{const p=P[k],[bt,bc]=badge(p);const rel=i?((kin(ME,k)||{}).label||''):'';
-  let sec='';const ph=p.trad===2?'תנ"ך':p.trad?'מסורת חרל"פ':'';if(ph!==last&&ph){sec=`<li class="linesec">${ph==='תנ"ך'?'מזרובבל לאדם הראשון, לפי התנ"ך':'מסורת היוחסין של חרל"פ (Geni): לא מתועד'}</li>`;last=ph}
+  let sec='';const ph=p.trad===2?'תנ"ך':p.trad?'מסורת חרל"פ':'';if(ph!==last&&ph){sec=`<li class="linesec">${ph==='תנ"ך'?'מזרובבל לאדם הראשון, לפי התנ"ך':'מסורת היוחסין של חרל"פ (Geni): לא מתועד'}${ph!=='תנ"ך'&&P.ym_charlap?` · <button class="chip" data-open="ym_charlap">★ הרב יעקב משה חרל"פ, הרב המוכר של המשפחה</button>`:''}</li>`;last=ph}
   const fam=p.wiki||p.icon;const ec=ERAS[era[i]];
-  return sec+`<li class="linerow${fam?' famous':''}" style="border-right-color:${ec[1]}" title="${esc(ec[0])}"><button class="lineit" data-open="${k}"><span class="lgen">${i}</span><span class="lnm">${esc(p.name)}</span>${p.icon?ICO[p.icon]:''}${p.am?`<span class="lam">שנת ${p.am} לבריאה</span>`:''}<span class="lyr">${esc(p.years||'')}</span>${bt?`<span class="lbadge ${bc}">${bt}</span>`:''}<small>${esc(rel)}</small></button>${p.wiki?`<a class="lwiki" href="https://he.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener" aria-label="${esc(p.name)} בוויקיפדיה" title="ויקיפדיה: ${esc(p.wiki)}">${WIKI}</a>`:''}</li>`}).join('')+'</ol>';
+  return sec+`<li class="linerow${fam?' famous':''}" style="border-right-color:${ec[1]}" title="${esc(ec[0])}"><button class="lineit" data-open="${k}"><span class="lgen">${i}</span><span class="lnm">${esc(p.name)}</span>${p.icon?ICO[p.icon]:''}${p.am?`<span class="lam">שנת ${p.am} לבריאה</span>`:''}<span class="lyr">${esc(p.years||'')}</span>${bt?`<span class="lbadge ${bc}">${bt}</span>`:''}${p.tag?`<span class="ltag">★ ${esc(p.tag)}</span>`:''}<small>${esc(rel)}</small></button>${p.wiki?`<a class="lwiki" href="https://he.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener" aria-label="${esc(p.name)} בוויקיפדיה" title="ויקיפדיה: ${esc(p.wiki)}">${WIKI}</a>`:''}</li>`}).join('')+'</ol>';
  box.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>openPerson(b.dataset.open)))}
 function drawFan(){drawLineage();
  const svg=$('#fan'),cx=580,cy=592;
@@ -492,7 +493,7 @@ function openPerson(k,tab='story'){
  const docs=D.docs.filter(d=>d.people.includes(k));
  const tabs={story:'סיפור',family:'משפחה',sources:`מקורות (${srcKeys.length})`,docs:`מסמכים (${docs.length})`};
  let body='';
- if(tab==='story'){body=`<dl class="facts">${p.full?`<dt>שם מלא</dt><dd>${esc(p.full)}</dd>`:''}${p.years?`<dt>שנים</dt><dd>${esc(p.years)}</dd>`:''}${p.place?`<dt>מקום</dt><dd>${esc(p.place)}</dd>`:''}${p.when?`<dt>פרטים</dt><dd>${esc(p.when)}</dd>`:''}</dl>${p.story||''}${p.uncertain?'<p><b>שימו לב:</b> הקשר להורים כאן עוד לא מוכח.</p>':''}`}
+ if(tab==='story'){body=`<dl class="facts">${p.full?`<dt>שם מלא</dt><dd>${esc(p.full)}</dd>`:''}${p.years?`<dt>שנים</dt><dd>${esc(p.years)}</dd>`:''}${p.place?`<dt>מקום</dt><dd>${esc(p.place)}</dd>`:''}${p.when?`<dt>פרטים</dt><dd>${esc(p.when)}</dd>`:''}${p.am?`<dt>נולד</dt><dd>שנת ${p.am} לבריאה</dd>`:''}</dl>${p.wiki?`<p class="wikil"><a href="https://he.wikipedia.org/wiki/${encodeURIComponent(p.wiki.replace(/ /g,'_'))}" target="_blank" rel="noopener">${WIKI} הערך בוויקיפדיה: ${esc(p.wiki)}</a></p>`:''}${p.story||''}${p.uncertain?'<p><b>שימו לב:</b> הקשר להורים כאן עוד לא מוכח.</p>':''}`}
  if(tab==='family'){body=`<h3>הורים</h3><div class="plinks">${[['father',p.father],['mother',p.mother]].filter(x=>x[1]).map(([r,q])=>plink(k,r,q)).join('')||'<span>לא ידועים עדיין</span>'}</div>
  ${spouseOf(k)?`<h3>בן/בת זוג</h3><div class="plist">${pchip(spouseOf(k))}</div>`:''}<h3>ילדים בעץ</h3><div class="plist">${kids.map(pchip).join('')||'<span>—</span>'}</div>
  ${sibs.length?`<h3>אחים ואחיות בעץ</h3><div class="plist">${sibs.map(pchip).join('')}</div>`:''}${p.siblings?`<h3>אחים ואחיות</h3><ul>${p.siblings.map(s=>`<li>${esc(s.name)}${s.years?` · ${esc(s.years)}`:''}${s.note?` · <small>${esc(s.note)}</small>`:''}</li>`).join('')}</ul>`:''}`}
